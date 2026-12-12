@@ -1,0 +1,29 @@
+{
+ "BoundingBox": [
+  [
+   -0.36,
+   -1.261,
+   -0.2103
+  ],
+  [
+   1.16,
+   2.012,
+   1.44
+  ]
+ ],
+ "Config Type": "Custom",
+ "Drivetrain": "RWD",
+ "Weight": 571,
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 78,
+ "PowerPeakRPM": "5800 - 6600",
+ "Torque": 119,
+ "TorquePeakRPM": 3550,
+ "Configuration": "Off-Road H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 27500,
+ "Population": 3000
+}

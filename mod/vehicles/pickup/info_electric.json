@@ -1,0 +1,32 @@
+{
+ "BoundingBox": [
+  [
+   -0.71,
+   -1.42,
+   -0.4103
+  ],
+  [
+   1.81,
+   4.06,
+   1.41
+  ]
+ ],
+ "Body Style": "Pickup",
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 2206,
+ "Years": {
+  "max": 2003,
+  "min": 1998
+ },
+ "defaultPaintName1": "White",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 262 kW motor, single-speed gear and a 75 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 356,
+ "Torque": 548,
+ "Value": 58200,
+ "Population": 2000
+}

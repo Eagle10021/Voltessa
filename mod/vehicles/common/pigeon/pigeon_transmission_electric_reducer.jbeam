@@ -1,0 +1,156 @@
+{
+ "pigeon_transmission_electric_reducer": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Single-Speed Reduction (electric motor only)",
+   "value": 900
+  },
+  "slotType": "pigeon_transmission",
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "electricReducer",
+    "gearbox",
+    "mainEngine",
+    1
+   ]
+  ],
+  "gearbox": {
+   "uiName": "Reduction Gear",
+   "topSpeed": 50.3,
+   "friction": 0.37,
+   "dynamicFriction": 0.00035,
+   "torqueLossCoef": 0.015
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "pigeon_transmission",
+    [
+     "pigeon_engine",
+     "pigeon_transmission"
+    ]
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "group": "pigeon_transmission"
+   },
+   {
+    "nodeWeight": 13.5
+   },
+   [
+    "tra1",
+    0.0,
+    -0.1,
+    0.31
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 8001000,
+    "beamDamp": 150
+   },
+   {
+    "beamDeform": 100000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tra1",
+    "e1r"
+   ],
+   [
+    "tra1",
+    "e3r"
+   ],
+   [
+    "tra1",
+    "e1l"
+   ],
+   [
+    "tra1",
+    "e3l"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "triangles": [
+   [
+    "id1:",
+    "id2:",
+    "id3:"
+   ],
+   {
+    "triangleType": "NONCOLLIDABLE"
+   },
+   [
+    "e1l",
+    "e1r",
+    "tra1"
+   ],
+   {
+    "triangleType": "NORMALTYPE"
+   }
+  ],
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "sound/AVAS",
+    {
+     "name": "AVAS"
+    }
+   ]
+  ],
+  "AVAS": {
+   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "warningMaxSpeed": 7,
+   "warningVolume": 0.3
+  }
+ }
+}

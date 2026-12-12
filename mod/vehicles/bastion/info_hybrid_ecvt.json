@@ -1,0 +1,30 @@
+{
+ "BoundingBox": [
+  [
+   -0.865,
+   -2.138,
+   -0.228
+  ],
+  [
+   1.265,
+   2.937,
+   1.252
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "AWD",
+ "Weight": 2001,
+ "defaultPaintName1": "canyon_sand",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 304,
+ "PowerPeakRPM": 5850,
+ "Torque": 391,
+ "TorquePeakRPM": "3400 - 4550",
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 43900,
+ "Population": 3000
+}

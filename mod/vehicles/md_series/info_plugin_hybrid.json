@@ -1,0 +1,37 @@
+{
+ "BoundingBox": [
+  [
+   -0.826,
+   -1.155984,
+   -0.6904
+  ],
+  [
+   1.694,
+   8.1122,
+   2.8588
+  ]
+ ],
+ "Body Style": "Box Truck",
+ "Config Type": "Service",
+ "Drivetrain": "RWD",
+ "Weight": 8356,
+ "Years": {
+  "max": 1998,
+  "min": 1992
+ },
+ "defaultPaintName1": "Champagne",
+ "defaultPaintName2": "Black",
+ "defaultPaintName3": "Black",
+ "Fuel Type": "Diesel",
+ "Induction Type": "Turbo",
+ "Power": 406,
+ "PowerPeakRPM": 2400,
+ "Torque": 1304,
+ "TorquePeakRPM": "1350 - 1900",
+ "Configuration": "PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 95500,
+ "Population": 3000
+}

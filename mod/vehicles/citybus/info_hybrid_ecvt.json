@@ -1,0 +1,31 @@
+{
+ "BoundingBox": [
+  [
+   -1,
+   -1.54,
+   -0.319
+  ],
+  [
+   2.11,
+   11.09,
+   2.675
+  ]
+ ],
+ "Config Type": "Service",
+ "Drivetrain": "RWD",
+ "Weight": 12291,
+ "defaultPaintName1": "White",
+ "defaultPaintName2": "Aquamarine",
+ "Fuel Type": "Diesel",
+ "Induction Type": "Turbo",
+ "Power": 472,
+ "PowerPeakRPM": 1900,
+ "Torque": 1991,
+ "TorquePeakRPM": 1200,
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 454000,
+ "Population": 3000
+}

@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.375,
+   -2.05,
+   -0.565
+  ],
+  [
+   1.475,
+   1.76,
+   1.28
+  ]
+ ],
+ "Config Type": "Custom",
+ "Drivetrain": "4WD",
+ "Weight": 1601,
+ "Years": {
+  "max": 2001,
+  "min": 1989
+ },
+ "defaultPaintName1": "Sky Blue",
+ "defaultPaintName2": "Orange",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 190,
+ "PowerPeakRPM": "4350 - 4850",
+ "Torque": 348,
+ "TorquePeakRPM": "2050 - 3300",
+ "Configuration": "Off-Road H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 83000,
+ "Population": 3000
+}

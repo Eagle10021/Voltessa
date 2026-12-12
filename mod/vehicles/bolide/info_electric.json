@@ -1,0 +1,28 @@
+{
+ "BoundingBox": [
+  [
+   -0.625,
+   -1.95,
+   -0.124
+  ],
+  [
+   1.33,
+   2.36,
+   0.983
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 1401,
+ "defaultPaintName1": "Argento",
+ "defaultPaintName2": "Blu Vibrante",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 288 kW motor, single-speed gear and a 55 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 391,
+ "Torque": 551,
+ "Value": 249000,
+ "Population": 2000
+}

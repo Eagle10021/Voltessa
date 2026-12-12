@@ -1,0 +1,33 @@
+{
+ "md_series_air_compressor_electric": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Electric Air Compressor",
+   "value": 4600
+  },
+  "slotType": "md_series_air_compressor",
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "electricCompressor",
+    "airCompressor1",
+    "dummy",
+    0
+   ]
+  ],
+  "airCompressor1": {
+   "pumpDisplacement": 0.00027,
+   "cutOutPressure": 896318,
+   "cutInPressure": 723950,
+   "pumpEfficiency": 0.8,
+   "energyStorage": "mainAirTank",
+   "purgeSoundNode": "atnk1r",
+   "compressorSoundNode": "en3l"
+  }
+ }
+}

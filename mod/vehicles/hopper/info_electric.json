@@ -1,0 +1,31 @@
+{
+ "BoundingBox": [
+  [
+   -0.375,
+   -2.05,
+   -0.508
+  ],
+  [
+   1.475,
+   1.76,
+   1.27
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "4WD",
+ "Weight": 1581,
+ "Years": {
+  "max": 1996,
+  "min": 1991
+ },
+ "defaultPaintName1": "Shale Green",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 163 kW motor, single-speed gear and a 60 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 221,
+ "Torque": 303,
+ "Value": 55000,
+ "Population": 2000
+}

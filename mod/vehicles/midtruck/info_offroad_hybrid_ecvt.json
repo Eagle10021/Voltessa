@@ -1,0 +1,33 @@
+{
+ "BoundingBox": [
+  [
+   -0.6203,
+   -1.589,
+   -0.6496
+  ],
+  [
+   1.5169,
+   3.336,
+   1.62
+  ]
+ ],
+ "Config Type": "Rally",
+ "Drivetrain": "6x6",
+ "Weight": 2816,
+ "Years": {
+  "max": 2007,
+  "min": 1989
+ },
+ "Fuel Type": "Diesel",
+ "Induction Type": "Turbo",
+ "Power": 317,
+ "PowerPeakRPM": "3600 - 4300",
+ "Torque": 661,
+ "TorquePeakRPM": 3000,
+ "Configuration": "Off-Road H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 179000,
+ "Population": 3000
+}

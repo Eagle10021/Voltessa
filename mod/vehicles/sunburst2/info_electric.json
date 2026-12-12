@@ -1,0 +1,29 @@
+{
+ "BoundingBox": [
+  [
+   -0.647,
+   -1.778,
+   -0.212
+  ],
+  [
+   1.293,
+   2.578,
+   1.208
+  ]
+ ],
+ "Body Style": "Sedan",
+ "Config Type": "Factory",
+ "Drivetrain": "FWD",
+ "Weight": 1341,
+ "defaultPaintName1": "Silica White",
+ "defaultPaintName2": "Obsidian Gray",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 144 kW motor, single-speed gear and a 55 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 196,
+ "Torque": 262,
+ "Value": 37000,
+ "Population": 2000
+}

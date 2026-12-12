@@ -1,0 +1,27 @@
+{
+ "BoundingBox": [
+  [
+   -0.815,
+   -2.29,
+   -0.23
+  ],
+  [
+   1.185,
+   3.17,
+   1.19
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 1736,
+ "defaultPaintName1": "Dusted Mica",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 185 kW motor, single-speed gear and a 65 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 251,
+ "Torque": 353,
+ "Value": 53000,
+ "Population": 2000
+}

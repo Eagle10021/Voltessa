@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.655,
+   -2.07,
+   -0.223
+  ],
+  [
+   1.315,
+   2.735,
+   1.15
+  ]
+ ],
+ "Body Style": "Wagon",
+ "Config Type": "Factory",
+ "Drivetrain": "FWD",
+ "Weight": 1571,
+ "Years": {
+  "max": 1993,
+  "min": 1989
+ },
+ "defaultPaintName1": "Dusted Mica",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 183,
+ "PowerPeakRPM": "5200 - 5800",
+ "Torque": 322,
+ "TorquePeakRPM": "2850 - 3700",
+ "Configuration": "PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 50000,
+ "Population": 3000
+}

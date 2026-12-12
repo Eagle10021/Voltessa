@@ -1,0 +1,32 @@
+{
+ "BoundingBox": [
+  [
+   -1,
+   -1.54,
+   -0.319
+  ],
+  [
+   2.11,
+   11.09,
+   2.675
+  ]
+ ],
+ "Config Type": "Custom",
+ "Drivetrain": "RWD",
+ "Weight": 12306,
+ "defaultPaintName1": "Shale Green",
+ "defaultPaintName2": "White",
+ "defaultPaintName3": "Black",
+ "Fuel Type": "Diesel",
+ "Induction Type": "Turbo",
+ "Power": 377,
+ "PowerPeakRPM": 1900,
+ "Torque": 1654,
+ "TorquePeakRPM": 1200,
+ "Configuration": "Off-Road H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 414000,
+ "Population": 3000
+}

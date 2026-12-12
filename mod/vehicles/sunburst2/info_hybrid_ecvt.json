@@ -1,0 +1,32 @@
+{
+ "BoundingBox": [
+  [
+   -0.647,
+   -1.778,
+   -0.212
+  ],
+  [
+   1.293,
+   2.578,
+   1.208
+  ]
+ ],
+ "Body Style": "Sedan",
+ "Config Type": "Factory",
+ "Drivetrain": "FWD",
+ "Weight": 1341,
+ "defaultPaintName1": "Silica White",
+ "defaultPaintName2": "Obsidian Gray",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 167,
+ "PowerPeakRPM": "5650 - 6750",
+ "Torque": 225,
+ "TorquePeakRPM": "3250 - 4950",
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 32000,
+ "Population": 3000
+}

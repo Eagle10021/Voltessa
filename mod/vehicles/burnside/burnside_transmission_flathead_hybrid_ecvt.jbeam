@@ -1,0 +1,165 @@
+{
+ "burnside_transmission_flathead_hybrid_ecvt": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Hybrid e-CVT (planetary power-split)",
+   "value": 6500.0
+  },
+  "slotType": "burnside_transmission_flathead",
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "ecvtGearbox",
+    "gearbox",
+    "mainEngine",
+    1
+   ]
+  ],
+  "gearbox": {
+   "uiName": "Hybrid e-CVT",
+   "vehicleWeight": 1811,
+   "energyStorage": [
+    "hybridBattery"
+   ],
+   "friction": 1.709,
+   "dynamicFriction": 0.00172,
+   "parkLockTorque": 2500,
+   "gearboxNode:": [
+    "tra1"
+   ]
+  },
+  "vehicleController": {
+   "shiftLogicName": "ecvtGearbox",
+   "automaticModes": "PRNDS",
+   "aggressionSmoothingDown": 0.5
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "burnside_transmission_stock",
+    [
+     "burnside_engine",
+     "burnside_transmission"
+    ]
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "group": "burnside_transmission"
+   },
+   {
+    "nodeWeight": 61.18
+   },
+   [
+    "tra1",
+    0.0,
+    -0.46,
+    0.27
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 19500980,
+    "beamDamp": 487.5
+   },
+   {
+    "beamDeform": 190125,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tra1",
+    "e1r"
+   ],
+   [
+    "tra1",
+    "e3r"
+   ],
+   [
+    "tra1",
+    "e1l"
+   ],
+   [
+    "tra1",
+    "e3l"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "mainEngine": {
+   "electricsThrottleName": "ecvtEngineThrottle"
+  },
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "sound/AVAS",
+    {
+     "name": "AVAS"
+    }
+   ]
+  ],
+  "AVAS": {
+   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "warningMaxSpeed": 7,
+   "warningVolume": 0.3
+  },
+  "slots": [
+   [
+    "type",
+    "default",
+    "description"
+   ],
+   [
+    "burnside_transmission_flathead_hybrid_battery",
+    "burnside_transmission_flathead_hybrid_battery_regular",
+    "Hybrid Battery"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "BoundingBox": [
+  [
+   -0.865,
+   -2.148,
+   -0.238
+  ],
+  [
+   1.265,
+   2.902,
+   1.252
+  ]
+ ],
+ "Config Type": "Custom",
+ "Drivetrain": "AWD",
+ "Weight": 2086,
+ "defaultPaintName1": "army_green",
+ "Configuration": "Off-Road EV (Electric)",
+ "Description": "Full electric conversion: 358 kW motor, single-speed gear and a 70 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 486,
+ "Torque": 764,
+ "Value": 57300,
+ "Population": 2000
+}

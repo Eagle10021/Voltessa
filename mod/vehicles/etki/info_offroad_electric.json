@@ -1,0 +1,30 @@
+{
+ "BoundingBox": [
+  [
+   -0.64,
+   -1.9517,
+   -0.254
+  ],
+  [
+   1.28,
+   2.58,
+   1.6792
+  ]
+ ],
+ "Config Type": "Custom",
+ "Drivetrain": "RWD",
+ "Weight": 1976,
+ "Years": {
+  "max": 1989,
+  "min": 1985
+ },
+ "Configuration": "Off-Road EV (Electric)",
+ "Description": "Full electric conversion: 181 kW motor, single-speed gear and a 70 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 246,
+ "Torque": 327,
+ "Value": 29000,
+ "Population": 2000
+}

@@ -1,0 +1,30 @@
+{
+ "BoundingBox": [
+  [
+   -0.66,
+   -1.93,
+   -0.215
+  ],
+  [
+   1.3,
+   2.6,
+   1.14
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "FWD",
+ "Weight": 1371,
+ "defaultPaintName1": "Cream",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 150,
+ "PowerPeakRPM": "5600 - 6300",
+ "Torque": 205,
+ "TorquePeakRPM": "3850 - 5150",
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 28300,
+ "Population": 3000
+}

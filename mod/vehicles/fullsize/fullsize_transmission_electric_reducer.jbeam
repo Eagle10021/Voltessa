@@ -1,0 +1,140 @@
+{
+ "fullsize_transmission_electric_reducer": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Single-Speed Reduction (electric motor only)",
+   "value": 900
+  },
+  "slotType": "fullsize_transmission",
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "electricReducer",
+    "gearbox",
+    "mainEngine",
+    1
+   ]
+  ],
+  "gearbox": {
+   "uiName": "Reduction Gear",
+   "topSpeed": 62.5,
+   "friction": 1.66,
+   "dynamicFriction": 0.00168,
+   "torqueLossCoef": 0.015
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "gavril_v8_fullsize_transmission",
+    [
+     "fullsize_engine",
+     "fullsize_transmission"
+    ]
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "selfCollision": true
+   },
+   {
+    "collision": true
+   },
+   {
+    "group": "fullsize_transmission"
+   },
+   {
+    "nodeWeight": 49.88
+   },
+   [
+    "tra1",
+    0.0,
+    -0.6,
+    0.42
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 30010000,
+    "beamDamp": 500
+   },
+   {
+    "beamDeform": 500000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tra1",
+    "e1r"
+   ],
+   [
+    "tra1",
+    "e3r"
+   ],
+   [
+    "tra1",
+    "e1l"
+   ],
+   [
+    "tra1",
+    "e3l"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "sound/AVAS",
+    {
+     "name": "AVAS"
+    }
+   ]
+  ],
+  "AVAS": {
+   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "warningMaxSpeed": 7,
+   "warningVolume": 0.3
+  },
+  "triangles": []
+ }
+}

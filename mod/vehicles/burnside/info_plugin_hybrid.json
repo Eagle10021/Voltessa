@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.35,
+   -2.14,
+   -0.26
+  ],
+  [
+   1.65,
+   3.07,
+   1.41
+  ]
+ ],
+ "Body Style": "Sedan",
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 1756,
+ "Years": {
+  "max": 1954,
+  "min": 1953
+ },
+ "defaultPaintName1": "Fiesta Yellow",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 245,
+ "PowerPeakRPM": "3650 - 4200",
+ "Torque": 512,
+ "TorquePeakRPM": "1550 - 3100",
+ "Configuration": "PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 55000,
+ "Population": 3000
+}

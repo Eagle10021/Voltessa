@@ -1,0 +1,331 @@
+{
+ "citybus_transmission_hybrid_ecvt": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Hybrid e-CVT (planetary power-split)",
+   "value": 18400.0
+  },
+  "slotType": "citybus_transmission",
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "ecvtGearbox",
+    "gearbox",
+    "mainEngine",
+    1
+   ]
+  ],
+  "gearbox": {
+   "uiName": "Hybrid e-CVT",
+   "vehicleWeight": 12291,
+   "energyStorage": [
+    "hybridBattery"
+   ],
+   "friction": 4.69,
+   "dynamicFriction": 0.0047,
+   "parkLockTorque": 50000,
+   "gearboxNode:": [
+    "tra1"
+   ]
+  },
+  "vehicleController": {
+   "shiftLogicName": "ecvtGearbox",
+   "automaticModes": "PRNDS",
+   "aggressionSmoothingDown": 0.5
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:"
+   ],
+   [
+    "citybus_transmission",
+    [
+     "citybus_transmission",
+     "citybus_engine_L",
+     "citybus_engine_R"
+    ]
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": true
+   },
+   {
+    "collision": true
+   },
+   {
+    "nodeWeight": 110.8
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "group": "citybus_transmission"
+   },
+   [
+    "tra2r",
+    -0.22,
+    4.15,
+    0.28
+   ],
+   [
+    "tra2l",
+    0.22,
+    4.15,
+    0.28
+   ],
+   [
+    "tra1",
+    -0.05,
+    4.28,
+    0.562
+   ],
+   [
+    "tra3r",
+    -0.15,
+    4.4,
+    0.73
+   ],
+   [
+    "tra3l",
+    0.15,
+    4.4,
+    0.73
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1,
+    "beamShortBound": 1
+   },
+   {
+    "beamSpring": 20001000,
+    "beamDamp": 5000
+   },
+   {
+    "beamDeform": 250000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tra1",
+    "tra2r"
+   ],
+   [
+    "tra1",
+    "tra2l"
+   ],
+   [
+    "tra1",
+    "tra3r"
+   ],
+   [
+    "tra1",
+    "tra3l"
+   ],
+   [
+    "tra2r",
+    "tra2l"
+   ],
+   [
+    "tra3r",
+    "tra3l"
+   ],
+   [
+    "tra2r",
+    "tra3r"
+   ],
+   [
+    "tra2l",
+    "tra3l"
+   ],
+   [
+    "tra2r",
+    "tra3l"
+   ],
+   [
+    "tra2l",
+    "tra3r"
+   ],
+   [
+    "tra1",
+    "en2r"
+   ],
+   [
+    "tra1",
+    "en2l"
+   ],
+   [
+    "tra3l",
+    "en1l"
+   ],
+   [
+    "tra3r",
+    "en1r"
+   ],
+   [
+    "tra2r",
+    "en2r"
+   ],
+   [
+    "tra2r",
+    "en2l"
+   ],
+   [
+    "tra2r",
+    "en4r"
+   ],
+   [
+    "tra2r",
+    "en4l"
+   ],
+   [
+    "tra2l",
+    "en2r"
+   ],
+   [
+    "tra2l",
+    "en2l"
+   ],
+   [
+    "tra2l",
+    "en4r"
+   ],
+   [
+    "tra2l",
+    "en4l"
+   ],
+   [
+    "tra3r",
+    "en2r"
+   ],
+   [
+    "tra3r",
+    "en2l"
+   ],
+   [
+    "tra3r",
+    "en4r"
+   ],
+   [
+    "tra3r",
+    "en4l"
+   ],
+   [
+    "tra3l",
+    "en2r"
+   ],
+   [
+    "tra3l",
+    "en2l"
+   ],
+   [
+    "tra3l",
+    "en4r"
+   ],
+   [
+    "tra3l",
+    "en4l"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1,
+    "beamShortBound": 1
+   },
+   {
+    "beamSpring": 4001000,
+    "beamDamp": 2500
+   },
+   {
+    "beamDeform": 50000,
+    "beamStrength": 295000
+   },
+   [
+    "tra2l",
+    "fs15l"
+   ],
+   [
+    "tra2r",
+    "fs15r"
+   ],
+   [
+    "tra1",
+    "fs15l"
+   ],
+   [
+    "tra1",
+    "fs15r"
+   ],
+   [
+    "tra2l",
+    "fs15r"
+   ],
+   [
+    "tra2r",
+    "fs15l"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1,
+    "beamShortBound": 1
+   }
+  ],
+  "mainEngine": {
+   "electricsThrottleName": "ecvtEngineThrottle"
+  },
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "sound/AVAS",
+    {
+     "name": "AVAS"
+    }
+   ]
+  ],
+  "AVAS": {
+   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "warningMaxSpeed": 7,
+   "warningVolume": 0.3
+  },
+  "slots": [
+   [
+    "type",
+    "default",
+    "description"
+   ],
+   [
+    "citybus_transmission_hybrid_battery",
+    "citybus_transmission_hybrid_battery_regular",
+    "Hybrid Battery"
+   ]
+  ]
+ }
+}

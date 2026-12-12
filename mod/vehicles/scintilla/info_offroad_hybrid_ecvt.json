@@ -1,0 +1,29 @@
+{
+ "BoundingBox": [
+  [
+   -0.816,
+   -1.856,
+   -0.2095
+  ],
+  [
+   1.416,
+   2.954,
+   1.108
+  ]
+ ],
+ "Config Type": "Custom",
+ "Drivetrain": "AWD",
+ "Weight": 1581,
+ "Fuel Type": "Diesel",
+ "Induction Type": "Turbo",
+ "Power": 481,
+ "PowerPeakRPM": "2700 - 3350",
+ "Torque": 1358,
+ "TorquePeakRPM": "1800 - 2400",
+ "Configuration": "Off-Road H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 24000,
+ "Population": 3000
+}

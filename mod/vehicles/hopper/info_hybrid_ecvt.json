@@ -1,0 +1,34 @@
+{
+ "BoundingBox": [
+  [
+   -0.375,
+   -2.05,
+   -0.508
+  ],
+  [
+   1.475,
+   1.76,
+   1.27
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "4WD",
+ "Weight": 1581,
+ "Years": {
+  "max": 1996,
+  "min": 1991
+ },
+ "defaultPaintName1": "Shale Green",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 190,
+ "PowerPeakRPM": "4350 - 4850",
+ "Torque": 347,
+ "TorquePeakRPM": "2050 - 3300",
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 50000,
+ "Population": 3000
+}

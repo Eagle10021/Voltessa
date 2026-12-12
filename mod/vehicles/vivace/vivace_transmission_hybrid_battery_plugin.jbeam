@@ -1,0 +1,102 @@
+{
+ "vivace_transmission_hybrid_battery_plugin": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Plug-in Hybrid Battery (13.5 kWh)",
+   "value": 6000.0
+  },
+  "slotType": "vivace_transmission_hybrid_battery",
+  "variables": [
+   [
+    "name",
+    "type",
+    "unit",
+    "category",
+    "default",
+    "min",
+    "max",
+    "title",
+    "description"
+   ],
+   [
+    "$hybridCharge",
+    "range",
+    "%",
+    "Hybrid",
+    100,
+    0,
+    100,
+    "Starting Charge",
+    "Battery charge when the vehicle spawns",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$hybridEngineStart",
+    "range",
+    "%",
+    "Hybrid",
+    20,
+    10,
+    80,
+    "Engine Start Charge",
+    "The car drives electrically until the battery falls to this charge",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$hybridEngineSpeed",
+    "range",
+    "%",
+    "Hybrid",
+    100,
+    60,
+    160,
+    "Engine Speed Limit",
+    "Engine speed in normal driving compared to what suits this engine and weight best, flooring the pedal ignores it",
+    {
+     "stepDis": 5
+    }
+   ],
+   [
+    "$hybridPureEV",
+    "range",
+    "",
+    "Hybrid",
+    0,
+    0,
+    1,
+    "Pure Electric Mode",
+    "1: the engine stays off even when the pedal is floored, until the battery is low",
+    {
+     "stepDis": 1
+    }
+   ]
+  ],
+  "energyStorage": [
+   [
+    "type",
+    "name"
+   ],
+   [
+    "electricBattery",
+    "hybridBattery"
+   ]
+  ],
+  "hybridBattery": {
+   "energyType": "electricEnergy",
+   "batteryCapacity": 13.5,
+   "startingCapacity": "$=$hybridCharge * 0.135"
+  },
+  "gearbox": {
+   "plugIn": true,
+   "engineStartCharge": "$hybridEngineStart",
+   "chargeTarget": "$hybridEngineStart",
+   "chargeBand": 3,
+   "quietEngineSpeed": "$hybridEngineSpeed",
+   "pureElectric": "$hybridPureEV"
+  }
+ }
+}

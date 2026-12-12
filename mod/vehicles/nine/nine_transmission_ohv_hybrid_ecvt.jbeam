@@ -1,0 +1,183 @@
+{
+ "nine_transmission_ohv_hybrid_ecvt": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Hybrid e-CVT (planetary power-split)",
+   "value": 4450.0
+  },
+  "slotType": "nine_transmission_ohv",
+  "slots2": [
+   [
+    "name",
+    "allowTypes",
+    "denyTypes",
+    "default",
+    "description"
+   ],
+   [
+    "nine_shifter_A",
+    [
+     "nine_shifter_A"
+    ],
+    [],
+    "nine_shifter_A",
+    "Shifter"
+   ],
+   [
+    "nine_transmission_ohv_hybrid_battery",
+    [
+     "nine_transmission_ohv_hybrid_battery"
+    ],
+    [],
+    "nine_transmission_ohv_hybrid_battery_regular",
+    "Hybrid Battery"
+   ]
+  ],
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "ecvtGearbox",
+    "gearbox",
+    "mainEngine",
+    1
+   ]
+  ],
+  "gearbox": {
+   "uiName": "Hybrid e-CVT",
+   "vehicleWeight": 1306,
+   "energyStorage": [
+    "hybridBattery"
+   ],
+   "friction": 1.66,
+   "dynamicFriction": 0.00168,
+   "parkLockTorque": 2500,
+   "gearboxNode:": [
+    "tra1"
+   ]
+  },
+  "vehicleController": {
+   "shiftLogicName": "ecvtGearbox",
+   "automaticModes": "PRNDS",
+   "aggressionSmoothingDown": 0.5
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "nine_transmission_bluebuck_v8",
+    [
+     "nine_engine",
+     "nine_transmission"
+    ]
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "selfCollision": true
+   },
+   {
+    "collision": true
+   },
+   {
+    "group": [
+     "nine_frameCollision",
+     "nine_transmission"
+    ]
+   },
+   {
+    "nodeWeight": 62.47
+   },
+   [
+    "tra1",
+    0.0,
+    0.06,
+    0.41
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 30010000,
+    "beamDamp": 500
+   },
+   {
+    "beamDeform": 500000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tra1",
+    "e1r"
+   ],
+   [
+    "tra1",
+    "e3r"
+   ],
+   [
+    "tra1",
+    "e1l"
+   ],
+   [
+    "tra1",
+    "e3l"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "mainEngine": {
+   "electricsThrottleName": "ecvtEngineThrottle"
+  },
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "sound/AVAS",
+    {
+     "name": "AVAS"
+    }
+   ]
+  ],
+  "AVAS": {
+   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "warningMaxSpeed": 7,
+   "warningVolume": 0.3
+  }
+ }
+}

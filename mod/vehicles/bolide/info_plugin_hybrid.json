@@ -1,0 +1,31 @@
+{
+ "BoundingBox": [
+  [
+   -0.625,
+   -1.95,
+   -0.124
+  ],
+  [
+   1.33,
+   2.36,
+   0.983
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 1401,
+ "defaultPaintName1": "Argento",
+ "defaultPaintName2": "Blu Vibrante",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 425,
+ "PowerPeakRPM": "6900 - 7750",
+ "Torque": 442,
+ "TorquePeakRPM": "4650 - 7050",
+ "Configuration": "PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 246500,
+ "Population": 3000
+}

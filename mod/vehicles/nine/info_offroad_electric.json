@@ -1,0 +1,30 @@
+{
+ "BoundingBox": [
+  [
+   -0.8083,
+   -1.8303,
+   -0.48651
+  ],
+  [
+   0.81,
+   2.4889,
+   1.36
+  ]
+ ],
+ "Body Style": "Coupe",
+ "Config Type": "Custom",
+ "Drivetrain": "RWD",
+ "Weight": 1246,
+ "defaultPaintName1": "Gentle Biscotti",
+ "defaultPaintName2": "Matte Black",
+ "defaultPaintName3": "Matte Black",
+ "Configuration": "Off-Road EV (Electric)",
+ "Description": "Full electric conversion: 79 kW motor, single-speed gear and a 45 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 107,
+ "Torque": 158,
+ "Value": 66500,
+ "Population": 2000
+}

@@ -1,0 +1,29 @@
+{
+ "BoundingBox": [
+  [
+   -1,
+   -1.54,
+   -0.319
+  ],
+  [
+   2.11,
+   11.09,
+   2.675
+  ]
+ ],
+ "Config Type": "Custom",
+ "Drivetrain": "RWD",
+ "Weight": 12306,
+ "defaultPaintName1": "Shale Green",
+ "defaultPaintName2": "White",
+ "defaultPaintName3": "Black",
+ "Configuration": "Off-Road EV (Electric)",
+ "Description": "Full electric conversion: 205 kW motor, single-speed gear and a 275 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 279,
+ "Torque": 453,
+ "Value": 419000,
+ "Population": 2000
+}

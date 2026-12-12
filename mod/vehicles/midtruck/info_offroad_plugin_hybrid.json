@@ -1,0 +1,33 @@
+{
+ "BoundingBox": [
+  [
+   -0.6203,
+   -1.589,
+   -0.6496
+  ],
+  [
+   1.5169,
+   3.336,
+   1.62
+  ]
+ ],
+ "Config Type": "Rally",
+ "Drivetrain": "6x6",
+ "Weight": 2816,
+ "Years": {
+  "max": 2007,
+  "min": 1989
+ },
+ "Fuel Type": "Diesel",
+ "Induction Type": "Turbo",
+ "Power": 413,
+ "PowerPeakRPM": "3600 - 4300",
+ "Torque": 862,
+ "TorquePeakRPM": 3000,
+ "Configuration": "Off-Road PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 181500,
+ "Population": 3000
+}

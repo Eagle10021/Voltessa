@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.35,
+   -2.14,
+   -0.26
+  ],
+  [
+   1.65,
+   3.07,
+   1.41
+  ]
+ ],
+ "Body Style": "Sedan",
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 1756,
+ "Years": {
+  "max": 1954,
+  "min": 1953
+ },
+ "defaultPaintName1": "Fiesta Yellow",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 180,
+ "PowerPeakRPM": "3650 - 4200",
+ "Torque": 377,
+ "TorquePeakRPM": "1550 - 3100",
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 52500,
+ "Population": 3000
+}

@@ -1,0 +1,21 @@
+{
+  "domElement": "<hybrid-power-flow></hybrid-power-flow>",
+  "name": "Hybrid Power Flow",
+  "types": ["ui.apps.categories.vehicle_info"],
+  "description": "Live energy flow of the hybrid e-CVT with its planetary gearset turning, or of the electric drive.",
+  "css": {
+    "right": "0px",
+    "bottom": "0px",
+    "width": "480px",
+    "height": "338px",
+    "min-width": "240px",
+    "min-height": "169px"
+  },
+  "author": "Arshdeep Sahota",
+  "version": "1.0",
+  "directive": "hybridPowerFlow",
+  "category": "Vehicle",
+  "isAuxiliary": false,
+  "interactive": "no",
+  "preserveAspectRatio": true
+}

@@ -1,0 +1,33 @@
+{
+ "BoundingBox": [
+  [
+   -0.595,
+   -1.51,
+   -0.22824
+  ],
+  [
+   0.905,
+   1.98,
+   1.215
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 776,
+ "Years": {
+  "max": 1963,
+  "min": 1957
+ },
+ "defaultPaintName1": "Bianco Perla",
+ "defaultPaintName2": "Bianco Perla",
+ "defaultPaintName3": "Bianco Perla",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 54 kW motor, single-speed gear and a 35 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 74,
+ "Torque": 107,
+ "Value": 27750,
+ "Population": 2000
+}

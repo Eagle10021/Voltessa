@@ -1,0 +1,27 @@
+{
+ "BoundingBox": [
+  [
+   -0.65,
+   -2.32,
+   -0.255
+  ],
+  [
+   1.27,
+   2.565,
+   1.13
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 1566,
+ "defaultPaintName1": "Cream",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 113 kW motor, single-speed gear and a 60 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 154,
+ "Torque": 241,
+ "Value": 43000,
+ "Population": 2000
+}

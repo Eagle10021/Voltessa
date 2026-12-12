@@ -1,0 +1,28 @@
+{
+ "BoundingBox": [
+  [
+   -0.73,
+   -2.12,
+   -0.17
+  ],
+  [
+   1.39,
+   2.33,
+   1.16
+  ]
+ ],
+ "Body Style": "Coupe",
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 1551,
+ "defaultPaintName1": "Dusk",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 321 kW motor, single-speed gear and a 60 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 436,
+ "Torque": 562,
+ "Value": 82000,
+ "Population": 2000
+}

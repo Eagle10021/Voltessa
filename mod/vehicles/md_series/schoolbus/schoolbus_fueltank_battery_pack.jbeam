@@ -1,0 +1,1004 @@
+{
+ "schoolbus_fueltank_battery_pack": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Battery Pack (205 kWh)",
+   "value": 30750
+  },
+  "slotType": "schoolbus_fueltank",
+  "energyStorage": [
+   [
+    "type",
+    "name"
+   ],
+   [
+    "electricBattery",
+    "mainBattery"
+   ]
+  ],
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "schoolbus_fueltank",
+    [
+     "schoolbus_fueltank"
+    ]
+   ],
+   [
+    "schoolbus_fueltank_cage",
+    [
+     "schoolbus_fueltank"
+    ]
+   ]
+  ],
+  "slidenodes": [
+   [
+    "id:",
+    "railName",
+    "attached",
+    "fixToRail",
+    "tolerance",
+    "spring",
+    "strength",
+    "capStrength"
+   ],
+   [
+    "ftm1r",
+    "FtMountR1",
+    true,
+    true,
+    0,
+    8100100,
+    "FLT_MAX",
+    "FLT_MAX"
+   ],
+   [
+    "ftm2r",
+    "FtMountR1",
+    true,
+    true,
+    0,
+    8100100,
+    "FLT_MAX",
+    "FLT_MAX"
+   ],
+   [
+    "ftm3r",
+    "FtMountR2",
+    true,
+    true,
+    0,
+    8100100,
+    "FLT_MAX",
+    "FLT_MAX"
+   ],
+   [
+    "ftm4r",
+    "FtMountR2",
+    true,
+    true,
+    0,
+    8100100,
+    "FLT_MAX",
+    "FLT_MAX"
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": true
+   },
+   {
+    "collision": true
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "nodeWeight": 4.0
+   },
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": false
+   },
+   {
+    "group": ""
+   },
+   [
+    "ftm1r",
+    -0.434,
+    0.8554,
+    0.95,
+    {
+     "nodeWeight": 62.57
+    }
+   ],
+   [
+    "ftm2r",
+    -0.434,
+    1.8558,
+    0.95,
+    {
+     "nodeWeight": 62.57
+    }
+   ],
+   [
+    "ftm3r",
+    -0.434,
+    0.8554,
+    0.69,
+    {
+     "nodeWeight": 62.57
+    }
+   ],
+   [
+    "ftm4r",
+    -0.434,
+    1.8558,
+    0.69,
+    {
+     "nodeWeight": 62.57
+    }
+   ],
+   {
+    "selfCollision": true
+   },
+   {
+    "collision": true
+   },
+   {
+    "group": [
+     "fueltank_collide",
+     "schoolbus_fueltank"
+    ]
+   },
+   {
+    "nodeWeight": 2.5
+   },
+   [
+    "ftfm_R",
+    -0.826,
+    0.593,
+    0.812,
+    {
+     "nodeWeight": 61.07
+    }
+   ],
+   [
+    "ftrm_R",
+    -0.826,
+    2.093,
+    0.812,
+    {
+     "nodeWeight": 61.07
+    }
+   ],
+   {
+    "nodeWeight": 2.5
+   },
+   [
+    "ft1r_R",
+    -0.464,
+    2.1,
+    0.619,
+    {
+     "nodeWeight": 61.07
+    }
+   ],
+   [
+    "ft2r_R",
+    -1.132,
+    2.1,
+    0.619,
+    {
+     "chemEnergy": 50,
+     "burnRate": 1.2,
+     "flashPoint": 220,
+     "vaporPoint": 97,
+     "specHeat": 0.03,
+     "selfIgnitionCoef": 0.004,
+     "smokePoint": 220,
+     "containerBeam": "fuelTank_R",
+     "nodeWeight": 61.07
+    }
+   ],
+   [
+    "ft3r_R",
+    -0.464,
+    2.1,
+    0.955,
+    {
+     "nodeWeight": 61.07
+    }
+   ],
+   [
+    "ft4r_R",
+    -1.132,
+    2.1,
+    0.955,
+    {
+     "chemEnergy": 50,
+     "burnRate": 1.2,
+     "flashPoint": 220,
+     "vaporPoint": 97,
+     "specHeat": 0.03,
+     "selfIgnitionCoef": 0.004,
+     "smokePoint": 220,
+     "containerBeam": "fuelTank_R",
+     "nodeWeight": 61.07
+    }
+   ],
+   [
+    "ft1m_R",
+    -0.464,
+    1.343,
+    0.619,
+    {
+     "chemEnergy": 50,
+     "burnRate": 1.2,
+     "flashPoint": 220,
+     "vaporPoint": 97,
+     "specHeat": 0.03,
+     "selfIgnitionCoef": 0.004,
+     "smokePoint": 220,
+     "containerBeam": "fuelTank_R",
+     "nodeWeight": 61.07
+    }
+   ],
+   [
+    "ft2m_R",
+    -1.132,
+    1.343,
+    0.619,
+    {
+     "nodeWeight": 61.07
+    }
+   ],
+   [
+    "ft3m_R",
+    -0.464,
+    1.343,
+    0.955,
+    {
+     "chemEnergy": 50,
+     "burnRate": 1.2,
+     "flashPoint": 220,
+     "vaporPoint": 97,
+     "specHeat": 0.03,
+     "selfIgnitionCoef": 0.004,
+     "smokePoint": 220,
+     "containerBeam": "fuelTank_R",
+     "nodeWeight": 61.07
+    }
+   ],
+   [
+    "ft4m_R",
+    -1.132,
+    1.343,
+    0.955,
+    {
+     "nodeWeight": 61.07
+    }
+   ],
+   [
+    "ft1f_R",
+    -0.464,
+    0.587,
+    0.619,
+    {
+     "nodeWeight": 61.07
+    }
+   ],
+   [
+    "ft2f_R",
+    -1.132,
+    0.587,
+    0.619,
+    {
+     "chemEnergy": 50,
+     "burnRate": 1.2,
+     "flashPoint": 220,
+     "vaporPoint": 97,
+     "specHeat": 0.03,
+     "selfIgnitionCoef": 0.004,
+     "smokePoint": 220,
+     "containerBeam": "fuelTank_R",
+     "nodeWeight": 61.07
+    }
+   ],
+   [
+    "ft3f_R",
+    -0.464,
+    0.587,
+    0.955,
+    {
+     "nodeWeight": 61.07
+    }
+   ],
+   [
+    "ft4f_R",
+    -1.132,
+    0.587,
+    0.955,
+    {
+     "chemEnergy": 50,
+     "burnRate": 1.2,
+     "flashPoint": 220,
+     "vaporPoint": 97,
+     "specHeat": 0.03,
+     "selfIgnitionCoef": 0.004,
+     "smokePoint": 220,
+     "containerBeam": "fuelTank_R",
+     "nodeWeight": 61.07
+    }
+   ],
+   {
+    "group": ""
+   },
+   {
+    "selfCollision": false
+   },
+   {
+    "nodeMaterial": "|NM_PLASTIC"
+   },
+   [
+    "ftn1_R",
+    -0.826,
+    0.83,
+    0.817,
+    {
+     "nodeWeight": 61.07
+    }
+   ],
+   [
+    "ftn2_R",
+    -0.826,
+    1.35,
+    0.817,
+    {
+     "nodeWeight": 61.07
+    }
+   ],
+   [
+    "ftn3_R",
+    -0.826,
+    1.87,
+    0.817,
+    {
+     "nodeWeight": 61.07
+    }
+   ],
+   {
+    "baseTemp": false,
+    "conductionRadius": false
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1,
+    "beamShortBound": 1
+   },
+   {
+    "beamSpring": 2001000,
+    "beamDamp": 130
+   },
+   {
+    "beamDeform": 40000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "ft1r_R",
+    "ft2r_R"
+   ],
+   [
+    "ft2r_R",
+    "ft4r_R"
+   ],
+   [
+    "ft4r_R",
+    "ft3r_R"
+   ],
+   [
+    "ft3r_R",
+    "ft1r_R"
+   ],
+   [
+    "ft1m_R",
+    "ft2m_R"
+   ],
+   [
+    "ft2m_R",
+    "ft4m_R"
+   ],
+   [
+    "ft4m_R",
+    "ft3m_R"
+   ],
+   [
+    "ft3m_R",
+    "ft1m_R"
+   ],
+   [
+    "ft1f_R",
+    "ft2f_R"
+   ],
+   [
+    "ft2f_R",
+    "ft4f_R"
+   ],
+   [
+    "ft4f_R",
+    "ft3f_R"
+   ],
+   [
+    "ft3f_R",
+    "ft1f_R"
+   ],
+   [
+    "ft1r_R",
+    "ft1m_R"
+   ],
+   [
+    "ft2r_R",
+    "ft2m_R"
+   ],
+   [
+    "ft3r_R",
+    "ft3m_R"
+   ],
+   [
+    "ft4r_R",
+    "ft4m_R"
+   ],
+   [
+    "ft1f_R",
+    "ft1m_R"
+   ],
+   [
+    "ft2f_R",
+    "ft2m_R"
+   ],
+   [
+    "ft3f_R",
+    "ft3m_R"
+   ],
+   [
+    "ft4f_R",
+    "ft4m_R"
+   ],
+   {
+    "beamDeform": 15000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "ft1f_R",
+    "ftfm_R"
+   ],
+   [
+    "ft2f_R",
+    "ftfm_R"
+   ],
+   [
+    "ft3f_R",
+    "ftfm_R"
+   ],
+   [
+    "ft4f_R",
+    "ftfm_R"
+   ],
+   [
+    "ft1r_R",
+    "ftrm_R"
+   ],
+   [
+    "ft2r_R",
+    "ftrm_R"
+   ],
+   [
+    "ft3r_R",
+    "ftrm_R"
+   ],
+   [
+    "ft4r_R",
+    "ftrm_R"
+   ],
+   [
+    "ft1r_R",
+    "ft2m_R"
+   ],
+   [
+    "ft2r_R",
+    "ft1m_R"
+   ],
+   [
+    "ft1f_R",
+    "ft2m_R"
+   ],
+   [
+    "ft2f_R",
+    "ft1m_R"
+   ],
+   [
+    "ft1r_R",
+    "ft3m_R"
+   ],
+   [
+    "ft3r_R",
+    "ft1m_R"
+   ],
+   [
+    "ft1f_R",
+    "ft3m_R"
+   ],
+   [
+    "ft3f_R",
+    "ft1m_R"
+   ],
+   [
+    "ft4r_R",
+    "ft2m_R"
+   ],
+   [
+    "ft2r_R",
+    "ft4m_R"
+   ],
+   [
+    "ft4f_R",
+    "ft2m_R"
+   ],
+   [
+    "ft2f_R",
+    "ft4m_R"
+   ],
+   [
+    "ft4r_R",
+    "ft3m_R"
+   ],
+   [
+    "ft3r_R",
+    "ft4m_R"
+   ],
+   [
+    "ft4f_R",
+    "ft3m_R"
+   ],
+   [
+    "ft3f_R",
+    "ft4m_R"
+   ],
+   [
+    "ft1m_R",
+    "ftfm_R"
+   ],
+   [
+    "ft2m_R",
+    "ftfm_R"
+   ],
+   [
+    "ft3m_R",
+    "ftfm_R"
+   ],
+   [
+    "ft4m_R",
+    "ftfm_R"
+   ],
+   [
+    "ft1m_R",
+    "ftrm_R"
+   ],
+   [
+    "ft2m_R",
+    "ftrm_R"
+   ],
+   [
+    "ft3m_R",
+    "ftrm_R"
+   ],
+   [
+    "ft4m_R",
+    "ftrm_R"
+   ],
+   {
+    "beamDeform": 15000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "ft1r_R",
+    "ft1f_R"
+   ],
+   [
+    "ft2r_R",
+    "ft2f_R"
+   ],
+   [
+    "ft3r_R",
+    "ft3f_R"
+   ],
+   [
+    "ft4r_R",
+    "ft4f_R"
+   ],
+   {
+    "beamSpring": 200800,
+    "beamDamp": 160
+   },
+   {
+    "beamDeform": 25000,
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "breakGroup": "fueltank_a_R"
+   },
+   {
+    "breakGroupType": 1
+   },
+   [
+    "ftn1_R",
+    "ft1f_R"
+   ],
+   [
+    "ftn1_R",
+    "ft2f_R"
+   ],
+   [
+    "ftn1_R",
+    "ft3f_R"
+   ],
+   [
+    "ftn2_R",
+    "ft1m_R"
+   ],
+   [
+    "ftn2_R",
+    "ft2m_R"
+   ],
+   [
+    "ftn2_R",
+    "ft3m_R"
+   ],
+   [
+    "ftn3_R",
+    "ft1r_R"
+   ],
+   [
+    "ftn3_R",
+    "ft2r_R"
+   ],
+   [
+    "ftn3_R",
+    "ft3r_R"
+   ],
+   {
+    "breakGroupType": 0
+   },
+   {
+    "beamSpring": 3500200,
+    "beamDamp": 200
+   },
+   {
+    "beamDeform": 35000,
+    "beamStrength": 125000
+   },
+   [
+    "ft1r_R",
+    "ftm2r",
+    {
+     "name": "fuelTank_R",
+     "containerBeam": "fuelTank_R"
+    }
+   ],
+   [
+    "ft1r_R",
+    "ftm4r"
+   ],
+   [
+    "ft2r_R",
+    "ftm2r"
+   ],
+   [
+    "ft2r_R",
+    "ftm4r"
+   ],
+   [
+    "ft3r_R",
+    "ftm2r"
+   ],
+   [
+    "ft3r_R",
+    "ftm4r"
+   ],
+   [
+    "ft4r_R",
+    "ftm2r"
+   ],
+   [
+    "ft4r_R",
+    "ftm4r"
+   ],
+   [
+    "ft1m_R",
+    "ftm3r"
+   ],
+   [
+    "ft2m_R",
+    "ftm1r"
+   ],
+   [
+    "ft2m_R",
+    "ftm3r"
+   ],
+   [
+    "ft3m_R",
+    "ftm1r"
+   ],
+   [
+    "ft3m_R",
+    "ftm3r"
+   ],
+   {
+    "breakGroup": "fueltank_b_R"
+   },
+   [
+    "ft1f_R",
+    "ftm1r"
+   ],
+   [
+    "ft1f_R",
+    "ftm3r"
+   ],
+   [
+    "ft2f_R",
+    "ftm1r"
+   ],
+   [
+    "ft2f_R",
+    "ftm3r"
+   ],
+   [
+    "ft3f_R",
+    "ftm1r"
+   ],
+   [
+    "ft3f_R",
+    "ftm3r"
+   ],
+   [
+    "ft4f_R",
+    "ftm1r"
+   ],
+   [
+    "ft4f_R",
+    "ftm3r"
+   ],
+   [
+    "ft1m_R",
+    "ftm1r"
+   ],
+   [
+    "ft1m_R",
+    "ftm2r"
+   ],
+   [
+    "ft1m_R",
+    "ftm4r"
+   ],
+   [
+    "ft2m_R",
+    "ftm2r"
+   ],
+   [
+    "ft2m_R",
+    "ftm4r"
+   ],
+   [
+    "ft3m_R",
+    "ftm2r"
+   ],
+   [
+    "ft3m_R",
+    "ftm4r"
+   ],
+   {
+    "breakGroup": ""
+   },
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1,
+    "beamShortBound": 1
+   }
+  ],
+  "triangles": [
+   [
+    "id1:",
+    "id2:",
+    "id3:"
+   ],
+   {
+    "dragCoef": 5
+   },
+   {
+    "groundModel": "metal"
+   },
+   {
+    "group": "md_series_fueltank_R"
+   },
+   [
+    "ftfm_R",
+    "ft2f_R",
+    "ft1f_R"
+   ],
+   [
+    "ftfm_R",
+    "ft4f_R",
+    "ft2f_R"
+   ],
+   [
+    "ftfm_R",
+    "ft3f_R",
+    "ft4f_R"
+   ],
+   [
+    "ftfm_R",
+    "ft1f_R",
+    "ft3f_R"
+   ],
+   [
+    "ftrm_R",
+    "ft1r_R",
+    "ft2r_R"
+   ],
+   [
+    "ftrm_R",
+    "ft2r_R",
+    "ft4r_R"
+   ],
+   [
+    "ftrm_R",
+    "ft4r_R",
+    "ft3r_R"
+   ],
+   [
+    "ftrm_R",
+    "ft3r_R",
+    "ft1r_R"
+   ],
+   [
+    "ft1r_R",
+    "ft2m_R",
+    "ft2r_R"
+   ],
+   [
+    "ft2m_R",
+    "ft1r_R",
+    "ft1m_R"
+   ],
+   [
+    "ft1m_R",
+    "ft2f_R",
+    "ft2m_R"
+   ],
+   [
+    "ft2f_R",
+    "ft1m_R",
+    "ft1f_R"
+   ],
+   [
+    "ft3r_R",
+    "ft1m_R",
+    "ft1r_R"
+   ],
+   [
+    "ft1m_R",
+    "ft3r_R",
+    "ft3m_R"
+   ],
+   [
+    "ft3m_R",
+    "ft1f_R",
+    "ft1m_R"
+   ],
+   [
+    "ft1f_R",
+    "ft3m_R",
+    "ft3f_R"
+   ],
+   [
+    "ft4r_R",
+    "ft3m_R",
+    "ft3r_R"
+   ],
+   [
+    "ft3m_R",
+    "ft4r_R",
+    "ft4m_R"
+   ],
+   [
+    "ft4m_R",
+    "ft3f_R",
+    "ft3m_R"
+   ],
+   [
+    "ft3f_R",
+    "ft4m_R",
+    "ft4f_R"
+   ],
+   [
+    "ft2r_R",
+    "ft4m_R",
+    "ft4r_R"
+   ],
+   [
+    "ft4m_R",
+    "ft2r_R",
+    "ft2m_R"
+   ],
+   [
+    "ft2m_R",
+    "ft4f_R",
+    "ft4m_R"
+   ],
+   [
+    "ft4f_R",
+    "ft2m_R",
+    "ft2f_R"
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "variables": [
+   [
+    "name",
+    "type",
+    "unit",
+    "category",
+    "default",
+    "min",
+    "max",
+    "title",
+    "description"
+   ],
+   [
+    "$charge",
+    "range",
+    "kWh",
+    "Chassis",
+    184.5,
+    0,
+    205,
+    "Battery Charge",
+    "Initial battery charge",
+    {
+     "stepDis": 1
+    }
+   ]
+  ],
+  "mainBattery": {
+   "energyType": "electricEnergy",
+   "batteryCapacity": 205,
+   "startingCapacity": "$charge",
+   "breakTriggerBeam": "fuelTank_R"
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "BoundingBox": [
+  [
+   -0.816,
+   -1.883,
+   -0.1394
+  ],
+  [
+   1.416,
+   2.754,
+   1.001
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 1581,
+ "defaultPaintName1": "Giallo Metallizzato",
+ "defaultPaintName2": "Rosso",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 535 kW motor, single-speed gear and a 60 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 727,
+ "Torque": 733,
+ "Value": 234000,
+ "Population": 2000
+}

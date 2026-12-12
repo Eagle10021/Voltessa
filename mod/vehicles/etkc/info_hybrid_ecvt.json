@@ -1,0 +1,31 @@
+{
+ "BoundingBox": [
+  [
+   -0.73,
+   -2.12,
+   -0.17
+  ],
+  [
+   1.39,
+   2.33,
+   1.16
+  ]
+ ],
+ "Body Style": "Coupe",
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 1551,
+ "defaultPaintName1": "Dusk",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "Turbo",
+ "Power": 412,
+ "PowerPeakRPM": "6050 - 6550",
+ "Torque": 524,
+ "TorquePeakRPM": "1650 - 4850",
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 77000,
+ "Population": 3000
+}

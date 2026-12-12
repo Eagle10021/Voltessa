@@ -1,0 +1,30 @@
+{
+ "BoundingBox": [
+  [
+   -0.69,
+   -2.06,
+   -0.195
+  ],
+  [
+   1.33,
+   2.785,
+   1.542
+  ]
+ ],
+ "Config Type": "Service",
+ "Drivetrain": "FWD",
+ "Weight": 1316,
+ "defaultPaintName1": "Taxi Yellow",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 151,
+ "PowerPeakRPM": "5450 - 6050",
+ "Torque": 208,
+ "TorquePeakRPM": "3450 - 4900",
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 32000,
+ "Population": 3000
+}

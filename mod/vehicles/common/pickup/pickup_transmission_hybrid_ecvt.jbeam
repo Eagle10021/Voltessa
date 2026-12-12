@@ -1,0 +1,550 @@
+{
+ "pickup_transmission_hybrid_ecvt": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Hybrid e-CVT (planetary power-split)",
+   "value": 6050.0
+  },
+  "slotType": "pickup_transmission",
+  "slots": [
+   [
+    "type",
+    "default",
+    "description"
+   ],
+   [
+    "pickup_transfer_case",
+    "pickup_transfer_case_4WD",
+    "Transfer Case",
+    {
+     "coreSlot": true
+    }
+   ],
+   [
+    "pickup_transmission_hybrid_battery",
+    "pickup_transmission_hybrid_battery_regular",
+    "Hybrid Battery"
+   ]
+  ],
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "ecvtGearbox",
+    "gearbox",
+    "mainEngine",
+    1
+   ]
+  ],
+  "gearbox": {
+   "uiName": "Hybrid e-CVT",
+   "vehicleWeight": 2411,
+   "energyStorage": [
+    "hybridBattery"
+   ],
+   "friction": 1.66,
+   "dynamicFriction": 0.00168,
+   "parkLockTorque": 2500,
+   "gearboxNode:": "tra1"
+  },
+  "vehicleController": {
+   "shiftLogicName": "ecvtGearbox",
+   "automaticModes": "PRNDS",
+   "aggressionSmoothingDown": 0.5
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "hx_ring_pickup_transmission",
+    [
+     "pickup_engine"
+    ]
+   ],
+   [
+    "hx_box_pickup_transmission",
+    [
+     "pickup_engine"
+    ]
+   ],
+   [
+    "gavril_v8_pickup_transmission",
+    [
+     "pickup_engine",
+     "pickup_transmission"
+    ]
+   ]
+  ],
+  "components": {
+   "transmission": {
+    "disableBellHousingTris": true
+   }
+  },
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": true
+   },
+   {
+    "collision": true
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "nodeWeight": 20.92
+   },
+   {
+    "group": "pickup_transmission"
+   },
+   [
+    "tra1",
+    0.0,
+    -0.41,
+    0.46
+   ],
+   {
+    "nodeWeight": 13.95
+   },
+   [
+    "traCol1r",
+    -0.05,
+    -0.51,
+    0.42
+   ],
+   [
+    "traCol1",
+    0.0,
+    -0.51,
+    0.52
+   ],
+   [
+    "traCol1l",
+    0.05,
+    -0.51,
+    0.42
+   ],
+   {
+    "nodeWeight": 20.92
+   },
+   [
+    "traCol2r",
+    -0.1,
+    -1.14,
+    0.4
+   ],
+   [
+    "traCol2",
+    0.0,
+    -1.1,
+    0.64
+   ],
+   [
+    "traCol2l",
+    0.1,
+    -1.14,
+    0.4
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 12100100,
+    "beamDamp": 800
+   },
+   {
+    "beamDeform": 175000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tra1",
+    "e1r"
+   ],
+   [
+    "tra1",
+    "e3r"
+   ],
+   [
+    "tra1",
+    "e1l"
+   ],
+   [
+    "tra1",
+    "e3l"
+   ],
+   [
+    "traCol2",
+    "e1r"
+   ],
+   [
+    "traCol2",
+    "e3r"
+   ],
+   [
+    "traCol2",
+    "e1l"
+   ],
+   [
+    "traCol2",
+    "e3l"
+   ],
+   [
+    "traCol2r",
+    "e1r"
+   ],
+   [
+    "traCol2r",
+    "e3r"
+   ],
+   [
+    "traCol2r",
+    "e1l"
+   ],
+   [
+    "traCol2r",
+    "e3l"
+   ],
+   [
+    "traCol2l",
+    "e1r"
+   ],
+   [
+    "traCol2l",
+    "e3r"
+   ],
+   [
+    "traCol2l",
+    "e1l"
+   ],
+   [
+    "traCol2l",
+    "e3l"
+   ],
+   [
+    "traCol2",
+    "e2r"
+   ],
+   [
+    "traCol2",
+    "e4r"
+   ],
+   [
+    "traCol2",
+    "e2l"
+   ],
+   [
+    "traCol2",
+    "e4l"
+   ],
+   [
+    "traCol2r",
+    "e2r"
+   ],
+   [
+    "traCol2r",
+    "e4r"
+   ],
+   [
+    "traCol2l",
+    "e2l"
+   ],
+   [
+    "traCol2l",
+    "e4l"
+   ],
+   {
+    "beamSpring": 10100100,
+    "beamDamp": 1200
+   },
+   {
+    "beamDeform": 175000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tra1",
+    "traCol1l"
+   ],
+   [
+    "tra1",
+    "traCol1r"
+   ],
+   [
+    "tra1",
+    "traCol1"
+   ],
+   [
+    "traCol2l",
+    "traCol1l"
+   ],
+   [
+    "traCol2",
+    "traCol1"
+   ],
+   [
+    "traCol2r",
+    "traCol1r"
+   ],
+   [
+    "traCol1r",
+    "traCol1"
+   ],
+   [
+    "traCol1",
+    "traCol1l"
+   ],
+   [
+    "traCol1l",
+    "traCol1r"
+   ],
+   [
+    "traCol2",
+    "traCol2l"
+   ],
+   [
+    "traCol2l",
+    "traCol2r"
+   ],
+   [
+    "traCol2r",
+    "traCol2"
+   ],
+   [
+    "traCol2",
+    "traCol1l"
+   ],
+   [
+    "traCol1",
+    "traCol2l"
+   ],
+   [
+    "traCol1r",
+    "traCol2"
+   ],
+   [
+    "traCol2r",
+    "traCol1"
+   ],
+   [
+    "traCol2r",
+    "traCol1l"
+   ],
+   [
+    "traCol1r",
+    "traCol2l"
+   ],
+   [
+    "tra1",
+    "traCol2r"
+   ],
+   [
+    "tra1",
+    "traCol2l"
+   ],
+   [
+    "tra1",
+    "traCol2"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "triangles": [
+   [
+    "id1:",
+    "id2:",
+    "id3:"
+   ],
+   {
+    "dragCoef": 1
+   },
+   {
+    "triangleType": "NORMALTYPE"
+   },
+   {
+    "externalCollisionBias": "out"
+   },
+   [
+    "traCol2",
+    "traCol1",
+    "traCol1r"
+   ],
+   [
+    "traCol1r",
+    "traCol2r",
+    "traCol2"
+   ],
+   [
+    "traCol1",
+    "traCol2",
+    "traCol2l"
+   ],
+   [
+    "traCol2l",
+    "traCol1l",
+    "traCol1"
+   ],
+   [
+    "traCol2r",
+    "traCol1r",
+    "traCol1l"
+   ],
+   [
+    "traCol2l",
+    "traCol2r",
+    "traCol1l"
+   ],
+   [
+    "traCol1",
+    "tra1",
+    "traCol1r"
+   ],
+   [
+    "tra1",
+    "traCol1l",
+    "traCol1r"
+   ],
+   [
+    "tra1",
+    "traCol1",
+    "traCol1l"
+   ],
+   [
+    "e1l",
+    "oilpan",
+    "traCol2l"
+   ],
+   [
+    "traCol2l",
+    "oilpan",
+    "traCol2r"
+   ],
+   [
+    "traCol2r",
+    "oilpan",
+    "e1r"
+   ],
+   [
+    "traCol2",
+    "traCol2r",
+    "e1r"
+   ],
+   [
+    "traCol2",
+    "e1l",
+    "traCol2l"
+   ],
+   [
+    "e3l",
+    "e1l",
+    "traCol2"
+   ],
+   [
+    "traCol2",
+    "e1r",
+    "e3r"
+   ],
+   [
+    "e3r",
+    "e3l",
+    "traCol2"
+   ],
+   {
+    "externalCollisionBias": ""
+   }
+  ],
+  "mainEngine": {
+   "electricsThrottleName": "ecvtEngineThrottle"
+  },
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "sound/AVAS",
+    {
+     "name": "AVAS"
+    }
+   ]
+  ],
+  "AVAS": {
+   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "warningMaxSpeed": 7,
+   "warningVolume": 0.3
+  },
+  "glowMap": {
+   "hx_flow": {
+    "simpleFunction": "hxFlow",
+    "off": "hx_flow",
+    "on": "hx_flow_on",
+    "on_intense": "hx_flow_regen"
+   },
+   "hx_core": {
+    "simpleFunction": "hxCore",
+    "off": "hx_core",
+    "on": "hx_core_on",
+    "on_intense": "hx_core_hot"
+   },
+   "hx_bar1": {
+    "simpleFunction": "hxBar1",
+    "off": "hx_bar1",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar2": {
+    "simpleFunction": "hxBar2",
+    "off": "hx_bar2",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar3": {
+    "simpleFunction": "hxBar3",
+    "off": "hx_bar3",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar4": {
+    "simpleFunction": "hxBar4",
+    "off": "hx_bar4",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar5": {
+    "simpleFunction": "hxBar5",
+    "off": "hx_bar5",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   }
+  }
+ }
+}

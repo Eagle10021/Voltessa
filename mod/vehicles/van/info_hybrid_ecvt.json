@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.65,
+   -1.35,
+   -0.4103
+  ],
+  [
+   1.75,
+   4.685,
+   1.73
+  ]
+ ],
+ "Body Style": "Van",
+ "Config Type": "Factory",
+ "Drivetrain": "4WD",
+ "Weight": 2771,
+ "Years": {
+  "max": 2005,
+  "min": 1993
+ },
+ "defaultPaintName1": "Pleasant Blue",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 268,
+ "PowerPeakRPM": "4450 - 5150",
+ "Torque": 492,
+ "TorquePeakRPM": "2550 - 3400",
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 52000,
+ "Population": 3000
+}

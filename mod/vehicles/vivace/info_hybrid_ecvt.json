@@ -1,0 +1,30 @@
+{
+ "BoundingBox": [
+  [
+   -0.85,
+   -1.84,
+   -0.233
+  ],
+  [
+   1.17,
+   2.489,
+   1.217
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "FWD",
+ "Weight": 1526,
+ "defaultPaintName1": "Rouge Carmin",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "Turbo",
+ "Power": 276,
+ "PowerPeakRPM": "4750 - 6200",
+ "Torque": 432,
+ "TorquePeakRPM": "1550 - 4400",
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 38900,
+ "Population": 3000
+}

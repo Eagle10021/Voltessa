@@ -1,0 +1,32 @@
+{
+ "BoundingBox": [
+  [
+   -0.55,
+   -1.47,
+   -0.3269
+  ],
+  [
+   1.65,
+   3.58,
+   1.44
+  ]
+ ],
+ "Body Style": "SUV",
+ "Config Type": "Factory",
+ "Drivetrain": "4WD",
+ "Weight": 2321,
+ "Years": {
+  "max": 2005,
+  "min": 1999
+ },
+ "defaultPaintName1": "Bermuda Blue",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 231 kW motor, single-speed gear and a 75 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 315,
+ "Torque": 484,
+ "Value": 67900,
+ "Population": 2000
+}

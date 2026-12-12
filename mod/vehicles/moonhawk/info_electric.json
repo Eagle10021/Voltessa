@@ -1,0 +1,32 @@
+{
+ "BoundingBox": [
+  [
+   -0.25,
+   -2.03,
+   -0.245
+  ],
+  [
+   1.795,
+   3.3,
+   1.16
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 1766,
+ "Years": {
+  "max": 1978,
+  "min": 1976
+ },
+ "defaultPaintName1": "Clay Red",
+ "defaultPaintName3": "Chrome",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 158 kW motor, single-speed gear and a 65 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 215,
+ "Torque": 292,
+ "Value": 51500,
+ "Population": 2000
+}

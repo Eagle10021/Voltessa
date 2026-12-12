@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.65,
+   -1.35,
+   -0.4103
+  ],
+  [
+   1.75,
+   4.685,
+   1.73
+  ]
+ ],
+ "Body Style": "Van",
+ "Config Type": "Factory",
+ "Drivetrain": "4WD",
+ "Weight": 2771,
+ "Years": {
+  "max": 2005,
+  "min": 1993
+ },
+ "defaultPaintName1": "Pleasant Blue",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 363,
+ "PowerPeakRPM": "4450 - 5150",
+ "Torque": 667,
+ "TorquePeakRPM": "2550 - 3400",
+ "Configuration": "PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 54500,
+ "Population": 3000
+}

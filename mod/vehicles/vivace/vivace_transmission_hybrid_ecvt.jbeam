@@ -1,0 +1,461 @@
+{
+ "vivace_transmission_hybrid_ecvt": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Hybrid e-CVT (planetary power-split)",
+   "value": 5950.0
+  },
+  "slotType": "vivace_transmission",
+  "components": {
+   "transmission": {
+    "disableBellHousingTris": true
+   }
+  },
+  "slots2": [
+   [
+    "name",
+    "allowTypes",
+    "denyTypes",
+    "default",
+    "description"
+   ],
+   [
+    "vivace_transfer_case",
+    [
+     "vivace_transfer_case"
+    ],
+    [],
+    "vivace_transfer_case_FWD",
+    "Transfer Case"
+   ],
+   [
+    "vivace_differential_F",
+    [
+     "vivace_differential_F"
+    ],
+    [],
+    "vivace_differential_F",
+    "Front Differential"
+   ],
+   [
+    "vivace_transmission_hybrid_battery",
+    [
+     "vivace_transmission_hybrid_battery"
+    ],
+    [],
+    "vivace_transmission_hybrid_battery_regular",
+    "Hybrid Battery"
+   ]
+  ],
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "ecvtGearbox",
+    "gearbox",
+    "mainEngine",
+    1
+   ]
+  ],
+  "gearbox": {
+   "uiName": "Hybrid e-CVT",
+   "vehicleWeight": 1536,
+   "energyStorage": [
+    "hybridBattery"
+   ],
+   "friction": 1.34,
+   "dynamicFriction": 0.00134,
+   "parkLockTorque": 2000,
+   "gearboxNode:": [
+    "tra1l"
+   ]
+  },
+  "vehicleController": {
+   "shiftLogicName": "ecvtGearbox",
+   "automaticModes": "PRNDS",
+   "aggressionSmoothingDown": 0.5
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "hx_ring_vivace_transmission",
+    [
+     "vivace_engine"
+    ]
+   ],
+   [
+    "hx_box_vivace_transmission",
+    [
+     "vivace_engine"
+    ]
+   ],
+   [
+    "vivace_transmission",
+    [
+     "vivace_engine",
+     "vivace_transmission"
+    ]
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "group": "vivace_transmission"
+   },
+   {
+    "nodeWeight": 13.5
+   },
+   [
+    "tra1r",
+    -0.29,
+    -1.375,
+    0.32
+   ],
+   [
+    "tra1l",
+    0.29,
+    -1.375,
+    0.32
+   ],
+   {
+    "nodeWeight": 2
+   },
+   {
+    "selfCollision": true
+   },
+   [
+    "tra2r",
+    0.37,
+    -1.44,
+    0.29
+   ],
+   [
+    "tra2l",
+    0.37,
+    -1.663,
+    0.305
+   ],
+   {
+    "group": ""
+   },
+   [
+    "em1l",
+    0.37,
+    -1.5,
+    0.53,
+    {
+     "nodeWeight": 3
+    }
+   ]
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 6001000,
+    "beamDamp": 300
+   },
+   {
+    "beamDeform": 175000,
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "deformGroup": "gearbox",
+    "deformationTriggerRatio": 0.001
+   },
+   [
+    "tra1l",
+    "e1r"
+   ],
+   [
+    "tra1l",
+    "e3l"
+   ],
+   [
+    "tra1l",
+    "e1l"
+   ],
+   [
+    "tra1l",
+    "e3r"
+   ],
+   [
+    "tra1r",
+    "e2r"
+   ],
+   [
+    "tra1r",
+    "e4l"
+   ],
+   [
+    "tra1r",
+    "e1r"
+   ],
+   [
+    "tra1r",
+    "e3l"
+   ],
+   [
+    "tra1r",
+    "e2l"
+   ],
+   [
+    "tra1r",
+    "e4r"
+   ],
+   [
+    "tra1r",
+    "tra1l"
+   ],
+   [
+    "tra2r",
+    "e1r"
+   ],
+   [
+    "tra2r",
+    "e3r"
+   ],
+   [
+    "tra2l",
+    "e1l"
+   ],
+   [
+    "tra2l",
+    "e3l"
+   ],
+   [
+    "tra2r",
+    "tra2l"
+   ],
+   [
+    "tra2r",
+    "tra1l"
+   ],
+   [
+    "tra2l",
+    "tra1l"
+   ],
+   [
+    "tra2r",
+    "em1l"
+   ],
+   [
+    "tra2l",
+    "em1l"
+   ],
+   {
+    "deformGroup": "",
+    "deformationTriggerRatio": ""
+   },
+   {
+    "beamSpring": 3401000,
+    "beamDamp": 150
+   },
+   {
+    "beamDeform": 90000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "em1l",
+    "e3l"
+   ],
+   [
+    "em1l",
+    "e3r"
+   ],
+   [
+    "em1l",
+    "e4l"
+   ],
+   [
+    "em1l",
+    "e4r"
+   ],
+   [
+    "em1l",
+    "e1r"
+   ],
+   [
+    "em1l",
+    "e1l"
+   ],
+   [
+    "em1l",
+    "e2l"
+   ],
+   [
+    "em1l",
+    "e2r"
+   ],
+   [
+    "em1l",
+    "tra1l"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "triangles": [
+   [
+    "id1:",
+    "id2:",
+    "id3:"
+   ],
+   {
+    "groundModel": "metal"
+   },
+   {
+    "dragCoef": 0
+   },
+   [
+    "em1l",
+    "tra2l",
+    "tra2r"
+   ],
+   [
+    "tra2l",
+    "e1l",
+    "e1r"
+   ],
+   [
+    "e1r",
+    "tra2r",
+    "tra2l"
+   ],
+   [
+    "em1l",
+    "tra2r",
+    "tra1l"
+   ],
+   [
+    "em1l",
+    "tra1l",
+    "e3r"
+   ],
+   [
+    "tra1l",
+    "e1r",
+    "e3r"
+   ],
+   [
+    "tra1l",
+    "tra2r",
+    "e1r"
+   ],
+   [
+    "e1l",
+    "tra2l",
+    "em1l"
+   ],
+   [
+    "em1l",
+    "e3l",
+    "e1l"
+   ],
+   [
+    "e3r",
+    "e3l",
+    "em1l"
+   ]
+  ],
+  "mainEngine": {
+   "electricsThrottleName": "ecvtEngineThrottle"
+  },
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "sound/AVAS",
+    {
+     "name": "AVAS"
+    }
+   ]
+  ],
+  "AVAS": {
+   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "warningMaxSpeed": 7,
+   "warningVolume": 0.3
+  },
+  "glowMap": {
+   "hx_flow": {
+    "simpleFunction": "hxFlow",
+    "off": "hx_flow",
+    "on": "hx_flow_on",
+    "on_intense": "hx_flow_regen"
+   },
+   "hx_core": {
+    "simpleFunction": "hxCore",
+    "off": "hx_core",
+    "on": "hx_core_on",
+    "on_intense": "hx_core_hot"
+   },
+   "hx_bar1": {
+    "simpleFunction": "hxBar1",
+    "off": "hx_bar1",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar2": {
+    "simpleFunction": "hxBar2",
+    "off": "hx_bar2",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar3": {
+    "simpleFunction": "hxBar3",
+    "off": "hx_bar3",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar4": {
+    "simpleFunction": "hxBar4",
+    "off": "hx_bar4",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar5": {
+    "simpleFunction": "hxBar5",
+    "off": "hx_bar5",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   }
+  }
+ }
+}

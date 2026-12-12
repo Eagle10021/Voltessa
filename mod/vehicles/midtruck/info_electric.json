@@ -1,0 +1,30 @@
+{
+ "BoundingBox": [
+  [
+   -0.6203,
+   -1.589,
+   -0.6296
+  ],
+  [
+   1.5169,
+   2.426,
+   1.465
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "4WD",
+ "Weight": 2061,
+ "Years": {
+  "max": 2007,
+  "min": 1989
+ },
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 144 kW motor, single-speed gear and a 75 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 196,
+ "Torque": 318,
+ "Value": 82000,
+ "Population": 2000
+}

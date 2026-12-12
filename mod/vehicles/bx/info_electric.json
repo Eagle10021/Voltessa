@@ -1,0 +1,28 @@
+{
+ "BoundingBox": [
+  [
+   -0.6993,
+   -2.047,
+   -0.1897
+  ],
+  [
+   1.1993,
+   2.3499,
+   1.0798
+  ]
+ ],
+ "Body Style": "Liftback",
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 1326,
+ "defaultPaintName1": "Seafoam Green",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 148 kW motor, single-speed gear and a 50 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 201,
+ "Torque": 270,
+ "Value": 40400,
+ "Population": 2000
+}

@@ -1,0 +1,27 @@
+{
+ "BoundingBox": [
+  [
+   -0.865,
+   -2.138,
+   -0.228
+  ],
+  [
+   1.265,
+   2.937,
+   1.252
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "AWD",
+ "Weight": 2001,
+ "defaultPaintName1": "canyon_sand",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 282 kW motor, single-speed gear and a 70 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 383,
+ "Torque": 602,
+ "Value": 48900,
+ "Population": 2000
+}

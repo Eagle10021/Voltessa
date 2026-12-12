@@ -1,0 +1,34 @@
+{
+ "BoundingBox": [
+  [
+   -0.55,
+   -1.61,
+   -0.3549
+  ],
+  [
+   1.65,
+   3.627,
+   1.92
+  ]
+ ],
+ "Body Style": "SUV",
+ "Config Type": "Custom",
+ "Drivetrain": "4WD",
+ "Weight": 2806,
+ "Years": {
+  "max": 2005,
+  "min": 1999
+ },
+ "Fuel Type": "Gasoline",
+ "Induction Type": "SC",
+ "Power": 519,
+ "PowerPeakRPM": "4250 - 5050",
+ "Torque": 934,
+ "TorquePeakRPM": "2950 - 3700",
+ "Configuration": "Off-Road H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 114000,
+ "Population": 3000
+}

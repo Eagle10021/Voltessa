@@ -1,0 +1,32 @@
+{
+ "BoundingBox": [
+  [
+   -0.29,
+   -2.03,
+   -0.228
+  ],
+  [
+   1.93,
+   3.32,
+   1.245
+  ]
+ ],
+ "Body Style": "Sedan",
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 1836,
+ "Years": {
+  "max": 1994,
+  "min": 1990
+ },
+ "defaultPaintName1": "Carbon Gray",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 196 kW motor, single-speed gear and a 65 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 266,
+ "Torque": 379,
+ "Value": 52000,
+ "Population": 2000
+}

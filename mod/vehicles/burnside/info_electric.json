@@ -1,0 +1,32 @@
+{
+ "BoundingBox": [
+  [
+   -0.35,
+   -2.14,
+   -0.26
+  ],
+  [
+   1.65,
+   3.07,
+   1.41
+  ]
+ ],
+ "Body Style": "Sedan",
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 1756,
+ "Years": {
+  "max": 1954,
+  "min": 1953
+ },
+ "defaultPaintName1": "Fiesta Yellow",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 147 kW motor, single-speed gear and a 65 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 200,
+ "Torque": 282,
+ "Value": 57500,
+ "Population": 2000
+}

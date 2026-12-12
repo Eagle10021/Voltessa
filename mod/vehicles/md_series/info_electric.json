@@ -1,0 +1,34 @@
+{
+ "BoundingBox": [
+  [
+   -0.826,
+   -1.155984,
+   -0.6904
+  ],
+  [
+   1.694,
+   8.1122,
+   2.8588
+  ]
+ ],
+ "Body Style": "Box Truck",
+ "Config Type": "Service",
+ "Drivetrain": "RWD",
+ "Weight": 8356,
+ "Years": {
+  "max": 1998,
+  "min": 1992
+ },
+ "defaultPaintName1": "Champagne",
+ "defaultPaintName2": "Black",
+ "defaultPaintName3": "Black",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 187 kW motor, single-speed gear and a 205 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 254,
+ "Torque": 308,
+ "Value": 98000,
+ "Population": 2000
+}

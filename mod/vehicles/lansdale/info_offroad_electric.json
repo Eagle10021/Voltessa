@@ -1,0 +1,32 @@
+{
+ "BoundingBox": [
+  [
+   -0.7272,
+   -1.969,
+   -0.2648
+  ],
+  [
+   1.529,
+   3.298,
+   1.67002
+  ]
+ ],
+ "Config Type": "Custom",
+ "Drivetrain": "AWD",
+ "Weight": 2096,
+ "Years": {
+  "max": 2002,
+  "min": 1996
+ },
+ "defaultPaintName1": "Gold Metallic",
+ "defaultPaintName2": "Satin Black",
+ "Configuration": "Off-Road EV (Electric)",
+ "Description": "Full electric conversion: 175 kW motor, single-speed gear and a 65 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 238,
+ "Torque": 339,
+ "Value": 78000,
+ "Population": 2000
+}

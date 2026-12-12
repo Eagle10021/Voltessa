@@ -1,0 +1,352 @@
+{
+ "etki_transmission_hybrid_ecvt": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Hybrid e-CVT (planetary power-split)",
+   "value": 5350.0
+  },
+  "slotType": "etki_transmission",
+  "slots2": [
+   [
+    "name",
+    "allowTypes",
+    "denyTypes",
+    "default",
+    "description"
+   ],
+   [
+    "etki_transfer_case",
+    [
+     "etki_transfer_case"
+    ],
+    [],
+    "etki_transfer_case_RWD",
+    "Transfer Case"
+   ],
+   [
+    "etki_transmission_hybrid_battery",
+    [
+     "etki_transmission_hybrid_battery"
+    ],
+    [],
+    "etki_transmission_hybrid_battery_regular",
+    "Hybrid Battery"
+   ]
+  ],
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "ecvtGearbox",
+    "gearbox",
+    "mainEngine",
+    1
+   ]
+  ],
+  "gearbox": {
+   "uiName": "Hybrid e-CVT",
+   "vehicleWeight": 1521,
+   "energyStorage": [
+    "hybridBattery"
+   ],
+   "friction": 1.31,
+   "dynamicFriction": 0.0013,
+   "parkLockTorque": 2000,
+   "gearboxNode:": [
+    "tra1"
+   ]
+  },
+  "vehicleController": {
+   "shiftLogicName": "ecvtGearbox",
+   "automaticModes": "PRNDS",
+   "aggressionSmoothingDown": 0.5
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "hx_box_etki_transmission",
+    [
+     "etki_engine"
+    ]
+   ],
+   [
+    "etki_transmission",
+    [
+     "etki_engine",
+     "etki_transmission"
+    ],
+    [],
+    {
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     }
+    }
+   ],
+   [
+    "etki_transmission_oilpan_at",
+    [
+     "etki_engine",
+     "etki_transmission"
+    ],
+    [],
+    {
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     }
+    }
+   ],
+   [
+    "etki_shifterbase_A",
+    [
+     "etki_body"
+    ],
+    [],
+    {
+     "pos": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     }
+    }
+   ]
+  ],
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "propAnimation/singleAxisLever",
+    {
+     "name": "singleAxisLever"
+    }
+   ],
+   [
+    "sound/AVAS",
+    {
+     "name": "AVAS"
+    }
+   ]
+  ],
+  "singleAxisLever": {
+   "gearCoordinates": [
+    [
+     "gearIndex",
+     "value"
+    ],
+    [
+     1,
+     0.0
+    ],
+    [
+     2,
+     0.2
+    ],
+    [
+     3,
+     0.4
+    ],
+    [
+     4,
+     0.6
+    ],
+    [
+     5,
+     0.8
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "shiftSoundNode:": [
+    "int_shft"
+   ],
+   "shiftSoundEventSingleAxisLever": "event:>Vehicle>Interior>Gearshift>automatic_04",
+   "shiftSoundVolumeSingleAxisLever": 0.5
+  },
+  "props": [
+   [
+    "func",
+    "mesh",
+    "idRef:",
+    "idX:",
+    "idY:",
+    "baseRotation",
+    "rotation",
+    "translation",
+    "min",
+    "max",
+    "offset",
+    "multiplier"
+   ],
+   [
+    "gearModeIndex",
+    "etki_shifter_A",
+    "f7r",
+    "f7l",
+    "f8r",
+    {
+     "x": 90,
+     "y": 0,
+     "z": 0
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    {
+     "x": 0,
+     "y": 0.2,
+     "z": 0.0
+    },
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "group": "etki_transmission"
+   },
+   {
+    "nodeWeight": 45.0
+   },
+   [
+    "tra1",
+    0.0,
+    -0.22,
+    0.4
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 20001000,
+    "beamDamp": 500
+   },
+   {
+    "beamDeform": 250000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tra1",
+    "e1r"
+   ],
+   [
+    "tra1",
+    "e3r"
+   ],
+   [
+    "tra1",
+    "e1l"
+   ],
+   [
+    "tra1",
+    "e3l"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "mainEngine": {
+   "electricsThrottleName": "ecvtEngineThrottle"
+  },
+  "AVAS": {
+   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "warningMaxSpeed": 7,
+   "warningVolume": 0.3
+  },
+  "glowMap": {
+   "hx_flow": {
+    "simpleFunction": "hxFlow",
+    "off": "hx_flow",
+    "on": "hx_flow_on",
+    "on_intense": "hx_flow_regen"
+   },
+   "hx_core": {
+    "simpleFunction": "hxCore",
+    "off": "hx_core",
+    "on": "hx_core_on",
+    "on_intense": "hx_core_hot"
+   },
+   "hx_bar1": {
+    "simpleFunction": "hxBar1",
+    "off": "hx_bar1",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar2": {
+    "simpleFunction": "hxBar2",
+    "off": "hx_bar2",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar3": {
+    "simpleFunction": "hxBar3",
+    "off": "hx_bar3",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar4": {
+    "simpleFunction": "hxBar4",
+    "off": "hx_bar4",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar5": {
+    "simpleFunction": "hxBar5",
+    "off": "hx_bar5",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   }
+  }
+ }
+}

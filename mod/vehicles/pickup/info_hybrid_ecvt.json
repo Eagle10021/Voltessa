@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.71,
+   -1.42,
+   -0.4103
+  ],
+  [
+   1.81,
+   4.06,
+   1.41
+  ]
+ ],
+ "Body Style": "Pickup",
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 2206,
+ "Years": {
+  "max": 2003,
+  "min": 1998
+ },
+ "defaultPaintName1": "White",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 291,
+ "PowerPeakRPM": "4600 - 5350",
+ "Torque": 507,
+ "TorquePeakRPM": "2600 - 3550",
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 53200,
+ "Population": 3000
+}

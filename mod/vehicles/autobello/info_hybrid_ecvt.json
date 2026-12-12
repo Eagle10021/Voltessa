@@ -1,0 +1,36 @@
+{
+ "BoundingBox": [
+  [
+   -0.595,
+   -1.51,
+   -0.22824
+  ],
+  [
+   0.905,
+   1.98,
+   1.215
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 776,
+ "Years": {
+  "max": 1963,
+  "min": 1957
+ },
+ "defaultPaintName1": "Bianco Perla",
+ "defaultPaintName2": "Bianco Perla",
+ "defaultPaintName3": "Bianco Perla",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 56,
+ "PowerPeakRPM": "2850 - 3450",
+ "Torque": 157,
+ "TorquePeakRPM": "1700 - 2500",
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 22750,
+ "Population": 3000
+}

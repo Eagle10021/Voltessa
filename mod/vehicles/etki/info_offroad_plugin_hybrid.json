@@ -1,0 +1,33 @@
+{
+ "BoundingBox": [
+  [
+   -0.64,
+   -1.9517,
+   -0.254
+  ],
+  [
+   1.28,
+   2.58,
+   1.6792
+  ]
+ ],
+ "Config Type": "Custom",
+ "Drivetrain": "RWD",
+ "Weight": 1976,
+ "Years": {
+  "max": 1989,
+  "min": 1985
+ },
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 287,
+ "PowerPeakRPM": "5050 - 5800",
+ "Torque": 418,
+ "TorquePeakRPM": "3150 - 4950",
+ "Configuration": "Off-Road PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 26500,
+ "Population": 3000
+}

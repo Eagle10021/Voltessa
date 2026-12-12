@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.7272,
+   -1.969,
+   -0.2648
+  ],
+  [
+   1.529,
+   3.298,
+   1.67002
+  ]
+ ],
+ "Config Type": "Custom",
+ "Drivetrain": "AWD",
+ "Weight": 2096,
+ "Years": {
+  "max": 2002,
+  "min": 1996
+ },
+ "defaultPaintName1": "Gold Metallic",
+ "defaultPaintName2": "Satin Black",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 212,
+ "PowerPeakRPM": "4100 - 4750",
+ "Torque": 398,
+ "TorquePeakRPM": "3000 - 3650",
+ "Configuration": "Off-Road H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 73000,
+ "Population": 3000
+}

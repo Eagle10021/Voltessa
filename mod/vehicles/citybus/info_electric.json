@@ -1,0 +1,28 @@
+{
+ "BoundingBox": [
+  [
+   -1,
+   -1.54,
+   -0.319
+  ],
+  [
+   2.11,
+   11.09,
+   2.675
+  ]
+ ],
+ "Config Type": "Service",
+ "Drivetrain": "RWD",
+ "Weight": 12291,
+ "defaultPaintName1": "White",
+ "defaultPaintName2": "Aquamarine",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 257 kW motor, single-speed gear and a 275 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 350,
+ "Torque": 453,
+ "Value": 459000,
+ "Population": 2000
+}

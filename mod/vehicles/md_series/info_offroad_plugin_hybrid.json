@@ -1,0 +1,38 @@
+{
+ "BoundingBox": [
+  [
+   -1.077,
+   -2.968,
+   -0.945
+  ],
+  [
+   2.003,
+   4.927,
+   2.41
+  ]
+ ],
+ "Body Style": "Bus",
+ "Brand": "Wentward",
+ "Config Type": "Service",
+ "Drivetrain": "4WD",
+ "Weight": 8216,
+ "Years": {
+  "max": 1992,
+  "min": 1986
+ },
+ "defaultPaintName1": "Black",
+ "defaultPaintName2": "Black",
+ "defaultPaintName3": "Black",
+ "Fuel Type": "Diesel",
+ "Induction Type": "Turbo",
+ "Power": 499,
+ "PowerPeakRPM": 2450,
+ "Torque": 1520,
+ "TorquePeakRPM": "1350 - 2050",
+ "Configuration": "Off-Road PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 241500,
+ "Population": 3000
+}

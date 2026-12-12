@@ -1,0 +1,358 @@
+{
+ "midtruck_transmission_diesel_hybrid_ecvt": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Hybrid e-CVT (planetary power-split)",
+   "value": 5420.0
+  },
+  "slotType": "midtruck_transmission_diesel",
+  "slots2": [
+   [
+    "name",
+    "allowTypes",
+    "denyTypes",
+    "default",
+    "description"
+   ],
+   [
+    "midtruck_propshaft",
+    [
+     "midtruck_propshaft"
+    ],
+    [],
+    "midtruck_propshaft",
+    "Propshaft"
+   ],
+   [
+    "midtruck_transmission_diesel_hybrid_battery",
+    [
+     "midtruck_transmission_diesel_hybrid_battery"
+    ],
+    [],
+    "midtruck_transmission_diesel_hybrid_battery_regular",
+    "Hybrid Battery"
+   ]
+  ],
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "ecvtGearbox",
+    "gearbox",
+    "mainEngine",
+    1
+   ]
+  ],
+  "gearbox": {
+   "uiName": "Hybrid e-CVT",
+   "vehicleWeight": 2851,
+   "energyStorage": [
+    "hybridBattery"
+   ],
+   "friction": 1.35,
+   "dynamicFriction": 0.00144,
+   "parkLockTorque": 4276,
+   "gearboxNode:": [
+    "tra1"
+   ]
+  },
+  "vehicleController": {
+   "shiftLogicName": "ecvtGearbox",
+   "automaticModes": "PRNDS",
+   "aggressionSmoothingDown": 0.5
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "hx_box_midtruck_transmission_diesel",
+    [
+     "midtruck_engine"
+    ]
+   ],
+   [
+    "midtruck_transmission_diesel",
+    [
+     "midtruck_engine",
+     "midtruck_transmission"
+    ]
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "nodeWeight": 9.0
+   },
+   {
+    "group": "midtruck_transmission"
+   },
+   [
+    "tra1",
+    -0.212,
+    -0.083,
+    0.603
+   ],
+   [
+    "tra2r",
+    -0.31,
+    -0.193,
+    0.538
+   ],
+   [
+    "tra2l",
+    -0.117,
+    -0.193,
+    0.538
+   ],
+   [
+    "tra3r",
+    -0.31,
+    -0.167,
+    0.714
+   ],
+   [
+    "tra3l",
+    -0.117,
+    -0.167,
+    0.714
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 4001000,
+    "beamDamp": 470
+   },
+   {
+    "beamDeform": 190000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tra3l",
+    "tra2l"
+   ],
+   [
+    "tra3r",
+    "tra2r"
+   ],
+   [
+    "tra2r",
+    "tra2l"
+   ],
+   [
+    "tra3l",
+    "tra3r"
+   ],
+   [
+    "tra3r",
+    "tra2l"
+   ],
+   [
+    "tra3l",
+    "tra2r"
+   ],
+   [
+    "tra1",
+    "tra2l"
+   ],
+   [
+    "tra1",
+    "tra3l"
+   ],
+   [
+    "tra1",
+    "tra2r"
+   ],
+   [
+    "tra1",
+    "tra3r"
+   ],
+   [
+    "tra1",
+    "e4r"
+   ],
+   [
+    "tra1",
+    "e2r"
+   ],
+   [
+    "tra1",
+    "e4l"
+   ],
+   [
+    "tra1",
+    "e2l"
+   ],
+   [
+    "tra2r",
+    "e4r"
+   ],
+   [
+    "tra2r",
+    "e2r"
+   ],
+   [
+    "tra2r",
+    "e4l"
+   ],
+   [
+    "tra2r",
+    "e2l"
+   ],
+   [
+    "tra2l",
+    "e4r"
+   ],
+   [
+    "tra2l",
+    "e2r"
+   ],
+   [
+    "tra2l",
+    "e4l"
+   ],
+   [
+    "tra2l",
+    "e2l"
+   ],
+   [
+    "tra3r",
+    "e4r"
+   ],
+   [
+    "tra3r",
+    "e2r"
+   ],
+   [
+    "tra3r",
+    "e4l"
+   ],
+   [
+    "tra3r",
+    "e2l"
+   ],
+   [
+    "tra3l",
+    "e4r"
+   ],
+   [
+    "tra3l",
+    "e2r"
+   ],
+   [
+    "tra3l",
+    "e4l"
+   ],
+   [
+    "tra3l",
+    "e2l"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "mainEngine": {
+   "electricsThrottleName": "ecvtEngineThrottle"
+  },
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "sound/AVAS",
+    {
+     "name": "AVAS"
+    }
+   ]
+  ],
+  "AVAS": {
+   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "warningMaxSpeed": 7,
+   "warningVolume": 0.3
+  },
+  "glowMap": {
+   "hx_flow": {
+    "simpleFunction": "hxFlow",
+    "off": "hx_flow",
+    "on": "hx_flow_on",
+    "on_intense": "hx_flow_regen"
+   },
+   "hx_core": {
+    "simpleFunction": "hxCore",
+    "off": "hx_core",
+    "on": "hx_core_on",
+    "on_intense": "hx_core_hot"
+   },
+   "hx_bar1": {
+    "simpleFunction": "hxBar1",
+    "off": "hx_bar1",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar2": {
+    "simpleFunction": "hxBar2",
+    "off": "hx_bar2",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar3": {
+    "simpleFunction": "hxBar3",
+    "off": "hx_bar3",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar4": {
+    "simpleFunction": "hxBar4",
+    "off": "hx_bar4",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar5": {
+    "simpleFunction": "hxBar5",
+    "off": "hx_bar5",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   }
+  }
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "BoundingBox": [
+  [
+   -0.68,
+   -2.05,
+   -0.225
+  ],
+  [
+   1.34,
+   2.62,
+   1.16
+  ]
+ ],
+ "Body Style": "Sedan",
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 1586,
+ "defaultPaintName1": "Obsidian Gray",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 246 kW motor, single-speed gear and a 60 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 335,
+ "Torque": 508,
+ "Value": 56000,
+ "Population": 2000
+}

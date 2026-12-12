@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.655,
+   -2.07,
+   -0.23
+  ],
+  [
+   1.315,
+   2.735,
+   1.15
+  ]
+ ],
+ "Body Style": "Wagon",
+ "Config Type": "Factory",
+ "Drivetrain": "AWD",
+ "Weight": 1746,
+ "Years": {
+  "max": 1993,
+  "min": 1989
+ },
+ "defaultPaintName1": "Steel Blue",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 169,
+ "PowerPeakRPM": "4650 - 5450",
+ "Torque": 280,
+ "TorquePeakRPM": "2850 - 4100",
+ "Configuration": "Off-Road H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 81900,
+ "Population": 3000
+}

@@ -1,0 +1,481 @@
+{
+ "hx_shell": {
+  "name": "hx_shell",
+  "mapTo": "hx_shell",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorMap": "/vehicles/common/hybrid_ecvt/hx_shell_b.color.png",
+    "normalMap": "/vehicles/common/hybrid_ecvt/hx_shell_nm.normal.png",
+    "roughnessMap": "/vehicles/common/hybrid_ecvt/hx_shell_r.data.png",
+    "metallicFactor": 0.8
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ },
+ "hx_metal": {
+  "name": "hx_metal",
+  "mapTo": "hx_metal",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorMap": "/vehicles/common/hybrid_ecvt/hx_metal_b.color.png",
+    "roughnessMap": "/vehicles/common/hybrid_ecvt/hx_metal_r.data.png",
+    "metallicFactor": 1
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ },
+ "hx_dark": {
+  "name": "hx_dark",
+  "mapTo": "hx_dark",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorFactor": [
+     0.025,
+     0.027,
+     0.03,
+     1
+    ],
+    "metallicFactor": 0.4,
+    "roughnessFactor": 0.5
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ },
+ "hx_copper": {
+  "name": "hx_copper",
+  "mapTo": "hx_copper",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorFactor": [
+     0.72,
+     0.3,
+     0.13,
+     1
+    ],
+    "metallicFactor": 1,
+    "roughnessFactor": 0.28
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ },
+ "hx_cable": {
+  "name": "hx_cable",
+  "mapTo": "hx_cable",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorFactor": [
+     0.95,
+     0.27,
+     0.02,
+     1
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.45
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ },
+ "hx_flow": {
+  "name": "hx_flow",
+  "mapTo": "hx_flow",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorFactor": [
+     0.03,
+     0.07,
+     0.09,
+     1
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.35
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ },
+ "hx_core": {
+  "name": "hx_core",
+  "mapTo": "hx_core",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorFactor": [
+     0.03,
+     0.07,
+     0.09,
+     1
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.35
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ },
+ "hx_bar1": {
+  "name": "hx_bar1",
+  "mapTo": "hx_bar1",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorFactor": [
+     0.03,
+     0.07,
+     0.09,
+     1
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.35
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ },
+ "hx_bar2": {
+  "name": "hx_bar2",
+  "mapTo": "hx_bar2",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorFactor": [
+     0.03,
+     0.07,
+     0.09,
+     1
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.35
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ },
+ "hx_bar3": {
+  "name": "hx_bar3",
+  "mapTo": "hx_bar3",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorFactor": [
+     0.03,
+     0.07,
+     0.09,
+     1
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.35
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ },
+ "hx_bar4": {
+  "name": "hx_bar4",
+  "mapTo": "hx_bar4",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorFactor": [
+     0.03,
+     0.07,
+     0.09,
+     1
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.35
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ },
+ "hx_bar5": {
+  "name": "hx_bar5",
+  "mapTo": "hx_bar5",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorFactor": [
+     0.03,
+     0.07,
+     0.09,
+     1
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.35
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ },
+ "hx_flow_on": {
+  "name": "hx_flow_on",
+  "mapTo": "hx_flow_on",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorFactor": [
+     0.01,
+     0.01,
+     0.01,
+     1
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     1,
+     1,
+     1
+    ],
+    "emissiveIntensityNits": 2500,
+    "glow": true,
+    "emissiveMap": "/vehicles/common/hybrid_ecvt/hx_flow_e.color.png",
+    "animFlags": 1,
+    "scrollDir": [
+     -1,
+     0
+    ],
+    "scrollSpeed": 0.5
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ },
+ "hx_flow_regen": {
+  "name": "hx_flow_regen",
+  "mapTo": "hx_flow_regen",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorFactor": [
+     0.01,
+     0.01,
+     0.01,
+     1
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     1,
+     1,
+     1
+    ],
+    "emissiveIntensityNits": 2500,
+    "glow": true,
+    "emissiveMap": "/vehicles/common/hybrid_ecvt/hx_regen_e.color.png",
+    "animFlags": 1,
+    "scrollDir": [
+     1,
+     0
+    ],
+    "scrollSpeed": 0.5
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ },
+ "hx_core_on": {
+  "name": "hx_core_on",
+  "mapTo": "hx_core_on",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorFactor": [
+     0.01,
+     0.01,
+     0.01,
+     1
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     0.1,
+     0.55,
+     1.0
+    ],
+    "emissiveIntensityNits": 500,
+    "glow": true
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ },
+ "hx_core_hot": {
+  "name": "hx_core_hot",
+  "mapTo": "hx_core_hot",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorFactor": [
+     0.01,
+     0.01,
+     0.01,
+     1
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     0.35,
+     0.85,
+     1.0
+    ],
+    "emissiveIntensityNits": 4000,
+    "glow": true
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ },
+ "hx_bar_on": {
+  "name": "hx_bar_on",
+  "mapTo": "hx_bar_on",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorFactor": [
+     0.01,
+     0.01,
+     0.01,
+     1
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     0.08,
+     1.0,
+     0.4
+    ],
+    "emissiveIntensityNits": 900,
+    "glow": true
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ },
+ "hx_bar_low": {
+  "name": "hx_bar_low",
+  "mapTo": "hx_bar_low",
+  "class": "Material",
+  "Stages": [
+   {
+    "baseColorFactor": [
+     0.01,
+     0.01,
+     0.01,
+     1
+    ],
+    "metallicFactor": 0,
+    "roughnessFactor": 0.35,
+    "emissiveFactor": [
+     1.0,
+     0.16,
+     0.02
+    ],
+    "emissiveIntensityNits": 1500,
+    "glow": true
+   },
+   {},
+   {},
+   {}
+  ],
+  "dynamicCubemap": true,
+  "materialTag0": "beamng",
+  "materialTag1": "vehicle",
+  "version": 1.5
+ }
+}

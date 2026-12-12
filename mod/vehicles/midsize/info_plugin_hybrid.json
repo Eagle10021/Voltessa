@@ -1,0 +1,30 @@
+{
+ "BoundingBox": [
+  [
+   -0.69,
+   -2.06,
+   -0.195
+  ],
+  [
+   1.33,
+   2.785,
+   1.542
+  ]
+ ],
+ "Config Type": "Service",
+ "Drivetrain": "FWD",
+ "Weight": 1316,
+ "defaultPaintName1": "Taxi Yellow",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 204,
+ "PowerPeakRPM": "5450 - 6050",
+ "Torque": 281,
+ "TorquePeakRPM": "3450 - 4900",
+ "Configuration": "PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 34500,
+ "Population": 3000
+}

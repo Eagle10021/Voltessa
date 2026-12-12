@@ -1,0 +1,30 @@
+{
+ "BoundingBox": [
+  [
+   -0.67,
+   -1.85,
+   -0.2
+  ],
+  [
+   1.23,
+   2.07,
+   1.13
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "FWD",
+ "Weight": 1056,
+ "defaultPaintName1": "Opal Green",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 169,
+ "PowerPeakRPM": "6000 - 6500",
+ "Torque": 219,
+ "TorquePeakRPM": "3200 - 4750",
+ "Configuration": "PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 28200,
+ "Population": 3000
+}

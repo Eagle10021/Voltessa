@@ -1,0 +1,30 @@
+{
+ "BoundingBox": [
+  [
+   -0.865,
+   -2.148,
+   -0.238
+  ],
+  [
+   1.265,
+   2.902,
+   1.252
+  ]
+ ],
+ "Config Type": "Custom",
+ "Drivetrain": "AWD",
+ "Weight": 2086,
+ "defaultPaintName1": "army_green",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "SC",
+ "Power": 435,
+ "PowerPeakRPM": "5700 - 6300",
+ "Torque": 578,
+ "TorquePeakRPM": "3700 - 4850",
+ "Configuration": "Off-Road H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 52300,
+ "Population": 3000
+}

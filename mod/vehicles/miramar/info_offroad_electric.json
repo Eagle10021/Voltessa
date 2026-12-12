@@ -1,0 +1,33 @@
+{
+ "BoundingBox": [
+  [
+   -0.545,
+   -1.6715,
+   -0.265
+  ],
+  [
+   1.185,
+   2.65,
+   1.19
+  ]
+ ],
+ "Config Type": "Rally",
+ "Drivetrain": "RWD",
+ "Weight": 1211,
+ "Years": {
+  "max": 1966,
+  "min": 1963
+ },
+ "defaultPaintName1": "Garnet Red",
+ "defaultPaintName2": "Crystal White",
+ "defaultPaintName3": "Black",
+ "Configuration": "Off-Road EV (Electric)",
+ "Description": "Full electric conversion: 205 kW motor, single-speed gear and a 45 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 278,
+ "Torque": 354,
+ "Value": 54000,
+ "Population": 2000
+}

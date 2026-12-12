@@ -1,0 +1,28 @@
+{
+ "citybus_air_compressor_electric": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Electric Air Compressor",
+   "value": 4600
+  },
+  "slotType": "citybus_air_compressor",
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "electricCompressor",
+    "airCompressor1",
+    "dummy",
+    0
+   ]
+  ],
+  "airCompressor1": {
+   "energyStorage": "mainAirTank",
+   "pumpDisplacement": 0.00045
+  }
+ }
+}

@@ -1,0 +1,411 @@
+{
+ "bolide_transaxle_hybrid_ecvt": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Hybrid e-CVT (planetary power-split)",
+   "value": 10700.0
+  },
+  "slotType": "bolide_transaxle",
+  "slots2": [
+   [
+    "name",
+    "allowTypes",
+    "denyTypes",
+    "default",
+    "description"
+   ],
+   [
+    "bolide_differential_R",
+    [
+     "bolide_differential_R"
+    ],
+    [],
+    "bolide_differential_R_LSD",
+    "Rear Differential"
+   ],
+   [
+    "bolide_transaxle_hybrid_battery",
+    [
+     "bolide_transaxle_hybrid_battery"
+    ],
+    [],
+    "bolide_transaxle_hybrid_battery_regular",
+    "Hybrid Battery"
+   ]
+  ],
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "ecvtGearbox",
+    "gearbox",
+    "mainEngine",
+    1
+   ]
+  ],
+  "gearbox": {
+   "uiName": "Hybrid e-CVT",
+   "vehicleWeight": 1356,
+   "energyStorage": [
+    "hybridBattery"
+   ],
+   "friction": 1.3,
+   "dynamicFriction": 0.0013,
+   "parkLockTorque": 2034
+  },
+  "vehicleController": {
+   "shiftLogicName": "ecvtGearbox",
+   "automaticModes": "PRNDS",
+   "aggressionSmoothingDown": 0.5
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "hx_box_bolide_transaxle",
+    [
+     "bolide_engine"
+    ]
+   ],
+   [
+    "bolide_transaxle",
+    [
+     "bolide_engine",
+     "bolide_transaxle"
+    ]
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "group": "bolide_transaxle"
+   },
+   {
+    "nodeWeight": 18.29
+   },
+   [
+    "tra1",
+    0.0,
+    1.26,
+    0.359
+   ],
+   [
+    "tra2r",
+    -0.113,
+    1.669,
+    0.45
+   ],
+   [
+    "tra2l",
+    0.113,
+    1.669,
+    0.45
+   ],
+   [
+    "tra3",
+    0.0,
+    1.669,
+    0.21
+   ],
+   {
+    "group": ""
+   },
+   {
+    "nodeWeight": 3.0
+   },
+   [
+    "tm1r",
+    -0.138,
+    1.4,
+    0.297
+   ],
+   [
+    "tm1l",
+    0.138,
+    1.4,
+    0.297
+   ]
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "deformLimitExpansion": 1.2
+   },
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 9501000,
+    "beamDamp": 250
+   },
+   {
+    "beamDeform": 1120000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "e2l",
+    "tra1"
+   ],
+   [
+    "e2r",
+    "tra1"
+   ],
+   [
+    "tra1",
+    "e4l"
+   ],
+   [
+    "tra1",
+    "e4r"
+   ],
+   [
+    "tra1",
+    "tra3"
+   ],
+   [
+    "tra1",
+    "tra2r"
+   ],
+   [
+    "tra1",
+    "tra2l"
+   ],
+   [
+    "tra2l",
+    "tra2r"
+   ],
+   [
+    "tra2r",
+    "tra3"
+   ],
+   [
+    "tra3",
+    "tra2l"
+   ],
+   [
+    "tra2r",
+    "e2r"
+   ],
+   [
+    "tra2r",
+    "e2l"
+   ],
+   [
+    "tra2r",
+    "e4r"
+   ],
+   [
+    "tra2r",
+    "e4l"
+   ],
+   [
+    "tra2l",
+    "e2l"
+   ],
+   [
+    "tra2l",
+    "e2r"
+   ],
+   [
+    "tra2l",
+    "e4r"
+   ],
+   [
+    "tra2l",
+    "e4l"
+   ],
+   [
+    "tra3",
+    "e2r"
+   ],
+   [
+    "tra3",
+    "e2l"
+   ],
+   [
+    "tra3",
+    "e4l"
+   ],
+   [
+    "tra3",
+    "e4r"
+   ],
+   {
+    "beamSpring": 2956300,
+    "beamDamp": 130.43
+   },
+   {
+    "beamDeform": 63000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tm1r",
+    "tra2r"
+   ],
+   [
+    "tm1r",
+    "tra2l"
+   ],
+   [
+    "tm1r",
+    "tra3"
+   ],
+   [
+    "tm1r",
+    "tra1"
+   ],
+   [
+    "tm1r",
+    "e2l"
+   ],
+   [
+    "tm1r",
+    "e2r"
+   ],
+   [
+    "tm1r",
+    "e4r"
+   ],
+   [
+    "tm1r",
+    "e4l"
+   ],
+   [
+    "tm1l",
+    "tra2r"
+   ],
+   [
+    "tm1l",
+    "tra2l"
+   ],
+   [
+    "tm1l",
+    "tra3"
+   ],
+   [
+    "tm1l",
+    "tra1"
+   ],
+   [
+    "tm1l",
+    "e2l"
+   ],
+   [
+    "tm1l",
+    "e2r"
+   ],
+   [
+    "tm1l",
+    "e4r"
+   ],
+   [
+    "tm1l",
+    "e4l"
+   ],
+   [
+    "tm1r",
+    "tm1l"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "mainEngine": {
+   "electricsThrottleName": "ecvtEngineThrottle"
+  },
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "sound/AVAS",
+    {
+     "name": "AVAS"
+    }
+   ]
+  ],
+  "AVAS": {
+   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "warningMaxSpeed": 7,
+   "warningVolume": 0.3
+  },
+  "glowMap": {
+   "hx_flow": {
+    "simpleFunction": "hxFlow",
+    "off": "hx_flow",
+    "on": "hx_flow_on",
+    "on_intense": "hx_flow_regen"
+   },
+   "hx_core": {
+    "simpleFunction": "hxCore",
+    "off": "hx_core",
+    "on": "hx_core_on",
+    "on_intense": "hx_core_hot"
+   },
+   "hx_bar1": {
+    "simpleFunction": "hxBar1",
+    "off": "hx_bar1",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar2": {
+    "simpleFunction": "hxBar2",
+    "off": "hx_bar2",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar3": {
+    "simpleFunction": "hxBar3",
+    "off": "hx_bar3",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar4": {
+    "simpleFunction": "hxBar4",
+    "off": "hx_bar4",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar5": {
+    "simpleFunction": "hxBar5",
+    "off": "hx_bar5",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   }
+  }
+ }
+}

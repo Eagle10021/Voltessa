@@ -1,0 +1,36 @@
+{
+ "BoundingBox": [
+  [
+   -0.6,
+   -1.5,
+   -0.3549
+  ],
+  [
+   1.7,
+   3.59,
+   1.64
+  ]
+ ],
+ "Body Style": "Pickup",
+ "Config Type": "Custom",
+ "Drivetrain": "4WD",
+ "Weight": 2681,
+ "Years": {
+  "max": 1997,
+  "min": 1992
+ },
+ "defaultPaintName1": "Oxide Red",
+ "defaultPaintName3": "Charcoal",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "SC",
+ "Power": 458,
+ "PowerPeakRPM": "3900 - 4450",
+ "Torque": 860,
+ "TorquePeakRPM": "3100 - 3750",
+ "Configuration": "Off-Road H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 94000,
+ "Population": 3000
+}

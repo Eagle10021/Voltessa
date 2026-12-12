@@ -1,0 +1,32 @@
+{
+ "BoundingBox": [
+  [
+   -0.647,
+   -1.778,
+   -0.212
+  ],
+  [
+   1.293,
+   2.578,
+   1.208
+  ]
+ ],
+ "Body Style": "Sedan",
+ "Config Type": "Factory",
+ "Drivetrain": "FWD",
+ "Weight": 1341,
+ "defaultPaintName1": "Silica White",
+ "defaultPaintName2": "Obsidian Gray",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 221,
+ "PowerPeakRPM": "5650 - 6750",
+ "Torque": 297,
+ "TorquePeakRPM": "3250 - 4950",
+ "Configuration": "PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 34500,
+ "Population": 3000
+}

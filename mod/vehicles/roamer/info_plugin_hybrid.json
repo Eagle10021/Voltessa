@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.55,
+   -1.47,
+   -0.3269
+  ],
+  [
+   1.65,
+   3.58,
+   1.44
+  ]
+ ],
+ "Body Style": "SUV",
+ "Config Type": "Factory",
+ "Drivetrain": "4WD",
+ "Weight": 2321,
+ "Years": {
+  "max": 2005,
+  "min": 1999
+ },
+ "defaultPaintName1": "Bermuda Blue",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 349,
+ "PowerPeakRPM": "4100 - 4900",
+ "Torque": 637,
+ "TorquePeakRPM": "3000 - 3800",
+ "Configuration": "PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 65400,
+ "Population": 3000
+}

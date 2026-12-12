@@ -1,0 +1,31 @@
+{
+ "BoundingBox": [
+  [
+   -0.33,
+   -1.314,
+   -0.2033
+  ],
+  [
+   1.15,
+   1.469,
+   1.318
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 456,
+ "defaultPaintName1": "Navy Blue",
+ "defaultPaintName2": "White",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 51,
+ "PowerPeakRPM": "5250 - 5850",
+ "Torque": 74,
+ "TorquePeakRPM": "2800 - 4650",
+ "Configuration": "PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 27500,
+ "Population": 3000
+}

@@ -1,0 +1,31 @@
+{
+ "BoundingBox": [
+  [
+   -0.6993,
+   -2.047,
+   -0.1897
+  ],
+  [
+   1.1993,
+   2.3499,
+   1.0798
+  ]
+ ],
+ "Body Style": "Liftback",
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 1326,
+ "defaultPaintName1": "Seafoam Green",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 171,
+ "PowerPeakRPM": "5000 - 5750",
+ "Torque": 252,
+ "TorquePeakRPM": "3250 - 4700",
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 35400,
+ "Population": 3000
+}

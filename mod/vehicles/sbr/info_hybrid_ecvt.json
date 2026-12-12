@@ -1,0 +1,30 @@
+{
+ "BoundingBox": [
+  [
+   -0.67,
+   -1.11,
+   -0.187
+  ],
+  [
+   1.33,
+   3.08,
+   1.07
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "AWD",
+ "Weight": 1511,
+ "defaultPaintName1": "Brilliance",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "Turbo",
+ "Power": 345,
+ "PowerPeakRPM": "6250 - 7000",
+ "Torque": 403,
+ "TorquePeakRPM": "4500 - 6050",
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 65000,
+ "Population": 3000
+}

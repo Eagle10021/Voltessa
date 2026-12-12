@@ -1,0 +1,34 @@
+{
+ "BoundingBox": [
+  [
+   -0.7272,
+   -1.919,
+   -0.2398
+  ],
+  [
+   1.529,
+   3.194,
+   1.514
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "FWD",
+ "Weight": 1836,
+ "Years": {
+  "max": 2007,
+  "min": 2003
+ },
+ "defaultPaintName1": "Dark Grey Metallic",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 255,
+ "PowerPeakRPM": "4900 - 5700",
+ "Torque": 388,
+ "TorquePeakRPM": "3250 - 4650",
+ "Configuration": "PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 46400,
+ "Population": 3000
+}

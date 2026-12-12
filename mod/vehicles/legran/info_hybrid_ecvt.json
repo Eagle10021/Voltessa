@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.655,
+   -2.07,
+   -0.223
+  ],
+  [
+   1.315,
+   2.735,
+   1.15
+  ]
+ ],
+ "Body Style": "Wagon",
+ "Config Type": "Factory",
+ "Drivetrain": "FWD",
+ "Weight": 1571,
+ "Years": {
+  "max": 1993,
+  "min": 1989
+ },
+ "defaultPaintName1": "Dusted Mica",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 143,
+ "PowerPeakRPM": "5200 - 5800",
+ "Torque": 252,
+ "TorquePeakRPM": "2850 - 3700",
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 47500,
+ "Population": 3000
+}

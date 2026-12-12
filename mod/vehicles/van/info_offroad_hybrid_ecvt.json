@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.65,
+   -1.43,
+   -0.375
+  ],
+  [
+   1.75,
+   4.177,
+   1.90963
+  ]
+ ],
+ "Body Style": "Van",
+ "Config Type": "Custom",
+ "Drivetrain": "4WD",
+ "Weight": 2826,
+ "Years": {
+  "max": 2017,
+  "min": 2006
+ },
+ "defaultPaintName1": "Black",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "SC",
+ "Power": 520,
+ "PowerPeakRPM": "4250 - 5050",
+ "Torque": 935,
+ "TorquePeakRPM": "2950 - 3700",
+ "Configuration": "Off-Road H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 104000,
+ "Population": 3000
+}

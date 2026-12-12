@@ -1,0 +1,27 @@
+{
+ "BoundingBox": [
+  [
+   -0.647,
+   -1.801,
+   -0.237
+  ],
+  [
+   1.293,
+   2.8242,
+   1.208
+  ]
+ ],
+ "Body Style": "Wagon",
+ "Config Type": "Custom",
+ "Drivetrain": "AWD",
+ "Weight": 1536,
+ "Configuration": "Off-Road EV (Electric)",
+ "Description": "Full electric conversion: 302 kW motor, single-speed gear and a 55 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 410,
+ "Torque": 492,
+ "Value": 75000,
+ "Population": 2000
+}

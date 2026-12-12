@@ -1,0 +1,31 @@
+{
+ "BoundingBox": [
+  [
+   -0.625,
+   -1.95,
+   -0.124
+  ],
+  [
+   1.33,
+   2.36,
+   0.983
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 1401,
+ "defaultPaintName1": "Argento",
+ "defaultPaintName2": "Blu Vibrante",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 370,
+ "PowerPeakRPM": "6900 - 7750",
+ "Torque": 384,
+ "TorquePeakRPM": "4650 - 7050",
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 244000,
+ "Population": 3000
+}

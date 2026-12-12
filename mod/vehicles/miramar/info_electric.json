@@ -1,0 +1,30 @@
+{
+ "BoundingBox": [
+  [
+   -0.5,
+   -1.7776,
+   -0.263
+  ],
+  [
+   1.14,
+   2.5424,
+   1.1915
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 1066,
+ "Years": {
+  "max": 1966,
+  "min": 1963
+ },
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 106 kW motor, single-speed gear and a 45 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 144,
+ "Torque": 184,
+ "Value": 39500,
+ "Population": 2000
+}

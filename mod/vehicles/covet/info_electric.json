@@ -1,0 +1,27 @@
+{
+ "BoundingBox": [
+  [
+   -0.67,
+   -1.85,
+   -0.2
+  ],
+  [
+   1.23,
+   2.07,
+   1.13
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "FWD",
+ "Weight": 1056,
+ "defaultPaintName1": "Opal Green",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 103 kW motor, single-speed gear and a 45 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 140,
+ "Torque": 178,
+ "Value": 30700,
+ "Population": 2000
+}

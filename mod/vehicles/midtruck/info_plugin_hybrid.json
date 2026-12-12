@@ -1,0 +1,33 @@
+{
+ "BoundingBox": [
+  [
+   -0.6203,
+   -1.589,
+   -0.6296
+  ],
+  [
+   1.5169,
+   2.426,
+   1.465
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "4WD",
+ "Weight": 2061,
+ "Years": {
+  "max": 2007,
+  "min": 1989
+ },
+ "Fuel Type": "Diesel",
+ "Induction Type": "Turbo",
+ "Power": 220,
+ "PowerPeakRPM": "3700 - 4500",
+ "Torque": 504,
+ "TorquePeakRPM": "2100 - 2700",
+ "Configuration": "PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 79500,
+ "Population": 3000
+}

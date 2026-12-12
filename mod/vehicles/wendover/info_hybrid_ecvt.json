@@ -1,0 +1,30 @@
+{
+ "BoundingBox": [
+  [
+   -0.682,
+   -2.29,
+   -0.228
+  ],
+  [
+   1.408,
+   2.77,
+   1.15
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "FWD",
+ "Weight": 1736,
+ "defaultPaintName1": "Dusted Mica",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 186,
+ "PowerPeakRPM": "4600 - 5250",
+ "Torque": 305,
+ "TorquePeakRPM": "3100 - 4000",
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 45000,
+ "Population": 3000
+}

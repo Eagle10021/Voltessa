@@ -1,0 +1,31 @@
+{
+ "BoundingBox": [
+  [
+   -0.33,
+   -1.314,
+   -0.2033
+  ],
+  [
+   1.15,
+   1.469,
+   1.318
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 456,
+ "defaultPaintName1": "Navy Blue",
+ "defaultPaintName2": "White",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 44,
+ "PowerPeakRPM": "5250 - 5850",
+ "Torque": 64,
+ "TorquePeakRPM": "2800 - 4650",
+ "Configuration": "H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 25000,
+ "Population": 3000
+}

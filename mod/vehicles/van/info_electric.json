@@ -1,0 +1,32 @@
+{
+ "BoundingBox": [
+  [
+   -0.65,
+   -1.35,
+   -0.4103
+  ],
+  [
+   1.75,
+   4.685,
+   1.73
+  ]
+ ],
+ "Body Style": "Van",
+ "Config Type": "Factory",
+ "Drivetrain": "4WD",
+ "Weight": 2771,
+ "Years": {
+  "max": 2005,
+  "min": 1993
+ },
+ "defaultPaintName1": "Pleasant Blue",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 194 kW motor, single-speed gear and a 90 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 264,
+ "Torque": 390,
+ "Value": 57000,
+ "Population": 2000
+}
