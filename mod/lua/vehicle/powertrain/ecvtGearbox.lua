@@ -370,13 +370,20 @@ local function updateGFX(device, dt)
   end
 
   local offset = (soc - device.chargeTarget) / device.chargeBand
-  device.lowCharge = sustaining and (soc - device.chargeTarget) / device.chargeBand < (device.lowCharge and -0.5 or -1)
+  --a regular hybrid starts charging a little below its target, a plug-in has a narrow band and uses all of it
+  device.lowCharge = sustaining and offset < (device.plugIn and (device.lowCharge and -0.5 or -1) or device.lowCharge and 0 or -0.4)
+  --once the engine runs it brings the charge back to the target, at a stop only a real gap keeps it on
+  device.charging = device.engineOn and sustaining and offset < 0 and (speed > 0.5 or device.lowCharge or offset < -0.25)
 
   --engine power request, stability and traction control cut it together with the motor
   local cut = min(values.throttleFactor or 1, engine.throttleFactor or 1)
   local drivePower = drive * cut * ringSpeed / 0.93
   --the engine makes what the wheels need and corrects the charge on the side
-  local chargeWish = sustaining and -balance * 10000 * device.chargeScale or 0
+  local chargeWish = sustaining and -balance * (balance < 0 and 16000 or 10000) * device.chargeScale or 0
+  if device.charging then
+    --without a minimum the last percent would take forever and the engine would never rest
+    chargeWish = max(chargeWish, 7000 * device.chargeScale)
+  end
   local load = sustaining and drivePower > electricPower * (device.engineOn and 0.6 or 1)
   device.loadTimer = load and device.loadTimer + dt or 0
   local request = drivePower + chargeWish
@@ -395,6 +402,8 @@ local function updateGFX(device, dt)
 
   device.engineTimer = device.engineTimer + dt
   local needed = device.kick or device.lowCharge or air or sport or load and (device.engineOn or device.loadTimer > 0.3)
+  --lifting off does not stop the engine at once, the next pull often follows within seconds
+  device.restTimer = (needed or device.charging) and 0 or device.restTimer + dt
   if not engineUsable then
     device.engineOn = false
   elseif device.netEngineOn ~= nil then
@@ -404,7 +413,7 @@ local function updateGFX(device, dt)
       device.engineTimer = 0
     end
   elseif device.engineOn then
-    if not needed and speed < device.maxElectricSpeed * 0.93 and device.engineTimer > (speed < 0.5 and 1.5 or device.minRunTime) then
+    if device.restTimer > (speed < 0.5 and 2 or device.offDelay) and speed < device.maxElectricSpeed * 0.93 and device.engineTimer > (speed < 0.5 and 1.5 or device.minRunTime) then
       device.engineOn = false
       device.engineTimer = 0
     end
@@ -425,7 +434,7 @@ local function updateGFX(device, dt)
     local power = request
     if not moving or speed < 1 and pedal < 0.05 then
       --standing still it only turns over lightly, and charges harder when the battery really needs it
-      power = device.lowCharge and max(power, 5000 * device.chargeScale) or min(max(power, 0), device.idlePower)
+      power = (device.lowCharge or device.charging) and max(power, 5000 * device.chargeScale) or min(max(power, 0), device.idlePower)
     elseif soc < 0.95 and balance < 0.9 then
       power = max(power, 5000 * device.chargeScale)
     end
@@ -705,6 +714,8 @@ local function resetState(device)
   device.engineTimer = 0
   device.streamTimer = 0
   device.lowCharge = false
+  device.charging = false
+  device.restTimer = 0
   device.targetAV = (device.engineMinRPM or 1000) * rpmToAV
   device.throttleTrim = 0
   device.engineThrottle = 0
@@ -777,6 +788,7 @@ local function new(jbeamData)
     kickPedal = jbeamData.kickdownPedal or 0.92,
     --engine management
     minRunTime = jbeamData.engineMinRunTime or 3,
+    offDelay = jbeamData.engineOffDelay or 4,
     maxElectricSpeed = (jbeamData.maxElectricSpeed or 135) / 3.6,
     speedLink = jbeamData.speedLink or 0.55,
     --park pawl
