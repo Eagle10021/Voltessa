@@ -293,6 +293,17 @@ local function updateGFX(device, dt)
     engine.outputTorqueState = device.engineTune or 1
   end
 
+  --a plug-in drives on its battery down to the limit and is a regular hybrid from there on, at that charge
+  if device.plugIn then
+    device.depleted = soc < device.chargeFloor + (device.depleted and 0.08 or 0)
+  end
+  local sustaining = device.depleted or not device.plugIn
+  --how far the charge is off its target, -1 is the point where the engine has to run
+  local balance = min(max((soc - device.chargeTarget) / device.chargeBand, -1), 1)
+  --a fuller battery lets the motor do more alone, an emptier one calls the engine earlier
+  local electricShare = balance > 0 and 0.62 + 0.3 * balance or 0.62 * (1 + 0.8 * balance)
+  local electricPower = max(device.electricPower * (1 + 0.8 * balance), electricShare * device.dischargeLimit * device.motorEfficiency)
+
   --driver demand at the ring gear
   local engineUsable = ignition and not engine.isDisabled and not engine.isBroken and device.enginePeakPower > 0
   local engineMax = engineUsable and device.enginePeakPower or 0
@@ -313,7 +324,16 @@ local function updateGFX(device, dt)
         end
         local normal = min(device.mg2MaxTorque, power / max(ringSpeed, 5), full)
         local knee = device.kickPedal - 0.05
-        drive = normal * min(effective / knee, 1) + (device.kick and full - normal or 0) * max((effective - knee) / (1 - knee), 0)
+        local share = min(effective / knee, 1)
+        if sustaining then
+          --the first part of the travel stays within what the battery covers, the rest brings in the engine
+          local alone = min(electricPower * 0.9 / max(ringSpeed, 5) / max(normal, 1), 1)
+          local travel = balance > 0 and 0.42 + 0.28 * balance or 0.42 * (1 + balance)
+          if alone < travel then
+            share = share < travel and share * alone / travel or alone + (share - travel) / (1 - travel) * (1 - alone)
+          end
+        end
+        drive = normal * share + (device.kick and full - normal or 0) * max((effective - knee) / (1 - knee), 0)
       end
     end
     local lift = 1 - min(pedal / 0.08, 1)
@@ -349,13 +369,6 @@ local function updateGFX(device, dt)
     device.kick = false
   end
 
-  --a plug-in drives on its battery down to the limit and is a regular hybrid from there on, at that charge
-  if device.plugIn then
-    device.depleted = soc < device.chargeFloor + (device.depleted and 0.08 or 0)
-  end
-  local sustaining = device.depleted or not device.plugIn
-  --how far the charge is off its target, -1 is the point where the engine has to run
-  local balance = min(max((soc - device.chargeTarget) / device.chargeBand, -1), 1)
   local offset = (soc - device.chargeTarget) / device.chargeBand
   device.lowCharge = sustaining and (soc - device.chargeTarget) / device.chargeBand < (device.lowCharge and -0.5 or -1)
 
@@ -364,8 +377,6 @@ local function updateGFX(device, dt)
   local drivePower = drive * cut * ringSpeed / 0.93
   --the engine makes what the wheels need and corrects the charge on the side
   local chargeWish = sustaining and -balance * 10000 * device.chargeScale or 0
-  --a fuller battery lets the motor do more alone, an emptier one calls the engine earlier
-  local electricPower = device.electricPower * (1 + 0.8 * balance)
   local load = sustaining and drivePower > electricPower * (device.engineOn and 0.6 or 1)
   device.loadTimer = load and device.loadTimer + dt or 0
   local request = drivePower + chargeWish
