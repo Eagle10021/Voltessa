@@ -56,12 +56,16 @@ local function updateTorque(device, dt)
 
   --driver demand, traction control acts on the drive part only
   local factor = min(electrics.values.throttleFactor or 1, engine.throttleFactor or 1)
-  local wantedRing = device.driveTorque * factor + device.dragTorque
-  device.ringTorque = approach(device.ringTorque, wantedRing, device.torqueSlew * dt)
+  device.ringTorque = approach(device.ringTorque, device.driveTorque + device.dragTorque, device.torqueSlew * dt)
+  --only the pedal is smoothed, a cut for a slipping wheel acts at once
+  local ringTorque = device.ringTorque * device.driveTorque > 0 and device.ringTorque * factor or device.ringTorque
+  --The traction control of the game measures wheel slip only while the engine throttle is open. With the engine off
+  --MG2 does the driving, so its demand is shown there. The engine sets its own value again on every step.
+  engine.throttle = max(engine.throttle or 0, device.driveDemand)
 
   local mg2Torque = 0
   if mode == "drive" or mode == "reverse" then
-    mg2Torque = min(max(device.ringTorque - ringShare, -device.mg2MaxTorque), device.mg2MaxTorque)
+    mg2Torque = min(max(ringTorque - ringShare, -device.mg2MaxTorque), device.mg2MaxTorque)
     local speed = max(abs(ring), 5)
     if mg2Torque * ring >= 0 then
       local limit = max(device.dischargeLimit + mg1Electric, 0) * device.motorEfficiency / speed
@@ -318,6 +322,7 @@ local function updateGFX(device, dt)
     drag = drag - direction * device.regenRequest
   end
   device.driveTorque = drive * direction
+  device.driveDemand = drive > 0 and max(pedal, 0.02) or 0
   device.dragTorque = drag
   device.torqueSlew = (900 + 1600 * max(pedal, min(device.regenRequest / max(device.maxRegenTorque, 1) * 2, 1))) * device.slewScale
 
@@ -656,6 +661,7 @@ local function resetState(device)
   device.wearFrictionCoef = 1
 
   device.ringTorque = 0
+  device.driveDemand = 0
   device.driveTorque = 0
   device.dragTorque = 0
   device.torqueSlew = 1000
