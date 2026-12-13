@@ -446,6 +446,10 @@ local function updateGFX(device, dt)
     if sport then
       ceiling = device.enginePeakRPM * min(device.speedLink + 0.15 + (0.85 - device.speedLink) * min(speed / (device.linkSpeed * 0.8), 1), 1)
     end
+    if device.kick then
+      --flooring it: the engine flares towards its peak power speed almost at once, as in a real power-split hybrid
+      ceiling = device.enginePeakRPM * min(0.8 + 0.2 * speed / (device.linkSpeed * 0.4), 1)
+    end
     if not sport and not device.kick then
       --everyday driving stays below the limit; long climbs that drain the battery lift it step by step
       local empty = sustaining and min(max((-1 - offset) / 0.75, 0), 1) or 0
@@ -453,7 +457,12 @@ local function updateGFX(device, dt)
       power = min(power, max(device.quietPower, engineMax * empty))
     end
     device.enginePowerRequest = power
-    target = max(min(operatingRPM(device, power), ceiling), device.engineMinRPM * (sport and 1.35 or 1)) * rpmToAV
+    local wantedRPM = operatingRPM(device, power)
+    if device.kick and power >= engineMax * 0.95 then
+      --full power is made at the peak power speed exactly, not at the first speed that comes close
+      wantedRPM = device.enginePeakRPM
+    end
+    target = max(min(wantedRPM, ceiling), device.engineMinRPM * (sport and 1.35 or 1)) * rpmToAV
 
     local running = engine.outputAV1 > device.fireAV
     engine.ignitionCoef = running and 1 or 0
@@ -483,7 +492,7 @@ local function updateGFX(device, dt)
   if device.engineOn then
     if target > device.targetAV then
       --starting is quick, after that the speed rises calmly
-      local rate = device.targetAV < device.engineMinRPM * rpmToAV and 500 or device.revRate * (0.35 + 0.65 * effective) * (sport and 1.4 or 1)
+      local rate = device.targetAV < device.engineMinRPM * rpmToAV and 500 or device.revRate * (0.35 + 0.65 * effective) * ((sport or device.kick) and 1.4 or 1)
       device.targetAV = min(device.targetAV + rate * dt, target)
     else
       device.targetAV = max(device.targetAV - device.revRate * 0.8 * dt, target)
