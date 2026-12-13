@@ -336,6 +336,12 @@
     {
      "name": "slipControl"
     }
+   ],
+   [
+    "ecvt/netSync",
+    {
+     "name": "ecvtNetSync"
+    }
    ]
   ],
   "AVAS": {

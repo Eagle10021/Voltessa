@@ -128,6 +128,12 @@ end
 --the first part of the brake pedal is electric, the pads only take what MG2 can not
 local function blendBrakes(dt)
   local values = electrics.values
+  if gearbox.netRegen then
+    --another player's vehicle: its brake pedal arrives without the electric part, which is sent on its own
+    gearbox.regenRequest = min(gearbox.netRegen * gearbox.maxRegenTorque, gearbox.regenCapacity)
+    values.ecvtRegen = gearbox.regenRequest
+    return
+  end
   local request = 0
   local demand = M.brake > 0 and frictionTorque(M.brake) or 0
   local allowed = M.throttle <= 0 and M.brake < 0.9 and not isActive(values.escActive) and not isActive(values.abs) and not isActive(values.absActive) and (values.parkingbrake or 0) < 0.1

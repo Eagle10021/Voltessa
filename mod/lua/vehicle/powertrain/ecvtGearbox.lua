@@ -397,6 +397,12 @@ local function updateGFX(device, dt)
   local needed = device.kick or device.lowCharge or air or sport or load and (device.engineOn or device.loadTimer > 0.3)
   if not engineUsable then
     device.engineOn = false
+  elseif device.netEngineOn ~= nil then
+    --a copy of another player's vehicle follows its owner
+    if device.engineOn ~= device.netEngineOn then
+      device.engineOn = device.netEngineOn
+      device.engineTimer = 0
+    end
   elseif device.engineOn then
     if not needed and speed < device.maxElectricSpeed * 0.93 and device.engineTimer > (speed < 0.5 and 1.5 or device.minRunTime) then
       device.engineOn = false
