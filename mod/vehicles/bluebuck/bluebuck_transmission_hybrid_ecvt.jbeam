@@ -163,6 +163,12 @@
     {
      "name": "AVAS"
     }
+   ],
+   [
+    "ecvt/slipControl",
+    {
+     "name": "slipControl"
+    }
    ]
   ],
   "AVAS": {

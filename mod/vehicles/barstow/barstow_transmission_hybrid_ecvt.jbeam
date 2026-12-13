@@ -80,6 +80,12 @@
     {
      "name": "AVAS"
     }
+   ],
+   [
+    "ecvt/slipControl",
+    {
+     "name": "slipControl"
+    }
    ]
   ],
   "singleAxisLever": {

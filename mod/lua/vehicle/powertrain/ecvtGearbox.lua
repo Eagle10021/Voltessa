@@ -59,6 +59,10 @@ local function updateTorque(device, dt)
   device.ringTorque = approach(device.ringTorque, device.driveTorque + device.dragTorque, device.torqueSlew * dt)
   --only the pedal is smoothed, a cut for a slipping wheel acts at once
   local ringTorque = device.ringTorque * device.driveTorque > 0 and device.ringTorque * factor or device.ringTorque
+  if device.driveTorque == 0 and ringTorque * ring < 0 then
+    --electric braking eases off before the tires lose the road
+    ringTorque = ringTorque * (electrics.values.ecvtRegenFactor or 1)
+  end
   --The traction control of the game measures wheel slip only while the engine throttle is open. With the engine off
   --MG2 does the driving, so its demand is shown there. The engine sets its own value again on every step.
   engine.throttle = max(engine.throttle or 0, device.driveDemand)

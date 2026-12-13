@@ -258,6 +258,12 @@
     {
      "name": "AVAS"
     }
+   ],
+   [
+    "ecvt/slipControl",
+    {
+     "name": "slipControl"
+    }
    ]
   ],
   "hPattern": {
