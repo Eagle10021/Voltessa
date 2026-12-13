@@ -32,7 +32,7 @@
   "midtruck_door_FR": "midtruck_door_FR",
   "midtruck_doorglass_FL": "midtruck_doorglass_FL",
   "midtruck_doorglass_FR": "midtruck_doorglass_FR",
-  "midtruck_engine": "midtruck_engine_electric_motor_197kw",
+  "midtruck_engine": "midtruck_engine_electric_motor",
   "midtruck_engine_cover": "midtruck_engine_cover",
   "midtruck_enginemounts_diesel": "midtruck_enginemounts_diesel",
   "midtruck_finaldrive_F": "midtruck_finaldrive_F_281",

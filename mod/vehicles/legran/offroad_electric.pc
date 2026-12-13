@@ -34,7 +34,7 @@
   "legran_doorpanel_RL": "legran_doorpanel_RL",
   "legran_doorpanel_RR": "legran_doorpanel_RR",
   "legran_driveshaft": "legran_driveshaft",
-  "legran_engine": "legran_engine_electric_motor_135kw",
+  "legran_engine": "legran_engine_electric_motor_210kw",
   "legran_fascia": "legran_fascia_b",
   "legran_fender_L": "legran_fender_L",
   "legran_fender_R": "legran_fender_R",

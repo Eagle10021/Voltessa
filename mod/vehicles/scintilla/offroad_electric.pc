@@ -39,7 +39,7 @@
   "scintilla_door_L_offroad": "scintilla_door_L_offroad",
   "scintilla_door_R_offroad": "scintilla_door_R_offroad",
   "scintilla_driveshaft_F": "scintilla_driveshaft_F",
-  "scintilla_engine": "scintilla_engine_electric_motor_358kw",
+  "scintilla_engine": "scintilla_engine_electric_motor_560kw",
   "scintilla_enginemounts_v8": "scintilla_enginemounts_v8_ultra",
   "scintilla_fascia_R": "scintilla_fascia_R_perf",
   "scintilla_fender_L_offroad": "scintilla_fender_L_offroad",

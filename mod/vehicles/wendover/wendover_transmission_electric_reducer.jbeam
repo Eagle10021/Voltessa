@@ -2,7 +2,7 @@
  "wendover_transmission_electric_reducer": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Single-Speed Reduction (electric motor only)",
+   "name": "Single-Speed Reduction (electric motor only), 205 km/h",
    "value": 900
   },
   "slotType": "wendover_transmission",
@@ -63,7 +63,7 @@
   ],
   "gearbox": {
    "uiName": "Reduction Gear",
-   "topSpeed": 59.4,
+   "topSpeed": 56.9,
    "friction": 1.46,
    "dynamicFriction": 0.0015,
    "torqueLossCoef": 0.015

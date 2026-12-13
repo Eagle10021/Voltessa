@@ -2,8 +2,8 @@
  "sunburst2_fueltank_battery_pack": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Battery Pack (55 kWh)",
-   "value": 8250
+   "name": "Battery Pack (64 kWh)",
+   "value": 9600
   },
   "slotType": "sunburst2_fueltank",
   "flexbodies": [
@@ -61,7 +61,7 @@
     0.34,
     {
      "collision": false,
-     "nodeWeight": 33.28
+     "nodeWeight": 46.72
     }
    ],
    [
@@ -71,7 +71,7 @@
     0.34,
     {
      "collision": false,
-     "nodeWeight": 33.28
+     "nodeWeight": 46.72
     }
    ],
    [
@@ -81,7 +81,7 @@
     0.34,
     {
      "collision": false,
-     "nodeWeight": 33.28
+     "nodeWeight": 46.72
     }
    ],
    [
@@ -90,7 +90,7 @@
     0.8,
     0.34,
     {
-     "nodeWeight": 33.28
+     "nodeWeight": 46.72
     }
    ],
    [
@@ -99,7 +99,7 @@
     0.8,
     0.34,
     {
-     "nodeWeight": 33.28
+     "nodeWeight": 46.72
     }
    ],
    [
@@ -108,7 +108,7 @@
     0.8,
     0.36,
     {
-     "nodeWeight": 33.28
+     "nodeWeight": 46.72
     }
    ],
    [
@@ -117,7 +117,7 @@
     1.2,
     0.36,
     {
-     "nodeWeight": 33.28
+     "nodeWeight": 46.72
     }
    ],
    [
@@ -126,7 +126,7 @@
     1.2,
     0.36,
     {
-     "nodeWeight": 33.28
+     "nodeWeight": 46.72
     }
    ],
    [
@@ -135,7 +135,7 @@
     1.2,
     0.36,
     {
-     "nodeWeight": 33.28
+     "nodeWeight": 46.72
     }
    ],
    {
@@ -406,9 +406,9 @@
     "range",
     "kWh",
     "Chassis",
-    49.5,
+    57.6,
     0,
-    55,
+    64,
     "Battery Charge",
     "Initial battery charge",
     {
@@ -418,7 +418,7 @@
   ],
   "mainBattery": {
    "energyType": "electricEnergy",
-   "batteryCapacity": 55,
+   "batteryCapacity": 64,
    "startingCapacity": "$charge",
    "breakTriggerBeam": "fuelTank"
   },

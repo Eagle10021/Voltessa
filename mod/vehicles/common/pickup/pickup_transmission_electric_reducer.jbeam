@@ -2,7 +2,7 @@
  "pickup_transmission_electric_reducer": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Single-Speed Reduction (electric motor only)",
+   "name": "Single-Speed Reduction (electric motor only), 180 km/h",
    "value": 900
   },
   "slotType": "pickup_transmission",
@@ -37,7 +37,7 @@
   ],
   "gearbox": {
    "uiName": "Reduction Gear",
-   "topSpeed": 67.4,
+   "topSpeed": 50.0,
    "friction": 1.66,
    "dynamicFriction": 0.00168,
    "torqueLossCoef": 0.015

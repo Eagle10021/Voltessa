@@ -2,8 +2,8 @@
  "md_series_fueltank_L_battery_pack": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Battery Pack (205 kWh)",
-   "value": 30750
+   "name": "Battery Pack (291 kWh)",
+   "value": 43650
   },
   "slotType": "md_series_fueltank_L",
   "slots2": [
@@ -947,9 +947,9 @@
     "range",
     "kWh",
     "Chassis",
-    184.5,
+    261.9,
     0,
-    205,
+    291,
     "Battery Charge",
     "Initial battery charge",
     {
@@ -959,7 +959,7 @@
   ],
   "mainBattery": {
    "energyType": "electricEnergy",
-   "batteryCapacity": 205,
+   "batteryCapacity": 291,
    "startingCapacity": "$charge",
    "breakTriggerBeam": "fuelTank_L"
   },

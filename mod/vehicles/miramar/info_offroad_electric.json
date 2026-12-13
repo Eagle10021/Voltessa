@@ -13,7 +13,7 @@
  ],
  "Config Type": "Rally",
  "Drivetrain": "RWD",
- "Weight": 1211,
+ "Weight": 1595,
  "Years": {
   "max": 1966,
   "min": 1963
@@ -22,12 +22,12 @@
  "defaultPaintName2": "Crystal White",
  "defaultPaintName3": "Black",
  "Configuration": "Off-Road EV (Electric)",
- "Description": "Full electric conversion: 205 kW motor, single-speed gear and a 45 kWh battery.",
+ "Description": "Full electric conversion: 160 kW motor, single-speed gear and a 59 kWh battery. Figures from the Nissan Leaf e+.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 278,
- "Torque": 354,
+ "Power": 218,
+ "Torque": 340,
  "Value": 54000,
  "Population": 2000
 }

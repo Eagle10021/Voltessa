@@ -13,7 +13,7 @@
  ],
  "Config Type": "Factory",
  "Drivetrain": "RWD",
- "Weight": 776,
+ "Weight": 1018,
  "Years": {
   "max": 1963,
   "min": 1957
@@ -22,12 +22,12 @@
  "defaultPaintName2": "Bianco Perla",
  "defaultPaintName3": "Bianco Perla",
  "Configuration": "EV (Electric)",
- "Description": "Full electric conversion: 54 kW motor, single-speed gear and a 35 kWh battery.",
+ "Description": "Full electric conversion: 87 kW motor, single-speed gear and a 37.3 kWh battery. Figures from the Fiat 500e (2024).",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 74,
- "Torque": 107,
+ "Power": 118,
+ "Torque": 220,
  "Value": 27750,
  "Population": 2000
 }

@@ -144,6 +144,10 @@ local function send()
     d.mg2Power = number(power / 1000, 2)
     d.mg2Torque = number(torque, 1)
   end
+  --drive unit and battery temperatures and accessory power from the e-CVT or the electric reduction gear
+  d.batteryTemp = number(e.evBatteryTemp, 1)
+  d.motorTemp = number(e.evMotorTemp, 1)
+  d.auxPower = number(e.evAuxPower, 2)
   d.faults = table.concat(faults, ",")
   udp:sendto(jsonEncode(d), "127.0.0.1", PORT)
 end

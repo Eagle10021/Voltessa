@@ -14,19 +14,19 @@
  "Body Style": "Sedan",
  "Config Type": "Factory",
  "Drivetrain": "RWD",
- "Weight": 1836,
+ "Weight": 2339,
  "Years": {
   "max": 1994,
   "min": 1990
  },
  "defaultPaintName1": "Carbon Gray",
  "Configuration": "EV (Electric)",
- "Description": "Full electric conversion: 196 kW motor, single-speed gear and a 65 kWh battery.",
+ "Description": "Full electric conversion: 239 kW motor, single-speed gear and a 77.4 kWh battery. Figures from the Hyundai Ioniq 6 Long Range AWD.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 266,
- "Torque": 379,
+ "Power": 325,
+ "Torque": 605,
  "Value": 52000,
  "Population": 2000
 }

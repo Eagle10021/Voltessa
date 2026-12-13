@@ -2,8 +2,8 @@
  "autobello_fueltank_battery_pack": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Battery Pack (35 kWh)",
-   "value": 5250
+   "name": "Battery Pack (37.3 kWh)",
+   "value": 5595.0
   },
   "slotType": "autobello_fueltank",
   "flexbodies": [
@@ -63,7 +63,7 @@
     0.69,
     {
      "collision": false,
-     "nodeWeight": 25.39
+     "nodeWeight": 35.64
     }
    ],
    {
@@ -78,7 +78,7 @@
     -1.17,
     0.5,
     {
-     "nodeWeight": 24.89
+     "nodeWeight": 35.14
     }
    ],
    [
@@ -87,7 +87,7 @@
     -1.02,
     0.57,
     {
-     "nodeWeight": 24.89
+     "nodeWeight": 35.14
     }
    ],
    [
@@ -96,7 +96,7 @@
     -1.17,
     0.5,
     {
-     "nodeWeight": 24.89
+     "nodeWeight": 35.14
     }
    ],
    [
@@ -105,7 +105,7 @@
     -1.17,
     0.5,
     {
-     "nodeWeight": 24.89
+     "nodeWeight": 35.14
     }
    ],
    [
@@ -114,7 +114,7 @@
     -1.02,
     0.57,
     {
-     "nodeWeight": 24.89
+     "nodeWeight": 35.14
     }
    ],
    [
@@ -123,7 +123,7 @@
     -1.02,
     0.57,
     {
-     "nodeWeight": 24.89
+     "nodeWeight": 35.14
     }
    ],
    {
@@ -481,9 +481,9 @@
     "range",
     "kWh",
     "Chassis",
-    31.5,
+    33.6,
     0,
-    35,
+    37.3,
     "Battery Charge",
     "Initial battery charge",
     {
@@ -493,7 +493,7 @@
   ],
   "mainBattery": {
    "energyType": "electricEnergy",
-   "batteryCapacity": 35,
+   "batteryCapacity": 37.3,
    "startingCapacity": "$charge",
    "breakTriggerBeam": "fuelTank"
   },

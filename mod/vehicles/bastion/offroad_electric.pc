@@ -33,7 +33,7 @@
   "bastion_doorpanel_RR": "bastion_doorpanel_RR",
   "bastion_driveshaft_F": "bastion_driveshaft_F",
   "bastion_driveshaft_R_awd": "bastion_driveshaft_R_awd",
-  "bastion_engine": "bastion_engine_electric_motor_358kw",
+  "bastion_engine": "bastion_engine_electric_motor",
   "bastion_enginemounts": "bastion_enginemounts",
   "bastion_fender_FL": "bastion_fender_FL_wide",
   "bastion_fender_FR": "bastion_fender_FR_wide",

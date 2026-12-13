@@ -42,7 +42,7 @@
   "van_doorpanel_FR": "",
   "van_driveshaft_F": "van_driveshaft_F",
   "van_driveshaft_R": "van_driveshaft_R",
-  "van_engine": "van_engine_electric_motor_327kw",
+  "van_engine": "van_engine_electric_motor",
   "van_fascia_F": "van_fascia_F_late",
   "van_fender_L": "van_fender_L",
   "van_fender_R": "van_fender_R",

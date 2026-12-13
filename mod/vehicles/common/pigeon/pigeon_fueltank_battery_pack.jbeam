@@ -2,8 +2,8 @@
  "pigeon_fueltank_battery_pack": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Battery Pack (25 kWh)",
-   "value": 3750
+   "name": "Battery Pack (20 kWh)",
+   "value": 3000
   },
   "slotType": "pigeon_fueltank",
   "flexbodies": [
@@ -63,7 +63,7 @@
     0.23,
     {
      "collision": false,
-     "nodeWeight": 19.58
+     "nodeWeight": 22.15
     }
    ],
    [
@@ -73,7 +73,7 @@
     0.26,
     {
      "collision": false,
-     "nodeWeight": 19.58
+     "nodeWeight": 22.15
     }
    ],
    [
@@ -82,7 +82,7 @@
     -0.06,
     0.23,
     {
-     "nodeWeight": 19.58
+     "nodeWeight": 22.15
     }
    ],
    [
@@ -91,7 +91,7 @@
     -0.06,
     0.26,
     {
-     "nodeWeight": 19.58
+     "nodeWeight": 22.15
     }
    ],
    {
@@ -112,7 +112,7 @@
     0.3,
     0.21,
     {
-     "nodeWeight": 19.6
+     "nodeWeight": 22.17
     }
    ],
    [
@@ -123,7 +123,7 @@
     {
      "collision": false,
      "selfCollision": false,
-     "nodeWeight": 19.6
+     "nodeWeight": 22.17
     }
    ],
    {
@@ -372,9 +372,9 @@
     "range",
     "kWh",
     "Chassis",
-    22.5,
+    18.0,
     0,
-    25,
+    20,
     "Battery Charge",
     "Initial battery charge",
     {
@@ -384,7 +384,7 @@
   ],
   "mainBattery": {
    "energyType": "electricEnergy",
-   "batteryCapacity": 25,
+   "batteryCapacity": 20,
    "startingCapacity": "$charge",
    "breakTriggerBeam": "fuelTank"
   },

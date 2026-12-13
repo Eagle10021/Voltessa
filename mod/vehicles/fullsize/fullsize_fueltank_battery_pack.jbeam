@@ -2,8 +2,8 @@
  "fullsize_fueltank_battery_pack": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Battery Pack (65 kWh)",
-   "value": 9750
+   "name": "Battery Pack (77.4 kWh)",
+   "value": 11610.0
   },
   "slotType": "fullsize_fueltank",
   "flexbodies": [
@@ -62,7 +62,7 @@
     0.45,
     {
      "collision": false,
-     "nodeWeight": 43.83
+     "nodeWeight": 56.4
     }
    ],
    [
@@ -72,7 +72,7 @@
     0.45,
     {
      "collision": false,
-     "nodeWeight": 43.83
+     "nodeWeight": 56.4
     }
    ],
    [
@@ -82,7 +82,7 @@
     0.45,
     {
      "collision": false,
-     "nodeWeight": 43.83
+     "nodeWeight": 56.4
     }
    ],
    [
@@ -92,7 +92,7 @@
     0.45,
     {
      "collision": false,
-     "nodeWeight": 43.83
+     "nodeWeight": 56.4
     }
    ],
    [
@@ -102,7 +102,7 @@
     0.45,
     {
      "collision": false,
-     "nodeWeight": 43.83
+     "nodeWeight": 56.4
     }
    ],
    [
@@ -112,7 +112,7 @@
     0.45,
     {
      "collision": false,
-     "nodeWeight": 43.83
+     "nodeWeight": 56.4
     }
    ],
    {
@@ -124,7 +124,7 @@
     2.08,
     0.45,
     {
-     "nodeWeight": 43.83
+     "nodeWeight": 56.4
     }
    ],
    [
@@ -133,7 +133,7 @@
     2.08,
     0.45,
     {
-     "nodeWeight": 43.83
+     "nodeWeight": 56.4
     }
    ],
    [
@@ -142,7 +142,7 @@
     2.48,
     0.45,
     {
-     "nodeWeight": 43.83
+     "nodeWeight": 56.4
     }
    ]
   ],
@@ -420,9 +420,9 @@
     "range",
     "kWh",
     "Chassis",
-    58.5,
+    69.7,
     0,
-    65,
+    77.4,
     "Battery Charge",
     "Initial battery charge",
     {
@@ -432,7 +432,7 @@
   ],
   "mainBattery": {
    "energyType": "electricEnergy",
-   "batteryCapacity": 65,
+   "batteryCapacity": 77.4,
    "startingCapacity": "$charge",
    "breakTriggerBeam": [
     "fuelTank",

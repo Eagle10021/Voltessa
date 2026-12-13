@@ -13,14 +13,14 @@
  ],
  "Config Type": "Factory",
  "Drivetrain": "RWD",
- "Weight": 521,
+ "Weight": 651,
  "Configuration": "EV (Electric)",
- "Description": "Full electric conversion: 36 kW motor, single-speed gear and a 25 kWh battery.",
+ "Description": "Full electric conversion: 31 kW motor, single-speed gear and a 20 kWh battery. Figures from the Mitsubishi Minicab EV.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 50,
- "Torque": 72,
+ "Power": 42,
+ "Torque": 195,
  "Value": 23000,
  "Population": 2000
 }

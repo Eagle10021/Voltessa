@@ -13,7 +13,7 @@
  ],
  "Config Type": "Factory",
  "Drivetrain": "RWD",
- "Weight": 1766,
+ "Weight": 2306,
  "Years": {
   "max": 1978,
   "min": 1976
@@ -21,12 +21,12 @@
  "defaultPaintName1": "Clay Red",
  "defaultPaintName3": "Chrome",
  "Configuration": "EV (Electric)",
- "Description": "Full electric conversion: 158 kW motor, single-speed gear and a 65 kWh battery.",
+ "Description": "Full electric conversion: 340 kW motor, single-speed gear and a 93.9 kWh battery. Figures from the Dodge Charger Daytona R/T.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 215,
- "Torque": 292,
+ "Power": 462,
+ "Torque": 548,
  "Value": 51500,
  "Population": 2000
 }

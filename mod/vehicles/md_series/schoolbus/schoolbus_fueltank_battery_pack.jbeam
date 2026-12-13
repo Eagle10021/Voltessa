@@ -2,8 +2,8 @@
  "schoolbus_fueltank_battery_pack": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Battery Pack (205 kWh)",
-   "value": 30750
+   "name": "Battery Pack (196 kWh)",
+   "value": 29400
   },
   "slotType": "schoolbus_fueltank",
   "energyStorage": [
@@ -124,7 +124,7 @@
     0.8554,
     0.95,
     {
-     "nodeWeight": 62.57
+     "nodeWeight": 64.0
     }
    ],
    [
@@ -133,7 +133,7 @@
     1.8558,
     0.95,
     {
-     "nodeWeight": 62.57
+     "nodeWeight": 64.0
     }
    ],
    [
@@ -142,7 +142,7 @@
     0.8554,
     0.69,
     {
-     "nodeWeight": 62.57
+     "nodeWeight": 64.0
     }
    ],
    [
@@ -151,7 +151,7 @@
     1.8558,
     0.69,
     {
-     "nodeWeight": 62.57
+     "nodeWeight": 64.0
     }
    ],
    {
@@ -175,7 +175,7 @@
     0.593,
     0.812,
     {
-     "nodeWeight": 61.07
+     "nodeWeight": 62.5
     }
    ],
    [
@@ -184,7 +184,7 @@
     2.093,
     0.812,
     {
-     "nodeWeight": 61.07
+     "nodeWeight": 62.5
     }
    ],
    {
@@ -196,7 +196,7 @@
     2.1,
     0.619,
     {
-     "nodeWeight": 61.07
+     "nodeWeight": 62.5
     }
    ],
    [
@@ -213,7 +213,7 @@
      "selfIgnitionCoef": 0.004,
      "smokePoint": 220,
      "containerBeam": "fuelTank_R",
-     "nodeWeight": 61.07
+     "nodeWeight": 62.5
     }
    ],
    [
@@ -222,7 +222,7 @@
     2.1,
     0.955,
     {
-     "nodeWeight": 61.07
+     "nodeWeight": 62.5
     }
    ],
    [
@@ -239,7 +239,7 @@
      "selfIgnitionCoef": 0.004,
      "smokePoint": 220,
      "containerBeam": "fuelTank_R",
-     "nodeWeight": 61.07
+     "nodeWeight": 62.5
     }
    ],
    [
@@ -256,7 +256,7 @@
      "selfIgnitionCoef": 0.004,
      "smokePoint": 220,
      "containerBeam": "fuelTank_R",
-     "nodeWeight": 61.07
+     "nodeWeight": 62.5
     }
    ],
    [
@@ -265,7 +265,7 @@
     1.343,
     0.619,
     {
-     "nodeWeight": 61.07
+     "nodeWeight": 62.5
     }
    ],
    [
@@ -282,7 +282,7 @@
      "selfIgnitionCoef": 0.004,
      "smokePoint": 220,
      "containerBeam": "fuelTank_R",
-     "nodeWeight": 61.07
+     "nodeWeight": 62.5
     }
    ],
    [
@@ -291,7 +291,7 @@
     1.343,
     0.955,
     {
-     "nodeWeight": 61.07
+     "nodeWeight": 62.5
     }
    ],
    [
@@ -300,7 +300,7 @@
     0.587,
     0.619,
     {
-     "nodeWeight": 61.07
+     "nodeWeight": 62.5
     }
    ],
    [
@@ -317,7 +317,7 @@
      "selfIgnitionCoef": 0.004,
      "smokePoint": 220,
      "containerBeam": "fuelTank_R",
-     "nodeWeight": 61.07
+     "nodeWeight": 62.5
     }
    ],
    [
@@ -326,7 +326,7 @@
     0.587,
     0.955,
     {
-     "nodeWeight": 61.07
+     "nodeWeight": 62.5
     }
    ],
    [
@@ -343,7 +343,7 @@
      "selfIgnitionCoef": 0.004,
      "smokePoint": 220,
      "containerBeam": "fuelTank_R",
-     "nodeWeight": 61.07
+     "nodeWeight": 62.5
     }
    ],
    {
@@ -361,7 +361,7 @@
     0.83,
     0.817,
     {
-     "nodeWeight": 61.07
+     "nodeWeight": 62.5
     }
    ],
    [
@@ -370,7 +370,7 @@
     1.35,
     0.817,
     {
-     "nodeWeight": 61.07
+     "nodeWeight": 62.5
     }
    ],
    [
@@ -379,7 +379,7 @@
     1.87,
     0.817,
     {
-     "nodeWeight": 61.07
+     "nodeWeight": 62.5
     }
    ],
    {
@@ -984,9 +984,9 @@
     "range",
     "kWh",
     "Chassis",
-    184.5,
+    176.4,
     0,
-    205,
+    196,
     "Battery Charge",
     "Initial battery charge",
     {
@@ -996,7 +996,7 @@
   ],
   "mainBattery": {
    "energyType": "electricEnergy",
-   "batteryCapacity": 205,
+   "batteryCapacity": 196,
    "startingCapacity": "$charge",
    "breakTriggerBeam": "fuelTank_R"
   }

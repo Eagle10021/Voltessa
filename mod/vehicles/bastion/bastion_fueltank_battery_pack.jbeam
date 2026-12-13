@@ -2,8 +2,8 @@
  "bastion_fueltank_battery_pack": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Battery Pack (70 kWh)",
-   "value": 10500
+   "name": "Battery Pack (93.9 kWh)",
+   "value": 14085.0
   },
   "slotType": "bastion_fueltank",
   "flexbodies": [
@@ -61,7 +61,7 @@
     0.34,
     {
      "collision": false,
-     "nodeWeight": 47.17
+     "nodeWeight": 60.5
     }
    ],
    [
@@ -71,7 +71,7 @@
     0.34,
     {
      "collision": false,
-     "nodeWeight": 47.17
+     "nodeWeight": 60.5
     }
    ],
    [
@@ -81,7 +81,7 @@
     0.34,
     {
      "collision": false,
-     "nodeWeight": 47.17
+     "nodeWeight": 60.5
     }
    ],
    {
@@ -93,7 +93,7 @@
     0.8,
     0.32,
     {
-     "nodeWeight": 47.17
+     "nodeWeight": 60.5
     }
    ],
    [
@@ -102,7 +102,7 @@
     0.8,
     0.32,
     {
-     "nodeWeight": 47.17
+     "nodeWeight": 60.5
     }
    ],
    [
@@ -111,7 +111,7 @@
     0.8,
     0.32,
     {
-     "nodeWeight": 47.17
+     "nodeWeight": 60.5
     }
    ],
    [
@@ -120,7 +120,7 @@
     0.93,
     0.33,
     {
-     "nodeWeight": 47.17
+     "nodeWeight": 60.5
     }
    ],
    [
@@ -129,7 +129,7 @@
     0.93,
     0.33,
     {
-     "nodeWeight": 47.17
+     "nodeWeight": 60.5
     }
    ],
    [
@@ -138,7 +138,7 @@
     0.93,
     0.33,
     {
-     "nodeWeight": 47.17
+     "nodeWeight": 60.5
     }
    ]
   ],
@@ -422,9 +422,9 @@
     "range",
     "kWh",
     "Chassis",
-    63.0,
+    84.5,
     0,
-    70,
+    93.9,
     "Battery Charge",
     "Initial battery charge",
     {
@@ -434,7 +434,7 @@
   ],
   "mainBattery": {
    "energyType": "electricEnergy",
-   "batteryCapacity": 70,
+   "batteryCapacity": 93.9,
    "startingCapacity": "$charge",
    "breakTriggerBeam": "fuelTank"
   },

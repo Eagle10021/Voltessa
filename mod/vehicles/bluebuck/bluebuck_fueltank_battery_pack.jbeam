@@ -2,8 +2,8 @@
  "bluebuck_fueltank_battery_pack": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Battery Pack (65 kWh)",
-   "value": 9750
+   "name": "Battery Pack (77.4 kWh)",
+   "value": 11610.0
   },
   "slotType": "bluebuck_fueltank",
   "flexbodies": [
@@ -61,7 +61,7 @@
     2.1,
     0.6,
     {
-     "nodeWeight": 36.57
+     "nodeWeight": 47.59
     }
    ],
    [
@@ -70,7 +70,7 @@
     2.1,
     0.3,
     {
-     "nodeWeight": 36.57
+     "nodeWeight": 47.59
     }
    ],
    {
@@ -100,7 +100,7 @@
     1.82,
     0.43,
     {
-     "nodeWeight": 35.23
+     "nodeWeight": 46.25
     }
    ],
    [
@@ -109,7 +109,7 @@
     1.93,
     0.43,
     {
-     "nodeWeight": 35.23
+     "nodeWeight": 46.25
     }
    ],
    [
@@ -118,7 +118,7 @@
     2.05,
     0.43,
     {
-     "nodeWeight": 35.23
+     "nodeWeight": 46.25
     }
    ],
    [
@@ -127,7 +127,7 @@
     2.05,
     0.43,
     {
-     "nodeWeight": 35.23
+     "nodeWeight": 46.25
     }
    ],
    [
@@ -136,7 +136,7 @@
     1.93,
     0.43,
     {
-     "nodeWeight": 35.23
+     "nodeWeight": 46.25
     }
    ],
    [
@@ -145,7 +145,7 @@
     1.82,
     0.43,
     {
-     "nodeWeight": 35.23
+     "nodeWeight": 46.25
     }
    ],
    {
@@ -157,7 +157,7 @@
     1.82,
     0.43,
     {
-     "nodeWeight": 35.23
+     "nodeWeight": 46.25
     }
    ],
    [
@@ -166,7 +166,7 @@
     2.05,
     0.43,
     {
-     "nodeWeight": 35.23
+     "nodeWeight": 46.25
     }
    ],
    [
@@ -175,7 +175,7 @@
     1.93,
     0.43,
     {
-     "nodeWeight": 35.23
+     "nodeWeight": 46.25
     }
    ],
    {
@@ -715,9 +715,9 @@
     "range",
     "kWh",
     "Chassis",
-    58.5,
+    69.7,
     0,
-    65,
+    77.4,
     "Battery Charge",
     "Initial battery charge",
     {
@@ -727,7 +727,7 @@
   ],
   "mainBattery": {
    "energyType": "electricEnergy",
-   "batteryCapacity": 65,
+   "batteryCapacity": 77.4,
    "startingCapacity": "$charge",
    "breakTriggerBeam": "fuelTank"
   },

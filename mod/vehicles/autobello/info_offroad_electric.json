@@ -13,18 +13,18 @@
  ],
  "Config Type": "Custom",
  "Drivetrain": "RWD",
- "Weight": 891,
+ "Weight": 1133,
  "Years": {
   "max": 1973,
   "min": 1968
  },
  "Configuration": "Off-Road EV (Electric)",
- "Description": "Full electric conversion: 90 kW motor, single-speed gear and a 35 kWh battery.",
+ "Description": "Full electric conversion: 87 kW motor, single-speed gear and a 37.3 kWh battery. Figures from the Fiat 500e (2024).",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 123,
- "Torque": 142,
+ "Power": 118,
+ "Torque": 220,
  "Value": 58000,
  "Population": 2000
 }

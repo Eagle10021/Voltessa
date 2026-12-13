@@ -2,8 +2,8 @@
  "miramar_fueltank_battery_pack": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Battery Pack (45 kWh)",
-   "value": 6750
+   "name": "Battery Pack (39 kWh)",
+   "value": 5850
   },
   "slotType": "miramar_fueltank",
   "flexbodies": [
@@ -61,7 +61,7 @@
     1.85,
     0.57,
     {
-     "nodeWeight": 26.45
+     "nodeWeight": 28.35
     }
    ],
    {
@@ -80,7 +80,7 @@
     0.5,
     {
      "collision": false,
-     "nodeWeight": 23.93
+     "nodeWeight": 25.83
     }
    ],
    [
@@ -89,7 +89,7 @@
     1.8,
     0.5,
     {
-     "nodeWeight": 23.93
+     "nodeWeight": 25.83
     }
    ],
    [
@@ -98,7 +98,7 @@
     1.8,
     0.5,
     {
-     "nodeWeight": 23.93
+     "nodeWeight": 25.83
     }
    ],
    [
@@ -107,7 +107,7 @@
     2,
     0.5,
     {
-     "nodeWeight": 23.93
+     "nodeWeight": 25.83
     }
    ],
    [
@@ -116,7 +116,7 @@
     2.0,
     0.5,
     {
-     "nodeWeight": 23.93
+     "nodeWeight": 25.83
     }
    ],
    [
@@ -125,7 +125,7 @@
     2.0,
     0.5,
     {
-     "nodeWeight": 23.93
+     "nodeWeight": 25.83
     }
    ],
    {
@@ -138,7 +138,7 @@
     0.5,
     {
      "collision": false,
-     "nodeWeight": 23.93
+     "nodeWeight": 25.83
     }
    ],
    [
@@ -147,7 +147,7 @@
     1.6,
     0.5,
     {
-     "nodeWeight": 23.93
+     "nodeWeight": 25.83
     }
    ],
    [
@@ -156,7 +156,7 @@
     1.6,
     0.5,
     {
-     "nodeWeight": 23.93
+     "nodeWeight": 25.83
     }
    ]
   ],
@@ -553,9 +553,9 @@
     "range",
     "kWh",
     "Chassis",
-    40.5,
+    35.1,
     0,
-    45,
+    39,
     "Battery Charge",
     "Initial battery charge",
     {
@@ -565,7 +565,7 @@
   ],
   "mainBattery": {
    "energyType": "electricEnergy",
-   "batteryCapacity": 45,
+   "batteryCapacity": 39,
    "startingCapacity": "$charge",
    "breakTriggerBeam": "fuelTank"
   },

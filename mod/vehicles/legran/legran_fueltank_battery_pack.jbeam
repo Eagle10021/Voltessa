@@ -2,8 +2,8 @@
  "legran_fueltank_battery_pack": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Battery Pack (60 kWh)",
-   "value": 9000
+   "name": "Battery Pack (77 kWh)",
+   "value": 11550
   },
   "slotType": "legran_fueltank",
   "flexbodies": [
@@ -61,7 +61,7 @@
     0.3,
     {
      "collision": false,
-     "nodeWeight": 43.7
+     "nodeWeight": 60.5
     }
    ],
    [
@@ -70,7 +70,7 @@
     1.05,
     0.3,
     {
-     "nodeWeight": 43.7
+     "nodeWeight": 60.5
     }
    ],
    [
@@ -79,7 +79,7 @@
     1.05,
     0.3,
     {
-     "nodeWeight": 43.7
+     "nodeWeight": 60.5
     }
    ],
    [
@@ -88,7 +88,7 @@
     0.89,
     0.32,
     {
-     "nodeWeight": 43.7
+     "nodeWeight": 60.5
     }
    ],
    [
@@ -97,7 +97,7 @@
     0.89,
     0.32,
     {
-     "nodeWeight": 43.7
+     "nodeWeight": 60.5
     }
    ],
    {
@@ -109,7 +109,7 @@
     0.72,
     0.3,
     {
-     "nodeWeight": 43.7
+     "nodeWeight": 60.5
     }
    ],
    [
@@ -118,7 +118,7 @@
     0.72,
     0.32,
     {
-     "nodeWeight": 43.7
+     "nodeWeight": 60.5
     }
    ],
    [
@@ -127,7 +127,7 @@
     0.72,
     0.3,
     {
-     "nodeWeight": 43.7
+     "nodeWeight": 60.5
     }
    ]
   ],
@@ -328,9 +328,9 @@
     "range",
     "kWh",
     "Chassis",
-    54.0,
+    69.3,
     0,
-    60,
+    77,
     "Battery Charge",
     "Initial battery charge",
     {
@@ -340,7 +340,7 @@
   ],
   "mainBattery": {
    "energyType": "electricEnergy",
-   "batteryCapacity": 60,
+   "batteryCapacity": 77,
    "startingCapacity": "$charge",
    "breakTriggerBeam": "fuelTank"
   },

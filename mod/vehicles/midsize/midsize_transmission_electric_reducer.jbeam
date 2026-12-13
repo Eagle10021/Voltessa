@@ -2,7 +2,7 @@
  "midsize_transmission_electric_reducer": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Single-Speed Reduction (electric motor only)",
+   "name": "Single-Speed Reduction (electric motor only), 185 km/h",
    "value": 900
   },
   "slotType": "midsize_transmission",
@@ -40,7 +40,7 @@
   ],
   "gearbox": {
    "uiName": "Reduction Gear",
-   "topSpeed": 57.3,
+   "topSpeed": 51.4,
    "friction": 1.03,
    "dynamicFriction": 0.0011,
    "torqueLossCoef": 0.015

@@ -49,6 +49,8 @@ angular.module('beamng.apps')
       '<text data-id="state" x="20" y="31" text-anchor="start" font-size="20" font-weight="700" fill="' + C.text + '"></text>' +
       '<text data-id="why" x="20" y="53" text-anchor="start" class="s"></text>' +
       '<text data-id="gear" x="620" y="31" font-size="20" font-weight="700" text-anchor="end" fill="' + C.text + '"></text>' +
+      '<text data-id="temps" x="620" y="84" text-anchor="end" class="s"></text>' +
+      '<text data-id="loss" x="620" y="104" text-anchor="end" class="s"></text>' +
       '<g data-id="hyA">' + flow('fEngine', 'M134 170L160 170', C.engine) +
       flow('fRing', 'M340 170L446 170', C.mg2) + '</g>' +
       flow('fWheels', 'M454 170L536 170', C.text) +
@@ -83,6 +85,9 @@ angular.module('beamng.apps')
 
   function kw (v) { v = Math.abs(v); return (v < 9.95 ? v.toFixed(1) : v.toFixed(0)) + ' kW' }
   function rpm (v) { v = Math.round(v / 10) * 10; return (v === 0 ? 0 : v) + ' rpm' }
+  function deg (v) { return Math.round(v) + '\u00b0C' }
+  // why the drive gives less than usual, in plain words
+  var LIMITS = { motor: 'Motor hot: power limited until it cools', battery: 'Battery too hot or cold: power limited', regen: 'Cold battery: less braking energy recovered' }
 
   // one line in plain words about what the power split is doing
   function explain (d) {
@@ -140,7 +145,14 @@ angular.module('beamng.apps')
       function values (d) {
         view(!!d.electric)
         var e = explain(d)
-        set('state', e[0]); set('why', e[1])
+        set('state', e[0]); set('why', d.limited && LIMITS[d.limited] ? LIMITS[d.limited] : e[1])
+        attr('why', 'fill', d.limited ? '#ff9f43' : C.dim)
+        if (d.batteryTemp != null) {
+          var motorT = d.electric ? 'Motor ' + deg(d.motorTemp) : 'MG1 ' + deg(d.mg1Temp) + '  MG2 ' + deg(d.mg2Temp)
+          set('temps', motorT + '  Battery ' + deg(d.batteryTemp) + '  Air ' + deg(d.ambient))
+          set('loss', 'Losses ' + kw(d.losses || 0) + '  Accessories ' + kw(d.accessories || 0))
+          attr('temps', 'fill', d.limited === 'motor' || d.limited === 'battery' ? '#ff9f43' : C.dim)
+        }
         set('gear', d.sport && d.mode === 'drive' ? 'S' : String(d.mode || '').charAt(0).toUpperCase())
         if (!d.electric) set('engineA', d.engineFiring ? kw(d.enginePower) : 'Off'); if (!d.electric) set('engineB', rpm(Math.max(d.engineRPM, 0)))
         var gen = function (p) { return p < -0.1 ? 'making, ' : p > 0.1 ? 'using, ' : '' }

@@ -1,9 +1,9 @@
 {
- "autobello_engine_electric_motor_90kw": {
+ "autobello_engine_electric_motor_87kw": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Electric Motor (90 kW)",
-   "value": 5700.0
+   "name": "Electric Motor (87 kW)",
+   "value": 5600
   },
   "slotType": "autobello_engine",
   "slots2": [
@@ -46,128 +46,128 @@
     ],
     [
      0,
-     141.5
+     201.0
     ],
     [
      500,
-     141.5
+     201.0
     ],
     [
      1000,
-     141.5
+     201.0
     ],
     [
      1500,
-     141.5
+     201.0
     ],
     [
      2000,
-     141.5
+     201.0
     ],
     [
      2500,
-     141.5
+     201.0
     ],
     [
      3000,
-     141.5
+     201.0
     ],
     [
      3500,
-     141.5
+     201.0
     ],
     [
      4000,
-     141.5
+     201.0
     ],
     [
      4500,
-     141.5
+     184.6
     ],
     [
      5000,
-     141.5
+     166.2
     ],
     [
      5500,
-     141.5
+     151.1
     ],
     [
      6000,
-     141.5
+     138.5
     ],
     [
      6500,
-     132.7
+     127.8
     ],
     [
      7000,
-     123.3
+     118.7
     ],
     [
      7500,
-     115.0
+     110.8
     ],
     [
      8000,
-     107.9
+     103.8
     ],
     [
      8500,
-     101.5
+     97.7
     ],
     [
      9000,
-     95.9
+     92.3
     ],
     [
      9500,
-     90.8
+     87.5
     ],
     [
      10000,
-     86.3
+     83.1
     ],
     [
      10500,
-     82.2
+     79.1
     ],
     [
      11000,
-     78.4
+     75.5
     ],
     [
      11500,
-     75.0
+     72.2
     ],
     [
      12000,
-     71.9
+     69.2
     ],
     [
      12500,
-     69.0
+     66.5
     ],
     [
      13000,
-     53.1
-    ],
-    [
-     13500,
      51.1
     ],
     [
+     13500,
+     49.2
+    ],
+    [
      14000,
-     49.3
+     47.5
     ]
    ],
    "maxRPM": 14000,
    "inertia": 0.08,
    "friction": 2,
    "dynamicFriction": 0.0003,
-   "electricalEfficiency": 0.95,
-   "maxRegenPower": 54,
-   "maxRegenTorque": 77.8,
+   "electricalEfficiency": 1,
+   "maxRegenPower": 52,
+   "maxRegenTorque": 110.5,
    "energyStorage": "mainBattery",
    "uiName": "Electric Motor",
    "soundConfig": "soundConfigMotor",

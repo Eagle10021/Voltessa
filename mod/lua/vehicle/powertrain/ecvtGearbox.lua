@@ -7,6 +7,7 @@
 -- torque the driver asked for, and a small battery covers the difference.
 
 local lights = require("ecvt/lights")
+local electric = require("ecvt/electric")
 
 local M = {}
 
@@ -44,15 +45,21 @@ local function updateTorque(device, dt)
     local wanted = (engine.combustionTorque or 0) + device.governorGain * (carrier - device.targetAV)
     --cranking may only use part of the battery power, the rest is kept for the wheels
     local crankLimit = min(device.crankTorque, max(device.dischargeLimit * 0.4, 2500) / max(carrier, 20))
-    carrierTorque = min(max(wanted, -crankLimit), device.maxCarrierTorque)
+    carrierTorque = min(max(wanted, -crankLimit), device.maxCarrierTorque * device.mg1Derate)
   end
   device.torqueDiff = carrierTorque
 
   local ringShare = carrierTorque * device.ringCoef
   --with the ring locked by the park pawl the sun speed follows from a standing ring
   local sun = (carrier - ring * device.ringCoef) / device.sunCoef
+  --MG1 power is positive while it generates; its losses come off what it delivers either way
   local mg1Power = carrierTorque * device.sunCoef * sun
-  local mg1Electric = mg1Power > 0 and mg1Power * device.motorEfficiency or mg1Power / device.motorEfficiency
+  local mg1Electric = mg1Power
+  if device.mg1 then
+    local heat, inverter = electric.motorLoss(device.mg1, carrierTorque * device.sunCoef, sun, device.ready)
+    mg1Electric = mg1Power - heat - inverter
+    device.mg1Heat = device.mg1Heat + heat * dt
+  end
 
   --driver demand, traction control acts on the drive part only
   local factor = min(electrics.values.throttleFactor or 1, engine.throttleFactor or 1)
@@ -69,10 +76,12 @@ local function updateTorque(device, dt)
 
   local mg2Torque = 0
   if mode == "drive" or mode == "reverse" then
-    mg2Torque = min(max(ringTorque - ringShare, -device.mg2MaxTorque), device.mg2MaxTorque)
+    local strongest = device.mg2MaxTorque * device.mg2Derate
+    mg2Torque = min(max(ringTorque - ringShare, -strongest), strongest)
     local speed = max(abs(ring), 5)
     if mg2Torque * ring >= 0 then
-      local limit = max(device.dischargeLimit + mg1Electric, 0) * device.motorEfficiency / speed
+      local available = max(device.dischargeLimit + mg1Electric, 0)
+      local limit = device.mg2 and electric.torqueForPower(device.mg2, ring, available) or available * device.motorEfficiency / speed
       mg2Torque = min(max(mg2Torque, -limit), limit)
     else
       local limit = max(device.chargeLimit - mg1Electric, 0) / device.motorEfficiency / speed
@@ -81,7 +90,14 @@ local function updateTorque(device, dt)
   end
 
   local mg2Power = mg2Torque * ring
-  local mg2Electric = mg2Power > 0 and mg2Power / device.motorEfficiency or mg2Power * device.motorEfficiency
+  local mg2Electric = mg2Power
+  if device.mg2 then
+    local heat, inverter = electric.motorLoss(device.mg2, mg2Torque, ring, device.ready)
+    mg2Electric = mg2Power + heat + inverter
+    device.mg2Heat = device.mg2Heat + heat * dt
+  else
+    mg2Electric = mg2Power > 0 and mg2Power / device.motorEfficiency or mg2Power * device.motorEfficiency
+  end
   local batteryPower = mg2Electric - mg1Electric
   device.spentEnergy = device.spentEnergy + batteryPower * dt
   device.batteryPower = batteryPower
@@ -173,6 +189,16 @@ local function sizeComponents(device)
   --wheel power a regular hybrid covers without its engine at the target charge, 17 kW for a 1.4 t car
   device.electricPower = data.electricPower and data.electricPower * 1000 or min(13 * size * 1000, device.batteryPowerMax * 0.6)
   device.chargeScale = size / 1.35
+
+  --The motor-generators as loss and heat models. MG2 is described at the ring gear (its own reduction included),
+  --MG1 at the sun gear; both reach their full torque up to about a third of their top speed.
+  local ringTop = (data.mg2MaxRPM or 14000) * rpmToAV / device.mg2Reduction
+  local sunTorque = device.maxCarrierTorque * device.sunCoef
+  local ambient = electric.ambient()
+  device.mg2 = electric.newMotor(device.mg2MaxTorque * ringTop * 0.33, device.mg2MaxTorque, ringTop, ambient)
+  device.mg1 = electric.newMotor(sunTorque * device.mg1MaxAV * 0.33, sunTorque, device.mg1MaxAV, ambient)
+  device.size = electric.size(tonnes)
+  device.pack = nil
 
   local idle = engine.idleRPM or 800
   device.engineMinRPM = data.engineMinRPM or max(idle * 1.25, 700)
@@ -267,6 +293,40 @@ local function updateGFX(device, dt)
     device.electricDistance = device.electricDistance + travelled
   end
 
+  --accessories, battery heat and its cooling also come out of the battery; temperatures follow the losses
+  device.ready = (electrics.values.ignitionLevel or 0) > 1
+  if device.battery and not device.pack then
+    local kWh = device.battery.energyCapacity / 3600000
+    local ambient = electric.ambient()
+    --plug-ins have a liquid-cooled, heated pack like an EV; regular hybrids an air-cooled one
+    device.pack = electric.newBattery(kWh, device.batteryPowerMax, device.plugIn and "ev" or "hybrid", device.plugIn and min(max(ambient, 10), 35) or ambient)
+    device.ambient = ambient
+  end
+  if device.pack and device.mg2 then
+    device.ambientTimer = device.ambientTimer + dt
+    if device.ambientTimer >= 1 then
+      device.ambientTimer = 0
+      device.ambient = electric.ambient()
+    end
+    local pack = device.pack
+    --cabin heat comes from the engine, except for a plug-in driving electrically
+    local heating = device.plugIn and not device.engineOn
+    device.accessories = device.ready and electric.accessoryPower(device.ambient, device.size, heating) or 0
+    local terminal = device.batteryPower + device.accessories + pack.thermalPower
+    local cells = electric.batteryLoss(pack, terminal)
+    device.spentEnergy = device.spentEnergy + (device.accessories + pack.thermalPower + cells) * dt
+    device.batteryDraw = terminal + cells
+    device.losses = cells + (device.mg1Heat + device.mg2Heat) / max(dt, 1e-6)
+    electric.stepMotor(device.mg1, device.mg1Heat, dt, device.ambient, device.ready)
+    electric.stepMotor(device.mg2, device.mg2Heat, dt, device.ambient, device.ready)
+    device.mg1Heat, device.mg2Heat = 0, 0
+    electric.stepBattery(pack, cells * dt, dt, device.ambient, device.ready)
+    device.mg1Derate, device.mg2Derate = device.mg1.derate, device.mg2.derate
+    electrics.values.evMotorTemp = max(device.mg1.temperature, device.mg2.temperature)
+    electrics.values.evBatteryTemp = pack.temperature
+    electrics.values.evAuxPower = (device.accessories + pack.thermalPower) * 0.001
+  end
+
   if device.battery then
     local battery = device.battery
     battery.storedEnergy = min(max(battery.storedEnergy - device.spentEnergy, 0), battery.energyCapacity)
@@ -275,8 +335,10 @@ local function updateGFX(device, dt)
 
   local soc = stateOfCharge(device)
   device.soc = soc
-  device.dischargeLimit = device.batteryPowerMax * min(max((soc - 0.06) / 0.06, 0), 1)
-  device.chargeLimit = device.batteryChargeMax * min(max((1 - soc) / 0.04, 0), 1)
+  local pack = device.pack
+  device.dischargeLimit = device.batteryPowerMax * min(max((soc - 0.06) / 0.06, 0), 1) * (pack and pack.dischargeDerate or 1)
+  device.chargeLimit = device.batteryChargeMax * min(max((1 - soc) / 0.04, 0), 1) * (pack and pack.chargeDerate or 1)
+  device.limited = pack and ((device.mg2Derate < 0.98 or device.mg1Derate < 0.98) and "motor" or pack.dischargeDerate < 0.98 and "battery" or pack.chargeDerate < 0.6 and "regen") or nil
 
   local ignition = (values.ignitionLevel or 0) > 1
   local pedal = ignition and min(max(values.throttle or 0, 0), 1) or 0
@@ -534,8 +596,15 @@ local function updateGFX(device, dt)
         enginePower = max((engine.combustionTorque or 0) * engine.outputAV1 * 0.001, 0),
         mg1Power = -device.mg1Electric * 0.001,
         mg2Power = device.mg2Electric * 0.001,
-        batteryPower = device.batteryPower * 0.001,
+        batteryPower = (device.batteryDraw or device.batteryPower) * 0.001,
         wheelPower = device.outputTorque1 * ring * 0.001,
+        losses = (device.losses or 0) * 0.001,
+        accessories = ((device.accessories or 0) + (device.pack and device.pack.thermalPower or 0)) * 0.001,
+        mg1Temp = device.mg1 and device.mg1.temperature,
+        mg2Temp = device.mg2 and device.mg2.temperature,
+        batteryTemp = device.pack and device.pack.temperature,
+        ambient = device.ambient,
+        limited = device.limited,
         batteryPowerMax = device.batteryPowerMax * 0.001,
         enginePowerMax = device.enginePeakPower * 0.001,
         charge = soc,
@@ -734,6 +803,13 @@ local function resetState(device)
   device.electricDistance = 0
   device.mg1Electric = 0
   device.mg2Electric = 0
+  device.mg1Heat = 0
+  device.mg2Heat = 0
+  device.mg1Derate = 1
+  device.mg2Derate = 1
+  device.accessories = 0
+  device.ambientTimer = 1
+  device.ready = false
   device.isElectric = false
   device.sportMode = false
   device.creepEnabled = false

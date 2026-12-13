@@ -32,7 +32,7 @@
   "etki_doorpanel_RL": "etki_doorpanel_RL",
   "etki_doorpanel_RR": "etki_doorpanel_RR",
   "etki_driveshaft_R": "etki_driveshaft_R",
-  "etki_engine": "etki_engine_electric_motor_181kw",
+  "etki_engine": "etki_engine_electric_motor_210kw",
   "etki_enginemounts": "etki_enginemounts",
   "etki_exhaust_offroad": "",
   "etki_fender_L": "etki_offroad_fender_L",

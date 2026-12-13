@@ -13,18 +13,18 @@
  ],
  "Config Type": "Factory",
  "Drivetrain": "RWD",
- "Weight": 1066,
+ "Weight": 1320,
  "Years": {
   "max": 1966,
   "min": 1963
  },
  "Configuration": "EV (Electric)",
- "Description": "Full electric conversion: 106 kW motor, single-speed gear and a 45 kWh battery.",
+ "Description": "Full electric conversion: 110 kW motor, single-speed gear and a 39 kWh battery. Figures from the Nissan Leaf 40 kWh.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 144,
- "Torque": 184,
+ "Power": 150,
+ "Torque": 320,
  "Value": 39500,
  "Population": 2000
 }

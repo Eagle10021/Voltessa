@@ -14,7 +14,7 @@
  "Body Style": "Box Truck",
  "Config Type": "Service",
  "Drivetrain": "RWD",
- "Weight": 8356,
+ "Weight": 9556,
  "Years": {
   "max": 1998,
   "min": 1992
@@ -23,12 +23,12 @@
  "defaultPaintName2": "Black",
  "defaultPaintName3": "Black",
  "Configuration": "EV (Electric)",
- "Description": "Full electric conversion: 187 kW motor, single-speed gear and a 205 kWh battery.",
+ "Description": "Full electric conversion: 190 kW motor, single-speed gear and a 291 kWh battery. Figures from the Freightliner eM2 Class 7.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 254,
- "Torque": 432,
+ "Power": 258,
+ "Torque": 535,
  "Value": 98000,
  "Population": 2000
 }

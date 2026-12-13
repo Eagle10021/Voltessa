@@ -2,7 +2,7 @@
  "pessima_transmission_electric_reducer": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Single-Speed Reduction (electric motor only)",
+   "name": "Single-Speed Reduction (electric motor only), 185 km/h",
    "value": 900
   },
   "slotType": "pessima_transmission",
@@ -49,7 +49,7 @@
   ],
   "gearbox": {
    "uiName": "Reduction Gear",
-   "topSpeed": 57.1,
+   "topSpeed": 51.4,
    "friction": 1.2,
    "dynamicFriction": 0.00125,
    "torqueLossCoef": 0.015

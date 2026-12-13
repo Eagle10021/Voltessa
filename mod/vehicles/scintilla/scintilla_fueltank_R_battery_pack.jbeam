@@ -2,8 +2,8 @@
  "scintilla_fueltank_R_battery_pack": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Battery Pack (60 kWh)",
-   "value": 9000
+   "name": "Battery Pack (83.7 kWh)",
+   "value": 12555.0
   },
   "slotType": "scintilla_fueltank_R",
   "flexbodies": [
@@ -62,7 +62,7 @@
     {
      "selfCollision": false,
      "collision": false,
-     "nodeWeight": 58.47
+     "nodeWeight": 60.5
     }
    ],
    [
@@ -73,7 +73,7 @@
     {
      "selfCollision": false,
      "collision": false,
-     "nodeWeight": 58.47
+     "nodeWeight": 60.5
     }
    ],
    {
@@ -85,7 +85,7 @@
     0.32,
     0.36,
     {
-     "nodeWeight": 58.47
+     "nodeWeight": 60.5
     }
    ],
    [
@@ -94,7 +94,7 @@
     0.32,
     0.36,
     {
-     "nodeWeight": 58.47
+     "nodeWeight": 60.5
     }
    ],
    [
@@ -103,7 +103,7 @@
     0.22,
     0.36,
     {
-     "nodeWeight": 58.47
+     "nodeWeight": 60.5
     }
    ],
    [
@@ -112,7 +112,7 @@
     0.22,
     0.36,
     {
-     "nodeWeight": 58.47
+     "nodeWeight": 60.5
     }
    ],
    {
@@ -343,9 +343,9 @@
     "range",
     "kWh",
     "Chassis",
-    54.0,
+    75.3,
     0,
-    60,
+    83.7,
     "Battery Charge",
     "Initial battery charge",
     {
@@ -355,7 +355,7 @@
   ],
   "mainBattery": {
    "energyType": "electricEnergy",
-   "batteryCapacity": 60,
+   "batteryCapacity": 83.7,
    "startingCapacity": "$charge",
    "breakTriggerBeam": "fueltank_R"
   },

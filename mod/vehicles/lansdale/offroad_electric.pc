@@ -40,7 +40,7 @@
   "lansdale_doorwelding_RL": "",
   "lansdale_doorwelding_RR": "",
   "lansdale_driveshaft": "lansdale_driveshaft",
-  "lansdale_engine": "lansdale_engine_electric_motor_175kw",
+  "lansdale_engine": "lansdale_engine_electric_motor_210kw",
   "lansdale_enginemounts": "lansdale_enginemounts",
   "lansdale_fascia_F_early": "lansdale_fascia_F_early_C",
   "lansdale_fender_L_early": "lansdale_fender_L_early",

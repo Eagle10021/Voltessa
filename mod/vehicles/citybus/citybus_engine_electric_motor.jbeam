@@ -201,7 +201,7 @@
    "inertia": 0.08,
    "friction": 2,
    "dynamicFriction": 0.0003,
-   "electricalEfficiency": 0.95,
+   "electricalEfficiency": 1,
    "maxRegenPower": 125,
    "maxRegenTorque": 345.5,
    "energyStorage": "mainBattery",

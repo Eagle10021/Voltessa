@@ -2,8 +2,8 @@
  "etk800_fueltank_battery_pack": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Battery Pack (60 kWh)",
-   "value": 9000
+   "name": "Battery Pack (81.2 kWh)",
+   "value": 12180.0
   },
   "slotType": "etk800_fueltank",
   "flexbodies": [
@@ -61,7 +61,7 @@
     0.29,
     {
      "collision": false,
-     "nodeWeight": 39.27
+     "nodeWeight": 58.65
     }
    ],
    [
@@ -71,7 +71,7 @@
     0.27,
     {
      "collision": false,
-     "nodeWeight": 39.27
+     "nodeWeight": 58.65
     }
    ],
    [
@@ -81,7 +81,7 @@
     0.27,
     {
      "collision": false,
-     "nodeWeight": 39.27
+     "nodeWeight": 58.65
     }
    ],
    {
@@ -93,7 +93,7 @@
     0.8,
     0.27,
     {
-     "nodeWeight": 39.27
+     "nodeWeight": 58.65
     }
    ],
    [
@@ -102,7 +102,7 @@
     0.8,
     0.27,
     {
-     "nodeWeight": 39.27
+     "nodeWeight": 58.65
     }
    ],
    [
@@ -111,7 +111,7 @@
     0.8,
     0.27,
     {
-     "nodeWeight": 39.27
+     "nodeWeight": 58.65
     }
    ],
    [
@@ -120,7 +120,7 @@
     0.9,
     0.27,
     {
-     "nodeWeight": 39.27
+     "nodeWeight": 58.65
     }
    ],
    [
@@ -129,7 +129,7 @@
     0.9,
     0.27,
     {
-     "nodeWeight": 39.27
+     "nodeWeight": 58.65
     }
    ],
    [
@@ -138,7 +138,7 @@
     0.9,
     0.27,
     {
-     "nodeWeight": 39.27
+     "nodeWeight": 58.65
     }
    ]
   ],
@@ -382,9 +382,9 @@
     "range",
     "kWh",
     "Chassis",
-    54.0,
+    73.1,
     0,
-    60,
+    81.2,
     "Battery Charge",
     "Initial battery charge",
     {
@@ -394,7 +394,7 @@
   ],
   "mainBattery": {
    "energyType": "electricEnergy",
-   "batteryCapacity": 60,
+   "batteryCapacity": 81.2,
    "startingCapacity": "$charge",
    "breakTriggerBeam": "fuelTank"
   },

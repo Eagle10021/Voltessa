@@ -2,8 +2,8 @@
  "midtruck_fueltank_battery_pack": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Battery Pack (75 kWh)",
-   "value": 11250
+   "name": "Battery Pack (54 kWh)",
+   "value": 8100
   },
   "slotType": "midtruck_fueltank",
   "flexbodies": [
@@ -61,7 +61,7 @@
     -0.53,
     0.58,
     {
-     "nodeWeight": 26.94
+     "nodeWeight": 21.12
     }
    ],
    [
@@ -70,7 +70,7 @@
     -0.53,
     0.58,
     {
-     "nodeWeight": 26.94
+     "nodeWeight": 21.12
     }
    ],
    [
@@ -79,7 +79,7 @@
     -0.53,
     0.58,
     {
-     "nodeWeight": 26.94
+     "nodeWeight": 21.12
     }
    ],
    [
@@ -88,7 +88,7 @@
     -0.18,
     0.58,
     {
-     "nodeWeight": 26.94
+     "nodeWeight": 21.12
     }
    ],
    [
@@ -97,7 +97,7 @@
     -0.18,
     0.58,
     {
-     "nodeWeight": 26.94
+     "nodeWeight": 21.12
     }
    ],
    [
@@ -106,7 +106,7 @@
     -0.18,
     0.58,
     {
-     "nodeWeight": 26.94
+     "nodeWeight": 21.12
     }
    ],
    [
@@ -115,7 +115,7 @@
     0.17,
     0.58,
     {
-     "nodeWeight": 26.94
+     "nodeWeight": 21.12
     }
    ],
    [
@@ -124,7 +124,7 @@
     0.17,
     0.58,
     {
-     "nodeWeight": 26.94
+     "nodeWeight": 21.12
     }
    ],
    [
@@ -133,7 +133,7 @@
     0.17,
     0.58,
     {
-     "nodeWeight": 26.94
+     "nodeWeight": 21.12
     }
    ],
    {
@@ -154,7 +154,7 @@
     -0.69,
     0.467,
     {
-     "nodeWeight": 27.47
+     "nodeWeight": 21.65
     }
    ],
    [
@@ -163,7 +163,7 @@
     -0.69,
     0.467,
     {
-     "nodeWeight": 27.47
+     "nodeWeight": 21.65
     }
    ],
    [
@@ -172,7 +172,7 @@
     -0.183,
     0.467,
     {
-     "nodeWeight": 27.47
+     "nodeWeight": 21.65
     }
    ],
    [
@@ -181,7 +181,7 @@
     -0.183,
     0.467,
     {
-     "nodeWeight": 27.47
+     "nodeWeight": 21.65
     }
    ],
    [
@@ -190,7 +190,7 @@
     0.324,
     0.467,
     {
-     "nodeWeight": 27.47
+     "nodeWeight": 21.65
     }
    ],
    [
@@ -199,7 +199,7 @@
     0.324,
     0.467,
     {
-     "nodeWeight": 27.47
+     "nodeWeight": 21.65
     }
    ],
    {
@@ -213,7 +213,7 @@
     {
      "collision": false,
      "selfCollision": false,
-     "nodeWeight": 27.47
+     "nodeWeight": 21.65
     }
    ],
    [
@@ -224,7 +224,7 @@
     {
      "collision": false,
      "selfCollision": false,
-     "nodeWeight": 27.47
+     "nodeWeight": 21.65
     }
    ]
   ],
@@ -776,9 +776,9 @@
     "range",
     "kWh",
     "Chassis",
-    67.5,
+    48.6,
     0,
-    75,
+    54,
     "Battery Charge",
     "Initial battery charge",
     {
@@ -788,7 +788,7 @@
   ],
   "mainBattery": {
    "energyType": "electricEnergy",
-   "batteryCapacity": 75,
+   "batteryCapacity": 54,
    "startingCapacity": "$charge",
    "breakTriggerBeam": "fuelTank"
   },

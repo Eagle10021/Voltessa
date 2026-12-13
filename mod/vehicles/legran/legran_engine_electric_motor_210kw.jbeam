@@ -1,11 +1,11 @@
 {
- "etki_engine_electric_motor_181kw": {
+ "legran_engine_electric_motor_210kw": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Electric Motor (181 kW)",
-   "value": 8400.0
+   "name": "Electric Motor (210 kW)",
+   "value": 9300
   },
-  "slotType": "etki_engine",
+  "slotType": "legran_engine",
   "slots2": [
    [
     "name",
@@ -15,24 +15,24 @@
     "description"
    ],
    [
-    "etki_enginemounts",
+    "legran_enginemounts",
     [
-     "etki_enginemounts"
+     "legran_enginemounts"
     ],
     [],
-    "etki_enginemounts",
+    "legran_enginemounts",
     "Engine Mounts",
     {
      "coreSlot": true
     }
    ],
    [
-    "etki_transmission",
+    "legran_transmission",
     [
-     "etki_transmission"
+     "legran_transmission"
     ],
     [],
-    "etki_transmission_5M",
+    "legran_transmission_4A",
     "Transmission"
    ]
   ],
@@ -58,128 +58,128 @@
     ],
     [
      0,
-     326.6
+     511.6
     ],
     [
      500,
-     326.6
+     511.6
     ],
     [
      1000,
-     326.6
+     511.6
     ],
     [
      1500,
-     326.6
+     511.6
     ],
     [
      2000,
-     326.6
+     511.6
     ],
     [
      2500,
-     326.6
+     511.6
     ],
     [
      3000,
-     326.6
+     511.6
     ],
     [
      3500,
-     326.6
+     511.6
     ],
     [
      4000,
-     326.6
+     501.3
     ],
     [
      4500,
-     326.6
+     445.6
     ],
     [
      5000,
-     326.6
+     401.1
     ],
     [
      5500,
-     313.8
+     364.6
     ],
     [
      6000,
-     287.6
+     334.2
     ],
     [
      6500,
-     265.5
+     308.5
     ],
     [
      7000,
-     246.5
+     286.5
     ],
     [
      7500,
-     230.1
+     267.4
     ],
     [
      8000,
-     215.7
+     250.7
     ],
     [
      8500,
-     203.0
+     235.9
     ],
     [
      9000,
-     191.7
+     222.8
     ],
     [
      9500,
-     181.7
+     211.1
     ],
     [
      10000,
-     172.6
+     200.5
     ],
     [
      10500,
-     164.4
+     191.0
     ],
     [
      11000,
-     156.9
+     182.3
     ],
     [
      11500,
-     150.1
+     174.4
     ],
     [
      12000,
-     143.8
+     167.1
     ],
     [
      12500,
-     138.1
+     160.4
     ],
     [
      13000,
-     106.2
+     123.4
     ],
     [
      13500,
-     102.3
+     118.8
     ],
     [
      14000,
-     98.6
+     114.6
     ]
    ],
    "maxRPM": 14000,
    "inertia": 0.08,
    "friction": 2,
    "dynamicFriction": 0.0003,
-   "electricalEfficiency": 0.95,
-   "maxRegenPower": 108,
-   "maxRegenTorque": 179.6,
+   "electricalEfficiency": 1,
+   "maxRegenPower": 126,
+   "maxRegenTorque": 281.4,
    "energyStorage": "mainBattery",
    "uiName": "Electric Motor",
    "soundConfig": "soundConfigMotor",
@@ -218,59 +218,69 @@
     "posZ"
    ],
    {
-    "frictionCoef": 0.5
-   },
-   {
-    "nodeMaterial": "|NM_METAL"
-   },
-   {
     "selfCollision": false
    },
    {
     "collision": true
    },
    {
-    "group": "etki_engine"
+    "nodeMaterial": "|NM_METAL"
    },
    {
-    "nodeWeight": 24
+    "frictionCoef": 0.5
+   },
+   {
+    "group": "legran_engine"
    },
    {
     "engineGroup": "engine_block"
    },
    {
-    "chemEnergy": 2000,
-    "burnRate": 0.39,
-    "flashPoint": 800,
-    "specHeat": 0.2,
-    "selfIgnitionCoef": false,
-    "smokePoint": 600,
-    "baseTemp": 500,
-    "conductionRadius": 0.15
+    "nodeWeight": 34.5
    },
    [
     "e1r",
-    -0.11,
-    -1.0,
-    0.22
+    0.18,
+    -1.64,
+    0.225,
+    {
+     "chemEnergy": 1000,
+     "burnRate": 0.39,
+     "flashPoint": 800,
+     "specHeat": 0.2,
+     "selfIgnitionCoef": false,
+     "smokePoint": 650,
+     "baseTemp": "thermals",
+     "conductionRadius": 0.12
+    }
    ],
    [
     "e1l",
-    0.16,
-    -1.0,
-    0.22
+    0.18,
+    -1.4,
+    0.225
    ],
    [
     "e2r",
-    -0.11,
-    -1.59,
-    0.22
+    -0.28,
+    -1.64,
+    0.225,
+    {
+     "chemEnergy": 1000,
+     "burnRate": 0.39,
+     "flashPoint": 800,
+     "specHeat": 0.2,
+     "selfIgnitionCoef": false,
+     "smokePoint": 650,
+     "baseTemp": "thermals",
+     "conductionRadius": 0.12
+    }
    ],
    [
     "e2l",
-    0.16,
-    -1.59,
-    0.22
+    -0.28,
+    -1.4,
+    0.225
    ],
    {
     "engineGroup": [
@@ -280,41 +290,49 @@
    },
    [
     "e3r",
-    -0.24,
-    -1.0,
-    0.69
+    0.18,
+    -1.78,
+    0.65,
+    {
+     "isExhaust": "mainEngine",
+     "chemEnergy": 1000,
+     "burnRate": 0.39,
+     "flashPoint": 800,
+     "specHeat": 0.2,
+     "selfIgnitionCoef": false,
+     "smokePoint": 650,
+     "baseTemp": "thermals",
+     "conductionRadius": 0.12
+    }
    ],
    [
     "e3l",
-    0.09,
-    -1.0,
-    0.75
+    0.18,
+    -1.26,
+    0.65
    ],
    [
     "e4r",
-    -0.24,
-    -1.59,
-    0.69,
+    -0.28,
+    -1.78,
+    0.65,
     {
-     "isExhaust": "mainEngine"
+     "chemEnergy": 1000,
+     "burnRate": 0.39,
+     "flashPoint": 800,
+     "specHeat": 0.2,
+     "selfIgnitionCoef": false,
+     "smokePoint": 650,
+     "baseTemp": "thermals",
+     "conductionRadius": 0.12
     }
    ],
    [
     "e4l",
-    0.09,
-    -1.59,
-    0.75
+    -0.28,
+    -1.26,
+    0.65
    ],
-   {
-    "chemEnergy": false,
-    "burnRate": false,
-    "flashPoint": false,
-    "specHeat": false,
-    "selfIgnitionCoef": false,
-    "smokePoint": false,
-    "baseTemp": false,
-    "conductionRadius": false
-   },
    {
     "engineGroup": ""
    },
@@ -323,18 +341,9 @@
    },
    [
     "em1r",
-    -0.22,
-    -1.47,
-    0.42,
-    {
-     "nodeWeight": 3
-    }
-   ],
-   [
-    "em1l",
-    0.22,
-    -1.47,
-    0.42,
+    -0.42,
+    -1.55,
+    0.5,
     {
      "nodeWeight": 3
     }
@@ -346,17 +355,16 @@
     "id2:"
    ],
    {
-    "beamPrecompression": 1,
     "beamType": "|NORMAL",
-    "beamLongBound": 1,
-    "beamShortBound": 1
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
    },
    {
-    "beamSpring": 20001000,
-    "beamDamp": 500
+    "beamSpring": 8400600,
+    "beamDamp": 150
    },
    {
-    "beamDeform": 250000,
+    "beamDeform": 540000,
     "beamStrength": "FLT_MAX"
    },
    {
@@ -405,7 +413,10 @@
    ],
    [
     "e2r",
-    "e4r"
+    "e4r",
+    {
+     "isExhaust": "mainEngine"
+    }
    ],
    [
     "e2l",
@@ -429,10 +440,7 @@
    ],
    [
     "e1r",
-    "e4r",
-    {
-     "isExhaust": "mainEngine"
-    }
+    "e4r"
    ],
    [
     "e1l",
@@ -463,7 +471,7 @@
     "e4r"
    ],
    {
-    "beamSpring": 3400000,
+    "beamSpring": 4400000,
     "beamDamp": 150
    },
    {
@@ -502,87 +510,9 @@
     "em1r",
     "e2r"
    ],
-   [
-    "em1l",
-    "e3l"
-   ],
-   [
-    "em1l",
-    "e3r"
-   ],
-   [
-    "em1l",
-    "e4l"
-   ],
-   [
-    "em1l",
-    "e4r"
-   ],
-   [
-    "em1l",
-    "e1r"
-   ],
-   [
-    "em1l",
-    "e1l"
-   ],
-   [
-    "em1l",
-    "e2l"
-   ],
-   [
-    "em1l",
-    "e2r"
-   ],
    {
     "deformGroup": "",
     "deformationTriggerRatio": ""
-   },
-   {
-    "beamSpring": 25000,
-    "beamDamp": 50
-   },
-   {
-    "beamDeform": 2000,
-    "beamStrength": 8000
-   },
-   {
-    "breakGroup": "radtube"
-   },
-   [
-    "e4r",
-    "f15l"
-   ],
-   [
-    "e4r",
-    "f15"
-   ],
-   [
-    "e4l",
-    "f15r"
-   ],
-   [
-    "e4l",
-    "f15"
-   ],
-   [
-    "e2r",
-    "f11l"
-   ],
-   [
-    "e2r",
-    "f11"
-   ],
-   [
-    "e2l",
-    "f11r"
-   ],
-   [
-    "e2l",
-    "f11"
-   ],
-   {
-    "breakGroup": ""
    },
    {
     "beamPrecompression": 1,
@@ -602,6 +532,9 @@
    },
    {
     "triangleType": "NONCOLLIDABLE"
+   },
+   {
+    "dragCoef": 0
    },
    [
     "e2l",
@@ -651,9 +584,9 @@
     "nonFlexMaterials"
    ],
    [
-    "hx_drive_etki_engine",
+    "hx_drive_legran_engine",
     [
-     "etki_engine"
+     "legran_engine"
     ]
    ]
   ],
@@ -718,18 +651,18 @@
    ],
    [
     "hxSpin",
-    "hx_rotor_etki_engine",
+    "hx_rotor_legran_engine",
     "e2r",
-    "e2l",
     "e1r",
+    "e2l",
     {
      "x": 0,
      "y": 0,
      "z": 0
     },
     {
-     "x": 0,
-     "y": 1,
+     "x": 1,
+     "y": 0,
      "z": 0
     },
     {
@@ -743,9 +676,9 @@
     1,
     {
      "baseTranslationGlobal": {
-      "x": -0.04,
-      "y": -1.335,
-      "z": 0.515
+      "x": -0.13,
+      "y": -1.52,
+      "z": 0.3775
      },
      "baseRotationGlobal": {
       "x": 0,

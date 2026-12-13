@@ -2,7 +2,7 @@
  "nine_transmission_flathead_electric_reducer": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Single-Speed Reduction (electric motor only)",
+   "name": "Single-Speed Reduction (electric motor only), 150 km/h",
    "value": 900
   },
   "slotType": "nine_transmission_flathead",
@@ -40,7 +40,7 @@
   ],
   "gearbox": {
    "uiName": "Reduction Gear",
-   "topSpeed": 51.5,
+   "topSpeed": 41.7,
    "friction": 1.27,
    "dynamicFriction": 0.00127,
    "torqueLossCoef": 0.015

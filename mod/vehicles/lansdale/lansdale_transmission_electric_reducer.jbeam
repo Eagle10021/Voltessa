@@ -2,7 +2,7 @@
  "lansdale_transmission_electric_reducer": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Single-Speed Reduction (electric motor only)",
+   "name": "Single-Speed Reduction (electric motor only), 160 km/h",
    "value": 900
   },
   "slotType": "lansdale_transmission",
@@ -63,7 +63,7 @@
   ],
   "gearbox": {
    "uiName": "Reduction Gear",
-   "topSpeed": 59.3,
+   "topSpeed": 44.4,
    "friction": 1.77,
    "dynamicFriction": 0.0028,
    "torqueLossCoef": 0.015

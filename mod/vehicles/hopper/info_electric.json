@@ -13,19 +13,19 @@
  ],
  "Config Type": "Factory",
  "Drivetrain": "4WD",
- "Weight": 1581,
+ "Weight": 2002,
  "Years": {
   "max": 1996,
   "min": 1991
  },
  "defaultPaintName1": "Shale Green",
  "Configuration": "EV (Electric)",
- "Description": "Full electric conversion: 163 kW motor, single-speed gear and a 60 kWh battery.",
+ "Description": "Full electric conversion: 150 kW motor, single-speed gear and a 64.8 kWh battery. Figures from the Hyundai Kona Electric 64.8 kWh (2024).",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 221,
- "Torque": 303,
+ "Power": 204,
+ "Torque": 255,
  "Value": 55000,
  "Population": 2000
 }

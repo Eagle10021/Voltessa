@@ -1,11 +1,11 @@
 {
- "pigeon_engine_electric_motor_32kw": {
+ "sunburst2_engine_electric_motor_160kw": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Electric Motor (32 kW)",
-   "value": 4000.0
+   "name": "Electric Motor (160 kW)",
+   "value": 7800
   },
-  "slotType": "pigeon_engine",
+  "slotType": "sunburst2_engine",
   "slots2": [
    [
     "name",
@@ -15,34 +15,25 @@
     "description"
    ],
    [
-    "pigeon_enginemounts",
+    "sunburst2_enginemounts",
     [
-     "pigeon_enginemounts"
+     "sunburst2_enginemounts"
     ],
     [],
-    "pigeon_enginemounts",
+    "sunburst2_enginemounts",
     "Engine Mounts",
     {
      "coreSlot": true
     }
    ],
    [
-    "pigeon_i3_radiator",
+    "sunburst2_transaxle",
     [
-     "pigeon_i3_radiator"
+     "sunburst2_transaxle"
     ],
     [],
-    "pigeon_i3_radiator",
-    "Radiator"
-   ],
-   [
-    "pigeon_transmission",
-    [
-     "pigeon_transmission"
-    ],
-    [],
-    "pigeon_transmission_3M",
-    "Transmission"
+    "sunburst2_transaxle_5M",
+    "Transaxle"
    ]
   ],
   "powertrain": [
@@ -67,128 +58,128 @@
     ],
     [
      0,
-     62.6
+     278.6
     ],
     [
      500,
-     62.6
+     278.6
     ],
     [
      1000,
-     62.6
+     278.6
     ],
     [
      1500,
-     62.6
+     278.6
     ],
     [
      2000,
-     62.6
+     278.6
     ],
     [
      2500,
-     62.6
+     278.6
     ],
     [
      3000,
-     62.6
+     278.6
     ],
     [
      3500,
-     62.6
+     278.6
     ],
     [
      4000,
-     62.6
+     278.6
     ],
     [
      4500,
-     62.6
+     278.6
     ],
     [
      5000,
-     61.0
+     278.6
     ],
     [
      5500,
-     55.4
+     277.8
     ],
     [
      6000,
-     50.8
+     254.6
     ],
     [
      6500,
-     46.9
+     235.1
     ],
     [
      7000,
-     43.5
+     218.3
     ],
     [
      7500,
-     40.6
+     203.7
     ],
     [
      8000,
-     38.1
+     191.0
     ],
     [
      8500,
-     35.9
+     179.8
     ],
     [
      9000,
-     33.9
+     169.8
     ],
     [
      9500,
-     32.1
+     160.8
     ],
     [
      10000,
-     30.5
+     152.8
     ],
     [
      10500,
-     29.0
+     145.5
     ],
     [
      11000,
-     27.7
+     138.9
     ],
     [
      11500,
-     26.5
+     132.9
     ],
     [
      12000,
-     25.4
+     127.3
     ],
     [
      12500,
-     24.4
+     122.2
     ],
     [
      13000,
-     18.8
+     94.0
     ],
     [
      13500,
-     18.1
+     90.5
     ],
     [
      14000,
-     17.4
+     87.3
     ]
    ],
    "maxRPM": 14000,
    "inertia": 0.08,
    "friction": 2,
    "dynamicFriction": 0.0003,
-   "electricalEfficiency": 0.95,
-   "maxRegenPower": 19,
-   "maxRegenTorque": 34.4,
+   "electricalEfficiency": 1,
+   "maxRegenPower": 96,
+   "maxRegenTorque": 153.2,
    "energyStorage": "mainBattery",
    "uiName": "Electric Motor",
    "soundConfig": "soundConfigMotor",
@@ -227,60 +218,66 @@
     "posZ"
    ],
    {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
     "selfCollision": false
    },
    {
     "collision": true
    },
    {
-    "nodeMaterial": "|NM_METAL"
-   },
-   {
-    "frictionCoef": 0.5
-   },
-   {
-    "group": "pigeon_engine"
-   },
-   {
-    "nodeWeight": 6.5
+    "group": "sunburst2_engine"
    },
    {
     "engineGroup": "engine_block"
    },
    {
+    "nodeWeight": 16.5
+   },
+   {
     "chemEnergy": 1000,
     "burnRate": 0.39,
-    "flashPoint": 700,
+    "flashPoint": 800,
     "specHeat": 0.2,
     "selfIgnitionCoef": false,
-    "smokePoint": 600,
+    "smokePoint": 650,
     "baseTemp": "thermals",
     "conductionRadius": 0.15
    },
    [
     "e1r",
-    -0.12,
-    -0.37,
-    0.18
+    -0.3481,
+    -1.7194,
+    0.2708
    ],
    [
     "e1l",
-    0.12,
-    -0.37,
-    0.18
+    0.3481,
+    -1.7194,
+    0.2708
    ],
    [
     "e2r",
-    -0.12,
-    -0.69,
-    0.18
+    -0.3481,
+    -1.4149,
+    0.2708
    ],
    [
     "e2l",
-    0.12,
-    -0.69,
-    0.18
+    0.3481,
+    -1.4149,
+    0.2708
    ],
+   {
+    "engineGroup": [
+     "engine_block",
+     "engine_intake"
+    ]
+   },
    {
     "chemEnergy": false,
     "burnRate": false,
@@ -291,75 +288,60 @@
     "baseTemp": false,
     "conductionRadius": false
    },
-   {
-    "nodeWeight": 3.5
-   },
-   {
-    "engineGroup": [
-     "engine_intake",
-     "engine_block"
-    ]
-   },
    [
     "e3r",
-    -0.1,
-    -0.37,
-    0.61
+    -0.3481,
+    -1.7194,
+    0.51
    ],
    [
     "e3l",
-    0.1,
-    -0.37,
-    0.61
-   ],
-   [
-    "e4r",
-    -0.1,
-    -0.69,
-    0.61
-   ],
-   [
-    "e4l",
-    0.1,
-    -0.69,
-    0.61,
+    0.3481,
+    -1.7194,
+    0.51,
     {
      "isExhaust": "mainEngine"
     }
+   ],
+   [
+    "e4r",
+    -0.3481,
+    -1.4149,
+    0.51
+   ],
+   [
+    "e4l",
+    0.3481,
+    -1.4149,
+    0.51
    ],
    {
     "engineGroup": ""
    },
    {
-    "nodeWeight": 0.75
-   },
-   [
-    "exm1l",
-    0.15,
-    -0.48,
-    0.31
-   ],
-   {
-    "group": ""
+    "group": "sunburst2_enginemounts"
    },
    [
     "em1r",
-    -0.16,
-    -0.53,
-    0.28,
+    -0.25,
+    -1.372,
+    0.351,
     {
-     "nodeWeight": 0.75
+     "nodeWeight": 3
     }
    ],
    [
     "em1l",
-    0.16,
-    -0.53,
-    0.28,
+    0.25,
+    -1.372,
+    0.351,
     {
-     "nodeWeight": 0.75
+     "nodeWeight": 3
     }
-   ]
+   ],
+   {
+    "group": ""
+   }
   ],
   "beams": [
    [
@@ -372,11 +354,11 @@
     "beamShortBound": 1.0
    },
    {
-    "beamSpring": 4001000,
-    "beamDamp": 250
+    "beamSpring": 15001000,
+    "beamDamp": 500
    },
    {
-    "beamDeform": 80000,
+    "beamDeform": 175000,
     "beamStrength": "FLT_MAX"
    },
    {
@@ -496,11 +478,11 @@
     "e4r"
    ],
    {
-    "beamSpring": 1001000,
-    "beamDamp": 100
+    "beamSpring": 3400000,
+    "beamDamp": 150
    },
    {
-    "beamDeform": 45000,
+    "beamDeform": 90000,
     "beamStrength": "FLT_MAX"
    },
    [
@@ -565,53 +547,6 @@
    ],
    [
     "em1l",
-    "e2r"
-   ],
-   {
-    "beamSpring": 1001000,
-    "beamDamp": 100
-   },
-   {
-    "beamDeform": 35000,
-    "beamStrength": "FLT_MAX"
-   },
-   {
-    "deformGroup": "mainEngine_intake",
-    "deformationTriggerRatio": 0.001
-   },
-   [
-    "exm1l",
-    "e4l",
-    {
-     "isExhaust": "mainEngine"
-    }
-   ],
-   [
-    "exm1l",
-    "e3l"
-   ],
-   [
-    "exm1l",
-    "e3r"
-   ],
-   [
-    "exm1l",
-    "e4r"
-   ],
-   [
-    "exm1l",
-    "e1r"
-   ],
-   [
-    "exm1l",
-    "e1l"
-   ],
-   [
-    "exm1l",
-    "e2l"
-   ],
-   [
-    "exm1l",
     "e2r"
    ],
    {
@@ -625,35 +560,13 @@
     "beamShortBound": 1.0
    }
   ],
-  "triangles": [
-   [
-    "id1:",
-    "id2:",
-    "id3:"
-   ],
-   {
-    "triangleType": "NONCOLLIDABLE"
-   },
-   [
-    "e2r",
-    "e1r",
-    "e1l"
-   ],
-   [
-    "e1l",
-    "e2l",
-    "e2r"
-   ],
-   {
-    "triangleType": "NORMALTYPE"
-   }
-  ],
   "components": {
    "engineType": {
     "ICE": false,
     "EV": true
    }
   },
+  "triangles": [],
   "soundConfigMotor": {
    "sampleName": "ElectricMotor_02",
    "mainGain": -4.5
@@ -682,9 +595,9 @@
     "nonFlexMaterials"
    ],
    [
-    "hx_drive_pigeon_engine",
+    "hx_drive_sunburst2_engine",
     [
-     "pigeon_engine"
+     "sunburst2_engine"
     ]
    ]
   ],
@@ -749,10 +662,10 @@
    ],
    [
     "hxSpin",
-    "hx_rotor_pigeon_engine",
-    "e2r",
-    "e2l",
+    "hx_rotor_sunburst2_engine",
     "e1r",
+    "e1l",
+    "e2r",
     {
      "x": 0,
      "y": 0,
@@ -774,9 +687,9 @@
     1,
     {
      "baseTranslationGlobal": {
-      "x": 0.024,
-      "y": -0.65,
-      "z": 0.3988
+      "x": 0.0,
+      "y": -1.559,
+      "z": 0.368
      },
      "baseRotationGlobal": {
       "x": 0,

@@ -46,7 +46,7 @@
   "sunburst2_driveshaft_R": "sunburst2_driveshaft_R",
   "sunburst2_emblem_F": "sunburst2_emblem_F",
   "sunburst2_emblem_R": "sunburst2_emblem_R",
-  "sunburst2_engine": "sunburst2_engine_electric_motor_302kw",
+  "sunburst2_engine": "sunburst2_engine_electric_motor_160kw",
   "sunburst2_enginemounts": "sunburst2_enginemounts",
   "sunburst2_fender_L": "sunburst2_fender_L_cut",
   "sunburst2_fender_R": "sunburst2_fender_R_cut",

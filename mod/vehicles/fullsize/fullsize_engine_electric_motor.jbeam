@@ -2,8 +2,8 @@
  "fullsize_engine_electric_motor": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Electric Motor (196 kW)",
-   "value": 8900.0
+   "name": "Electric Motor (239 kW)",
+   "value": 10200
   },
   "slotType": "fullsize_engine",
   "slots2": [
@@ -58,128 +58,128 @@
     ],
     [
      0,
-     379.0
+     578.4
     ],
     [
      500,
-     379.0
+     578.4
     ],
     [
      1000,
-     379.0
+     578.4
     ],
     [
      1500,
-     379.0
+     578.4
     ],
     [
      2000,
-     379.0
+     578.4
     ],
     [
      2500,
-     379.0
+     578.4
     ],
     [
      3000,
-     379.0
+     578.4
     ],
     [
      3500,
-     379.0
+     578.4
     ],
     [
      4000,
-     379.0
+     570.6
     ],
     [
      4500,
-     379.0
+     507.2
     ],
     [
      5000,
-     373.6
+     456.5
     ],
     [
      5500,
-     339.6
+     415.0
     ],
     [
      6000,
-     311.3
+     380.4
     ],
     [
      6500,
-     287.4
+     351.1
     ],
     [
      7000,
-     266.8
+     326.0
     ],
     [
      7500,
-     249.1
+     304.3
     ],
     [
      8000,
-     233.5
+     285.3
     ],
     [
      8500,
-     219.8
+     268.5
     ],
     [
      9000,
-     207.5
+     253.6
     ],
     [
      9500,
-     196.6
+     240.2
     ],
     [
      10000,
-     186.8
+     228.2
     ],
     [
      10500,
-     177.9
+     217.4
     ],
     [
      11000,
-     169.8
+     207.5
     ],
     [
      11500,
-     162.4
+     198.5
     ],
     [
      12000,
-     155.7
+     190.2
     ],
     [
      12500,
-     149.4
+     182.6
     ],
     [
      13000,
-     114.9
+     140.4
     ],
     [
      13500,
-     110.7
+     135.2
     ],
     [
      14000,
-     106.7
+     130.4
     ]
    ],
    "maxRPM": 14000,
    "inertia": 0.08,
    "friction": 2,
    "dynamicFriction": 0.0003,
-   "electricalEfficiency": 0.95,
-   "maxRegenPower": 117,
-   "maxRegenTorque": 208.4,
+   "electricalEfficiency": 1,
+   "maxRegenPower": 143,
+   "maxRegenTorque": 318.1,
    "energyStorage": "mainBattery",
    "uiName": "Electric Motor",
    "soundConfig": "soundConfigMotor",
@@ -628,7 +628,7 @@
   },
   "triangles": [],
   "soundConfigMotor": {
-   "sampleName": "ElectricMotor_02",
+   "sampleName": "ElectricMotor",
    "mainGain": -4.5
   },
   "controller": [

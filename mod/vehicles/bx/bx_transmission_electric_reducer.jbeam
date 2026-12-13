@@ -2,7 +2,7 @@
  "bx_transmission_electric_reducer": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Single-Speed Reduction (electric motor only)",
+   "name": "Single-Speed Reduction (electric motor only), 195 km/h",
    "value": 900
   },
   "slotType": "bx_transmission",
@@ -22,7 +22,7 @@
   ],
   "gearbox": {
    "uiName": "Reduction Gear",
-   "topSpeed": 59.0,
+   "topSpeed": 54.2,
    "friction": 0.96,
    "dynamicFriction": 0.00092,
    "torqueLossCoef": 0.015

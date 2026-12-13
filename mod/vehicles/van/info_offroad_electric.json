@@ -14,19 +14,19 @@
  "Body Style": "Van",
  "Config Type": "Custom",
  "Drivetrain": "4WD",
- "Weight": 2826,
+ "Weight": 3268,
  "Years": {
   "max": 2017,
   "min": 2006
  },
  "defaultPaintName1": "Black",
  "Configuration": "Off-Road EV (Electric)",
- "Description": "Full electric conversion: 327 kW motor, single-speed gear and a 90 kWh battery.",
+ "Description": "Full electric conversion: 198 kW motor, single-speed gear and a 68 kWh battery. Figures from the Ford E-Transit (2023).",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 445,
- "Torque": 654,
+ "Power": 269,
+ "Torque": 430,
  "Value": 109000,
  "Population": 2000
 }

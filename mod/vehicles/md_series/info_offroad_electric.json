@@ -15,7 +15,7 @@
  "Brand": "Wentward",
  "Config Type": "Service",
  "Drivetrain": "4WD",
- "Weight": 8216,
+ "Weight": 9476,
  "Years": {
   "max": 1992,
   "min": 1986
@@ -24,12 +24,12 @@
  "defaultPaintName2": "Black",
  "defaultPaintName3": "Black",
  "Configuration": "Off-Road EV (Electric)",
- "Description": "Full electric conversion: 229 kW motor, single-speed gear and a 205 kWh battery.",
+ "Description": "Full electric conversion: 235 kW motor, single-speed gear and a 196 kWh battery. Figures from the Blue Bird Vision Electric school bus.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 312,
- "Torque": 425,
+ "Power": 320,
+ "Torque": 3254,
  "Value": 244000,
  "Population": 2000
 }

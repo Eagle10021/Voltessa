@@ -13,19 +13,19 @@
  ],
  "Config Type": "Factory",
  "Drivetrain": "RWD",
- "Weight": 1491,
+ "Weight": 1927,
  "Years": {
   "max": 1993,
   "min": 1990
  },
  "defaultPaintName1": "Silver",
  "Configuration": "EV (Electric)",
- "Description": "Full electric conversion: 139 kW motor, single-speed gear and a 55 kWh battery.",
+ "Description": "Full electric conversion: 210 kW motor, single-speed gear and a 67.1 kWh battery. Figures from the BMW i4 eDrive35.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 189,
- "Torque": 251,
+ "Power": 286,
+ "Torque": 400,
  "Value": 63200,
  "Population": 2000
 }

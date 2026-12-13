@@ -2,7 +2,7 @@
  "pigeon_transmission_electric_reducer": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Single-Speed Reduction (electric motor only)",
+   "name": "Single-Speed Reduction (electric motor only), 100 km/h",
    "value": 900
   },
   "slotType": "pigeon_transmission",
@@ -22,7 +22,7 @@
   ],
   "gearbox": {
    "uiName": "Reduction Gear",
-   "topSpeed": 50.3,
+   "topSpeed": 27.8,
    "friction": 0.37,
    "dynamicFriction": 0.00035,
    "torqueLossCoef": 0.015

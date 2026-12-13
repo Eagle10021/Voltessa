@@ -13,19 +13,19 @@
  ],
  "Config Type": "Factory",
  "Drivetrain": "FWD",
- "Weight": 1836,
+ "Weight": 2316,
  "Years": {
   "max": 2007,
   "min": 2003
  },
  "defaultPaintName1": "Dark Grey Metallic",
  "Configuration": "EV (Electric)",
- "Description": "Full electric conversion: 153 kW motor, single-speed gear and a 65 kWh battery.",
+ "Description": "Full electric conversion: 210 kW motor, single-speed gear and a 86 kWh battery. Figures from the Volkswagen ID. Buzz RWD (US).",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 208,
- "Torque": 297,
+ "Power": 286,
+ "Torque": 560,
  "Value": 48900,
  "Population": 2000
 }

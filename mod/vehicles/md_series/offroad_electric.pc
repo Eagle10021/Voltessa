@@ -24,7 +24,7 @@
   "md_series_driveshaft_F_regCab_4WD": "md_series_driveshaft_F_regCab_4WD",
   "md_series_driveshaft_R_regCab_4WD": "md_series_driveshaft_R_regCab_4WD",
   "md_series_driveshaft_SFA": "",
-  "md_series_engine": "md_series_engine_electric_motor_229kw",
+  "md_series_engine": "md_series_engine_electric_motor_235kw",
   "md_series_enginemounts": "md_series_enginemounts",
   "md_series_fascia_early": "md_series_fascia_early",
   "md_series_fender_FL_early": "md_series_fender_FL_early",

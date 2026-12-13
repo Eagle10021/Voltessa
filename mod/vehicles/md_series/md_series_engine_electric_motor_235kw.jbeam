@@ -1,9 +1,9 @@
 {
- "md_series_engine_electric_motor_229kw": {
+ "md_series_engine_electric_motor_235kw": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Electric Motor (229 kW)",
-   "value": 9900.0
+   "name": "Electric Motor (235 kW)",
+   "value": 10000
   },
   "slotType": "md_series_engine",
   "slots2": [
@@ -76,128 +76,128 @@
     ],
     [
      0,
-     425.2
+     556.7
     ],
     [
      500,
-     425.2
+     556.7
     ],
     [
      1000,
-     425.2
+     556.7
     ],
     [
      1500,
-     425.2
+     556.7
     ],
     [
      2000,
-     425.2
+     556.7
     ],
     [
      2500,
-     425.2
+     556.7
     ],
     [
      3000,
-     425.2
+     556.7
     ],
     [
      3500,
-     425.2
+     556.7
     ],
     [
      4000,
-     425.2
+     556.7
     ],
     [
      4500,
-     425.2
+     498.7
     ],
     [
      5000,
-     425.2
+     448.8
     ],
     [
      5500,
-     398.4
+     408.0
     ],
     [
      6000,
-     365.2
+     374.0
     ],
     [
      6500,
-     337.1
+     345.2
     ],
     [
      7000,
-     313.0
+     320.6
     ],
     [
      7500,
-     292.2
+     299.2
     ],
     [
      8000,
-     273.9
+     280.5
     ],
     [
      8500,
-     257.8
+     264.0
     ],
     [
      9000,
-     243.5
+     249.3
     ],
     [
      9500,
-     230.7
+     236.2
     ],
     [
      10000,
-     219.1
+     224.4
     ],
     [
      10500,
-     208.7
+     213.7
     ],
     [
      11000,
-     199.2
+     204.0
     ],
     [
      11500,
-     190.6
+     195.1
     ],
     [
      12000,
-     182.6
+     187.0
     ],
     [
      12500,
-     175.3
+     179.5
     ],
     [
      13000,
-     134.9
+     138.1
     ],
     [
      13500,
-     129.9
+     133.0
     ],
     [
      14000,
-     125.2
+     128.2
     ]
    ],
    "maxRPM": 14000,
    "inertia": 0.08,
    "friction": 2,
    "dynamicFriction": 0.0003,
-   "electricalEfficiency": 0.95,
-   "maxRegenPower": 138,
-   "maxRegenTorque": 233.8,
+   "electricalEfficiency": 1,
+   "maxRegenPower": 141,
+   "maxRegenTorque": 306.2,
    "energyStorage": "mainBattery",
    "uiName": "Electric Motor",
    "soundConfig": "soundConfigMotor",

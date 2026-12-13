@@ -14,19 +14,19 @@
  "Body Style": "Wagon",
  "Config Type": "Factory",
  "Drivetrain": "AWD",
- "Weight": 1746,
+ "Weight": 2226,
  "Years": {
   "max": 1993,
   "min": 1989
  },
  "defaultPaintName1": "Steel Blue",
  "Configuration": "Off-Road EV (Electric)",
- "Description": "Full electric conversion: 135 kW motor, single-speed gear and a 60 kWh battery.",
+ "Description": "Full electric conversion: 210 kW motor, single-speed gear and a 77 kWh battery. Figures from the Volkswagen ID.7 Pro.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 184,
- "Torque": 268,
+ "Power": 286,
+ "Torque": 550,
  "Value": 86900,
  "Population": 2000
 }

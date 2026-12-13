@@ -1,11 +1,11 @@
 {
- "midtruck_engine_electric_motor_197kw": {
+ "scintilla_engine_electric_motor_560kw": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Electric Motor (197 kW)",
-   "value": 8900.0
+   "name": "Electric Motor (560 kW)",
+   "value": 19800
   },
-  "slotType": "midtruck_engine",
+  "slotType": "scintilla_engine",
   "slots2": [
    [
     "name",
@@ -15,34 +15,22 @@
     "description"
    ],
    [
-    "midtruck_enginemounts_diesel",
+    "scintilla_transaxle_v8",
     [
-     "midtruck_enginemounts_diesel"
+     "scintilla_transaxle_v8"
     ],
     [],
-    "midtruck_enginemounts_diesel",
-    "Engine Mounts",
-    {
-     "coreSlot": true
-    }
+    "scintilla_transaxle_v8_7DCT",
+    "Transaxle"
    ],
    [
-    "midtruck_transmission_diesel",
+    "scintilla_enginemounts_v8",
     [
-     "midtruck_transmission_diesel"
+     "scintilla_enginemounts_v8"
     ],
     [],
-    "midtruck_transmission_diesel_5M",
-    "Transmission"
-   ],
-   [
-    "midtruck_radiator_diesel",
-    [
-     "midtruck_radiator_diesel"
-    ],
-    [],
-    "midtruck_radiator_diesel",
-    "Radiator"
+    "scintilla_enginemounts_v8",
+    "Engine Mounts"
    ]
   ],
   "powertrain": [
@@ -67,135 +55,135 @@
     ],
     [
      0,
-     347.5
+     1410.7
     ],
     [
      500,
-     347.5
+     1410.7
     ],
     [
      1000,
-     347.5
+     1410.7
     ],
     [
      1500,
-     347.5
+     1410.7
     ],
     [
      2000,
-     347.5
+     1410.7
     ],
     [
      2500,
-     347.5
+     1410.7
     ],
     [
      3000,
-     347.5
+     1410.7
     ],
     [
      3500,
-     347.5
+     1410.7
     ],
     [
      4000,
-     347.5
+     1336.9
     ],
     [
      4500,
-     347.5
+     1188.4
     ],
     [
      5000,
-     347.5
+     1069.5
     ],
     [
      5500,
-     342.2
+     972.3
     ],
     [
      6000,
-     313.7
+     891.3
     ],
     [
      6500,
-     289.6
+     822.7
     ],
     [
      7000,
-     268.9
+     763.9
     ],
     [
      7500,
-     251.0
+     713.0
     ],
     [
      8000,
-     235.3
+     668.5
     ],
     [
      8500,
-     221.5
+     629.1
     ],
     [
      9000,
-     209.2
+     594.2
     ],
     [
      9500,
-     198.1
+     562.9
     ],
     [
      10000,
-     188.2
+     534.8
     ],
     [
      10500,
-     179.3
+     509.3
     ],
     [
      11000,
-     171.1
+     486.1
     ],
     [
      11500,
-     163.7
+     465.0
     ],
     [
      12000,
-     156.9
+     445.6
     ],
     [
      12500,
-     150.6
+     427.8
     ],
     [
      13000,
-     115.8
+     329.1
     ],
     [
      13500,
-     111.5
+     316.9
     ],
     [
      14000,
-     107.6
+     305.6
     ]
    ],
    "maxRPM": 14000,
    "inertia": 0.08,
    "friction": 2,
    "dynamicFriction": 0.0003,
-   "electricalEfficiency": 0.95,
-   "maxRegenPower": 118,
-   "maxRegenTorque": 191.1,
+   "electricalEfficiency": 1,
+   "maxRegenPower": 336,
+   "maxRegenTorque": 775.9,
    "energyStorage": "mainBattery",
    "uiName": "Electric Motor",
    "soundConfig": "soundConfigMotor",
    "torqueReactionNodes:": [
-    "e3r",
-    "e4r",
-    "e2l"
+    "e1l",
+    "e2l",
+    "e4r"
    ],
    "waterDamage": {
     "[engineGroup]:": [
@@ -239,129 +227,130 @@
     "nodeMaterial": "|NM_METAL"
    },
    {
-    "nodeWeight": 21.0
-   },
-   {
-    "group": "midtruck_engine"
+    "group": "scintilla_engine"
    },
    {
     "engineGroup": "engine_block"
    },
+   {
+    "nodeWeight": 37.6
+   },
+   {
+    "chemEnergy": 500,
+    "burnRate": 0.39,
+    "flashPoint": 800,
+    "specHeat": 0.2,
+    "selfIgnitionCoef": false,
+    "smokePoint": 650,
+    "baseTemp": "thermals",
+    "conductionRadius": 0.12
+   },
    [
     "e1r",
-    -0.132,
-    -0.93,
-    1.064,
+    -0.143,
+    0.65,
+    0.154,
     {
      "isExhaust": "mainEngine"
     }
    ],
    [
     "e1l",
-    0.18,
-    -0.955,
-    0.869
+    0.143,
+    0.65,
+    0.154,
+    {
+     "isExhaust": "mainEngine"
+    }
    ],
    [
     "e2r",
-    -0.122,
-    -0.418,
-    1.013
+    -0.143,
+    1.24,
+    0.154
    ],
    [
     "e2l",
-    0.102,
-    -0.415,
-    0.861
+    0.143,
+    1.24,
+    0.154
+   ],
+   {
+    "engineGroup": [
+     "engine_block",
+     "engine_intake"
+    ]
+   },
+   {
+    "group": [
+     "scintilla_engine",
+     "scintilla_engine_intake"
+    ]
+   },
+   {
+    "selfCollision": true
+   },
+   [
+    "e3r",
+    -0.31,
+    0.65,
+    0.535
    ],
    [
     "e3l",
-    -0.141,
-    -1.004,
-    0.569,
-    {
-     "chemEnergy": 1000,
-     "burnRate": 0.39,
-     "flashPoint": 800,
-     "specHeat": 0.1,
-     "selfIgnitionCoef": false,
-     "smokePoint": 650,
-     "baseTemp": "thermals",
-     "conductionRadius": 0.2
-    }
-   ],
-   [
-    "e3r",
-    -0.379,
-    -0.978,
-    0.682,
-    {
-     "chemEnergy": 1000,
-     "burnRate": 0.39,
-     "flashPoint": 800,
-     "specHeat": 0.1,
-     "selfIgnitionCoef": false,
-     "smokePoint": 650,
-     "baseTemp": "thermals",
-     "conductionRadius": 0.2
-    }
-   ],
-   [
-    "e4l",
-    -0.113,
-    -0.464,
-    0.554,
-    {
-     "chemEnergy": 1000,
-     "burnRate": 0.39,
-     "flashPoint": 800,
-     "specHeat": 0.1,
-     "selfIgnitionCoef": false,
-     "smokePoint": 650,
-     "baseTemp": "thermals",
-     "conductionRadius": 0.2
-    }
+    0.31,
+    0.65,
+    0.535
    ],
    [
     "e4r",
-    -0.353,
-    -0.462,
-    0.667,
-    {
-     "chemEnergy": 1000,
-     "burnRate": 0.39,
-     "flashPoint": 800,
-     "specHeat": 0.1,
-     "selfIgnitionCoef": false,
-     "smokePoint": 650,
-     "baseTemp": "thermals",
-     "conductionRadius": 0.2
-    }
+    -0.31,
+    1.24,
+    0.535
    ],
+   [
+    "e4l",
+    0.31,
+    1.24,
+    0.535
+   ],
+   {
+    "chemEnergy": false,
+    "burnRate": false,
+    "flashPoint": false,
+    "specHeat": false,
+    "selfIgnitionCoef": false,
+    "smokePoint": false,
+    "baseTemp": false,
+    "conductionRadius": false
+   },
    {
     "engineGroup": ""
    },
    {
-    "group": ""
+    "group": "scintilla_enignemounts"
    },
    [
     "em1r",
-    -0.379,
-    -0.745,
-    0.775,
+    -0.29,
+    0.768,
+    0.199,
     {
      "nodeWeight": 3
     }
    ],
    [
     "em1l",
-    -0.056,
-    -0.809,
-    0.641,
+    0.29,
+    0.768,
+    0.199,
     {
      "nodeWeight": 3
     }
-   ]
+   ],
+   {
+    "group": ""
+   }
   ],
   "beams": [
    [
@@ -374,12 +363,15 @@
     "beamShortBound": 1.0
    },
    {
-    "beamSpring": 20001000,
-    "beamDamp": 500
+    "beamSpring": 11200800,
+    "beamDamp": 258
    },
    {
-    "beamDeform": 250000,
+    "beamDeform": 1120000,
     "beamStrength": "FLT_MAX"
+   },
+   {
+    "deformLimitExpansion": 1.2
    },
    {
     "deformGroup": "mainEngine",
@@ -502,14 +494,11 @@
     "deformationTriggerRatio": ""
    },
    {
-    "breakGroup": ""
+    "beamSpring": 2956300,
+    "beamDamp": 130.43
    },
    {
-    "beamSpring": 3400000,
-    "beamDamp": 150
-   },
-   {
-    "beamDeform": 90000,
+    "beamDeform": 63000,
     "beamStrength": "FLT_MAX"
    },
    [
@@ -577,108 +566,91 @@
     "e2r"
    ],
    {
-    "beamPrecompression": 1,
-    "beamType": "|SUPPORT",
-    "beamLongBound": 2
+    "beamSpring": 15000,
+    "beamDamp": 300
    },
    {
-    "beamSpring": 300000,
-    "beamDamp": 150
+    "beamDeform": 1450,
+    "beamStrength": 3600
    },
    {
-    "beamDeform": 15000,
-    "beamStrength": 22000
+    "deformGroup": "radhose_damage",
+    "deformationTriggerRatio": 0.1
    },
    {
-    "beamLongBound": 0.9
-   },
-   {
-    "beamPrecompression": 0.85
+    "optional": true
    },
    [
-    "e3r",
-    "f10l",
-    {
-     "name": "engine"
-    }
+    "em1l",
+    "e3l"
    ],
    [
-    "e3l",
-    "f10r",
-    {
-     "name": "engine"
-    }
+    "em1l",
+    "e3r"
    ],
    [
-    "e3l",
-    "f16l",
-    {
-     "name": "engine"
-    }
+    "em1l",
+    "e4l"
    ],
    [
-    "e3r",
-    "f16r",
-    {
-     "name": "engine"
-    }
+    "em1l",
+    "e4r"
    ],
    [
-    "e4l",
-    "f4r",
-    {
-     "name": "engine"
-    }
+    "em1l",
+    "e1r"
    ],
    [
-    "e4r",
-    "f4l",
-    {
-     "name": "engine"
-    }
+    "em1l",
+    "e1l"
    ],
    [
-    "e2l",
-    "f11r",
-    {
-     "name": "engine"
-    }
+    "em1l",
+    "e2l"
    ],
    [
-    "e2r",
-    "f11l",
-    {
-     "name": "engine"
-    }
-   ],
-   [
-    "e2r",
-    "f10r",
-    {
-     "name": "engine"
-    }
+    "em1l",
+    "e2r"
    ],
    [
     "e1r",
-    "f11r",
-    {
-     "name": "engine"
-    }
+    "f3r"
    ],
    [
-    "e2l",
-    "f10l",
-    {
-     "name": "engine"
-    }
+    "e3r",
+    "f3r"
+   ],
+   [
+    "e1r",
+    "f3l"
    ],
    [
     "e1l",
-    "f11l",
-    {
-     "name": "engine"
-    }
+    "f3l"
    ],
+   [
+    "e1l",
+    "f3r"
+   ],
+   [
+    "e1l",
+    "f9l"
+   ],
+   [
+    "e1r",
+    "f9r"
+   ],
+   [
+    "e3l",
+    "f3l"
+   ],
+   {
+    "optional": false
+   },
+   {
+    "deformGroup": "",
+    "deformationTriggerRatio": ""
+   },
    {
     "beamPrecompression": 1,
     "beamType": "|NORMAL",
@@ -694,7 +666,7 @@
   },
   "triangles": [],
   "soundConfigMotor": {
-   "sampleName": "ElectricMotor_02",
+   "sampleName": "ElectricMotor",
    "mainGain": -4.5
   },
   "controller": [
@@ -721,9 +693,9 @@
     "nonFlexMaterials"
    ],
    [
-    "hx_drive_midtruck_engine",
+    "hx_drive_scintilla_engine",
     [
-     "midtruck_engine"
+     "scintilla_engine"
     ]
    ]
   ],
@@ -788,10 +760,10 @@
    ],
    [
     "hxSpin",
-    "hx_rotor_midtruck_engine",
-    "e3r",
+    "hx_rotor_scintilla_engine",
+    "e1r",
     "e1l",
-    "e4r",
+    "e2r",
     {
      "x": 0,
      "y": 0,
@@ -813,9 +785,9 @@
     1,
     {
      "baseTranslationGlobal": {
-      "x": -0.0995,
-      "y": -0.7495,
-      "z": 0.8428
+      "x": 0.0,
+      "y": 0.8615,
+      "z": 0.382
      },
      "baseRotationGlobal": {
       "x": 0,

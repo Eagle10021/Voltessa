@@ -2,8 +2,8 @@
  "van_fueltank_battery_pack": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Battery Pack (90 kWh)",
-   "value": 13500
+   "name": "Battery Pack (68 kWh)",
+   "value": 10200
   },
   "slotType": "van_fueltank",
   "flexbodies": [
@@ -62,7 +62,7 @@
     0.46,
     {
      "collision": false,
-     "nodeWeight": 42.01
+     "nodeWeight": 34.47
     }
    ],
    [
@@ -72,7 +72,7 @@
     0.46,
     {
      "collision": false,
-     "nodeWeight": 42.01
+     "nodeWeight": 34.47
     }
    ],
    [
@@ -82,7 +82,7 @@
     0.46,
     {
      "collision": false,
-     "nodeWeight": 42.01
+     "nodeWeight": 34.47
     }
    ],
    [
@@ -91,7 +91,7 @@
     1.5,
     0.49,
     {
-     "nodeWeight": 42.01
+     "nodeWeight": 34.47
     }
    ],
    [
@@ -100,7 +100,7 @@
     1.5,
     0.49,
     {
-     "nodeWeight": 42.01
+     "nodeWeight": 34.47
     }
    ],
    [
@@ -109,7 +109,7 @@
     1.5,
     0.49,
     {
-     "nodeWeight": 42.01
+     "nodeWeight": 34.47
     }
    ],
    [
@@ -118,7 +118,7 @@
     1.9,
     0.46,
     {
-     "nodeWeight": 42.01
+     "nodeWeight": 34.47
     }
    ],
    [
@@ -127,7 +127,7 @@
     1.9,
     0.46,
     {
-     "nodeWeight": 42.01
+     "nodeWeight": 34.47
     }
    ],
    [
@@ -136,7 +136,7 @@
     1.9,
     0.46,
     {
-     "nodeWeight": 42.01
+     "nodeWeight": 34.47
     }
    ],
    {
@@ -153,7 +153,7 @@
     {
      "collision": false,
      "selfCollision": false,
-     "nodeWeight": 42.95
+     "nodeWeight": 35.41
     }
    ],
    [
@@ -162,7 +162,7 @@
     2.0,
     0.38,
     {
-     "nodeWeight": 42.95
+     "nodeWeight": 35.41
     }
    ],
    [
@@ -171,7 +171,7 @@
     2.0,
     0.38,
     {
-     "nodeWeight": 42.95
+     "nodeWeight": 35.41
     }
    ],
    [
@@ -182,7 +182,7 @@
     {
      "collision": false,
      "selfCollision": false,
-     "nodeWeight": 42.95
+     "nodeWeight": 35.41
     }
    ],
    {
@@ -603,9 +603,9 @@
     "range",
     "kWh",
     "Chassis",
-    81.0,
+    61.2,
     0,
-    90,
+    68,
     "Battery Charge",
     "Initial battery charge",
     {
@@ -615,7 +615,7 @@
   ],
   "mainBattery": {
    "energyType": "electricEnergy",
-   "batteryCapacity": 90,
+   "batteryCapacity": 68,
    "startingCapacity": "$charge",
    "breakTriggerBeam": "fuelTank"
   },

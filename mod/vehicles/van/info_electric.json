@@ -14,19 +14,19 @@
  "Body Style": "Van",
  "Config Type": "Factory",
  "Drivetrain": "4WD",
- "Weight": 2771,
+ "Weight": 3213,
  "Years": {
   "max": 2005,
   "min": 1993
  },
  "defaultPaintName1": "Pleasant Blue",
  "Configuration": "EV (Electric)",
- "Description": "Full electric conversion: 194 kW motor, single-speed gear and a 90 kWh battery.",
+ "Description": "Full electric conversion: 198 kW motor, single-speed gear and a 68 kWh battery. Figures from the Ford E-Transit (2023).",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 264,
- "Torque": 390,
+ "Power": 269,
+ "Torque": 430,
  "Value": 57000,
  "Population": 2000
 }

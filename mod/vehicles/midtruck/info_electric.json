@@ -13,18 +13,18 @@
  ],
  "Config Type": "Factory",
  "Drivetrain": "4WD",
- "Weight": 2061,
+ "Weight": 2412,
  "Years": {
   "max": 2007,
   "min": 1989
  },
  "Configuration": "EV (Electric)",
- "Description": "Full electric conversion: 144 kW motor, single-speed gear and a 75 kWh battery.",
+ "Description": "Full electric conversion: 144 kW motor, single-speed gear and a 54 kWh battery. Figures from the Toyota Hilux BEV.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
  "Power": 196,
- "Torque": 318,
+ "Torque": 474,
  "Value": 82000,
  "Population": 2000
 }

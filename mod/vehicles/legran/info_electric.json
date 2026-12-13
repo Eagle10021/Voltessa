@@ -14,19 +14,19 @@
  "Body Style": "Wagon",
  "Config Type": "Factory",
  "Drivetrain": "FWD",
- "Weight": 1571,
+ "Weight": 2051,
  "Years": {
   "max": 1993,
   "min": 1989
  },
  "defaultPaintName1": "Dusted Mica",
  "Configuration": "EV (Electric)",
- "Description": "Full electric conversion: 110 kW motor, single-speed gear and a 60 kWh battery.",
+ "Description": "Full electric conversion: 210 kW motor, single-speed gear and a 77 kWh battery. Figures from the Volkswagen ID.7 Pro.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 150,
- "Torque": 241,
+ "Power": 286,
+ "Torque": 550,
  "Value": 52500,
  "Population": 2000
 }

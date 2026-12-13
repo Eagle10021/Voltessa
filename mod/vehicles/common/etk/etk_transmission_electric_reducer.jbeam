@@ -2,7 +2,7 @@
  "etk_transmission_electric_reducer": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Single-Speed Reduction (electric motor only)",
+   "name": "Single-Speed Reduction (electric motor only), 193 km/h",
    "value": 900
   },
   "slotType": "etk_transmission",
@@ -34,7 +34,7 @@
   ],
   "gearbox": {
    "uiName": "Reduction Gear",
-   "topSpeed": 66.5,
+   "topSpeed": 53.6,
    "friction": 1.41,
    "dynamicFriction": 0.0014,
    "torqueLossCoef": 0.015

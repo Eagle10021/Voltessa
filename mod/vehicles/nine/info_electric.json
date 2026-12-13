@@ -14,14 +14,14 @@
  "Body Style": "Van",
  "Config Type": "Factory",
  "Drivetrain": "RWD",
- "Weight": 1126,
+ "Weight": 1464,
  "Configuration": "EV (Electric)",
- "Description": "Full electric conversion: 79 kW motor, single-speed gear and a 45 kWh battery.",
+ "Description": "Full electric conversion: 110 kW motor, single-speed gear and a 52 kWh battery. Figures from the Renault 5 E-Tech 150 hp.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 107,
- "Torque": 158,
+ "Power": 150,
+ "Torque": 245,
  "Value": 56500,
  "Population": 2000
 }

@@ -1,11 +1,11 @@
 {
- "bastion_engine_electric_motor_358kw": {
+ "pickup_engine_electric_motor_215kw": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Electric Motor (358 kW)",
-   "value": 13700.0
+   "name": "Electric Motor (215 kW)",
+   "value": 9400
   },
-  "slotType": "bastion_engine",
+  "slotType": "pickup_engine",
   "slots": [
    [
     "type",
@@ -13,16 +13,16 @@
     "description"
    ],
    [
-    "bastion_enginemounts",
-    "bastion_enginemounts",
+    "pickup_enginemounts",
+    "pickup_enginemounts",
     "Engine Mounts",
     {
      "coreSlot": true
     }
    ],
    [
-    "bastion_transmission",
-    "bastion_transmission_8A",
+    "pickup_transmission",
+    "pickup_transmission_4A",
     "Transmission"
    ]
   ],
@@ -48,128 +48,128 @@
     ],
     [
      0,
-     764.1
+     337.6
     ],
     [
      500,
-     764.1
+     337.6
     ],
     [
      1000,
-     764.1
+     337.6
     ],
     [
      1500,
-     764.1
+     337.6
     ],
     [
      2000,
-     764.1
+     337.6
     ],
     [
      2500,
-     764.1
+     337.6
     ],
     [
      3000,
-     764.1
+     337.6
     ],
     [
      3500,
-     764.1
+     337.6
     ],
     [
      4000,
-     764.1
+     337.6
     ],
     [
      4500,
-     759.1
+     337.6
     ],
     [
      5000,
-     683.2
+     337.6
     ],
     [
      5500,
-     621.1
+     337.6
     ],
     [
      6000,
-     569.4
+     337.6
     ],
     [
      6500,
-     525.6
+     315.9
     ],
     [
      7000,
-     488.0
+     293.3
     ],
     [
      7500,
-     455.5
+     273.7
     ],
     [
      8000,
-     427.0
+     256.6
     ],
     [
      8500,
-     401.9
+     241.5
     ],
     [
      9000,
-     379.6
+     228.1
     ],
     [
      9500,
-     359.6
+     216.1
     ],
     [
      10000,
-     341.6
+     205.3
     ],
     [
      10500,
-     325.3
+     195.5
     ],
     [
      11000,
-     310.6
+     186.6
     ],
     [
      11500,
-     297.1
+     178.5
     ],
     [
      12000,
-     284.7
+     171.1
     ],
     [
      12500,
-     273.3
+     164.2
     ],
     [
      13000,
-     210.2
+     126.3
     ],
     [
      13500,
-     202.4
+     121.7
     ],
     [
      14000,
-     195.2
+     117.3
     ]
    ],
    "maxRPM": 14000,
    "inertia": 0.08,
    "friction": 2,
    "dynamicFriction": 0.0003,
-   "electricalEfficiency": 0.95,
-   "maxRegenPower": 215,
-   "maxRegenTorque": 420.2,
+   "electricalEfficiency": 1,
+   "maxRegenPower": 129,
+   "maxRegenTorque": 185.7,
    "energyStorage": "mainBattery",
    "uiName": "Electric Motor",
    "soundConfig": "soundConfigMotor",
@@ -208,10 +208,25 @@
     "posZ"
    ],
    {
+    "selfCollision": true
+   },
+   {
+    "collision": true
+   },
+   {
     "frictionCoef": 0.5
    },
    {
     "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "nodeWeight": 21.73
+   },
+   {
+    "group": "pickup_engine"
+   },
+   {
+    "engineGroup": "engine_block"
    },
    {
     "selfCollision": true
@@ -219,48 +234,15 @@
    {
     "collision": true
    },
-   {
-    "group": "bastion_engine"
-   },
-   {
-    "nodeWeight": 15.2
-   },
-   {
-    "engineGroup": "engine_block"
-   },
-   {
-    "group": ""
-   },
-   [
-    "e1",
-    0,
-    -1.48,
-    0.56,
-    {
-     "isExhaust": "mainEngine",
-     "chemEnergy": 1000,
-     "burnRate": 0.39,
-     "flashPoint": 700,
-     "specHeat": 0.1,
-     "selfIgnitionCoef": false,
-     "smokePoint": 650,
-     "baseTemp": "thermals",
-     "conductionRadius": 0.2
-    }
-   ],
    [
     "e1r",
-    -0.18,
-    -1.24,
-    0.36,
+    -0.1,
+    -1.1846,
+    0.5383,
     {
-     "group": [
-      "bastion_engine",
-      "bastion_header_R"
-     ],
      "chemEnergy": 1000,
      "burnRate": 0.39,
-     "flashPoint": 700,
+     "flashPoint": 800,
      "specHeat": 0.1,
      "selfIgnitionCoef": false,
      "smokePoint": 650,
@@ -270,17 +252,13 @@
    ],
    [
     "e1l",
-    0.18,
-    -1.24,
-    0.36,
+    0.1,
+    -1.1846,
+    0.5383,
     {
-     "group": [
-      "bastion_engine",
-      "bastion_header_L"
-     ],
      "chemEnergy": 1000,
      "burnRate": 0.39,
-     "flashPoint": 700,
+     "flashPoint": 800,
      "specHeat": 0.1,
      "selfIgnitionCoef": false,
      "smokePoint": 650,
@@ -290,26 +268,20 @@
    ],
    [
     "e2r",
-    -0.18,
-    -1.7,
-    0.36,
+    -0.1,
+    -1.6743,
+    0.5563,
     {
-     "group": [
-      "bastion_engine",
-      "bastion_header_R"
-     ]
+     "isExhaust": "mainEngine"
     }
    ],
    [
     "e2l",
-    0.18,
-    -1.7,
-    0.36,
+    0.1,
+    -1.6743,
+    0.5563,
     {
-     "group": [
-      "bastion_engine",
-      "bastion_header_L"
-     ]
+     "isExhaust": "mainEngine"
     }
    ],
    {
@@ -319,62 +291,73 @@
     ]
    },
    {
-    "nodeWeight": 12
+    "group": [
+     "pickup_engine",
+     "pickup_engine_intake"
+    ]
    },
    [
     "e3r",
-    -0.32,
-    -1.24,
-    0.8,
-    {
-     "group": [
-      "bastion_engine",
-      "bastion_header_R",
-      "bastion_engine_intake"
-     ]
-    }
+    -0.29,
+    -1.1729,
+    0.8881
    ],
    [
     "e3l",
-    0.32,
-    -1.24,
-    0.8,
-    {
-     "group": [
-      "bastion_engine",
-      "bastion_header_L",
-      "bastion_engine_intake"
-     ]
-    }
+    0.29,
+    -1.1729,
+    0.8881
    ],
-   {
-    "group": "bastion_engine"
-   },
    [
     "e4r",
-    -0.32,
-    -1.7,
-    0.8,
-    {
-     "group": [
-      "bastion_engine",
-      "bastion_header_R",
-      "bastion_engine_intake"
-     ]
-    }
+    -0.29,
+    -1.6625,
+    0.9061
    ],
    [
     "e4l",
-    0.32,
-    -1.7,
-    0.8,
-    {
-     "group": [
-      "bastion_engine",
-      "bastion_header_L",
-      "bastion_engine_intake"
-     ]
-    }
+    0.29,
+    -1.6625,
+    0.9061
+   ],
+   {
+    "selfCollision": true
+   },
+   {
+    "collision": true
+   },
+   {
+    "nodeWeight": 12.24
+   },
+   [
+    "eacc",
+    0.0,
+    -1.7684,
+    0.7492
+   ],
+   [
+    "exhm2r",
+    -0.306,
+    -1.435,
+    0.6967
+   ],
+   [
+    "exhm2r",
+    -0.306,
+    -1.435,
+    0.6967
+   ],
+   [
+    "exhm2l",
+    0.306,
+    -1.435,
+    0.6967
+   ],
+   [
+    "exhm2l",
+    0.306,
+    -1.435,
+    0.6967
    ],
    {
     "chemEnergy": false,
@@ -392,52 +375,24 @@
    {
     "group": ""
    },
-   {
-    "nodeWeight": 12
-   },
-   [
-    "eacc",
-    0,
-    -1.84,
-    0.63
-   ],
-   {
-    "engineGroup": "exhaust_gas"
-   },
-   [
-    "exhm2r",
-    -0.336,
-    -1.485,
-    0.57
-   ],
-   [
-    "exhm2l",
-    0.336,
-    -1.485,
-    0.57
-   ],
-   {
-    "engineGroup": ""
-   },
-   {
-    "selfCollision": false
-   },
    [
     "em1r",
-    -0.31,
-    -1.55,
-    0.55,
+    -0.27,
+    -1.5,
+    0.7,
     {
-     "nodeWeight": 2.5
+     "nodeWeight": 3,
+     "selfCollision": false
     }
    ],
    [
     "em1l",
-    0.31,
-    -1.55,
-    0.55,
+    0.27,
+    -1.5,
+    0.7,
     {
-     "nodeWeight": 2.5
+     "nodeWeight": 3,
+     "selfCollision": false
     }
    ]
   ],
@@ -453,11 +408,11 @@
     "beamShortBound": 1.0
    },
    {
-    "beamSpring": 10100100,
-    "beamDamp": 500
+    "beamSpring": 8100100,
+    "beamDamp": 470
    },
    {
-    "beamDeform": 150000,
+    "beamDeform": 315000,
     "beamStrength": "FLT_MAX"
    },
    {
@@ -577,50 +532,14 @@
     "e4l"
    ],
    {
-    "beamSpring": 10001000,
-    "beamDamp": 500
-   },
-   [
-    "e1",
-    "e1l"
-   ],
-   [
-    "e1",
-    "e1r"
-   ],
-   [
-    "e1",
-    "e2l"
-   ],
-   [
-    "e1",
-    "e2r"
-   ],
-   [
-    "e1",
-    "e4l"
-   ],
-   [
-    "e1",
-    "e4r"
-   ],
-   [
-    "e1",
-    "e3r"
-   ],
-   [
-    "e1",
-    "e3l"
-   ],
-   {
     "beamPrecompression": 1,
     "beamType": "|BOUNDED",
     "beamLongBound": 0.1,
     "beamShortBound": 0.2
    },
    {
-    "beamSpring": 2200100,
-    "beamDamp": 370
+    "beamSpring": 3200100,
+    "beamDamp": 470
    },
    {
     "deformLimit": 0.1
@@ -697,6 +616,10 @@
     "exhm2l",
     "e3r"
    ],
+   {
+    "deformGroup": "mainEngine",
+    "deformationTriggerRatio": 0.001
+   },
    [
     "eacc",
     "e2r"
@@ -733,11 +656,11 @@
     "deformLimit": ""
    },
    {
-    "beamSpring": 3001000,
-    "beamDamp": 250
+    "beamSpring": 2956300,
+    "beamDamp": 130.43
    },
    {
-    "beamDeform": 60000,
+    "beamDeform": 63000,
     "beamStrength": "FLT_MAX"
    },
    [
@@ -805,8 +728,7 @@
     "e2r"
    ],
    {
-    "deformGroup": "",
-    "deformationTriggerRatio": ""
+    "deformGroup": ""
    },
    {
     "beamPrecompression": 0.8,
@@ -843,22 +765,6 @@
    [
     "e4l",
     "rad2"
-   ],
-   [
-    "rad1",
-    "e4r"
-   ],
-   [
-    "rad1",
-    "e4l"
-   ],
-   [
-    "rad1",
-    "e4r"
-   ],
-   [
-    "rad1",
-    "e4l"
    ],
    {
     "optional": false
@@ -1040,7 +946,7 @@
    }
   },
   "soundConfigMotor": {
-   "sampleName": "ElectricMotor",
+   "sampleName": "ElectricMotor_02",
    "mainGain": -4.5
   },
   "controller": [
@@ -1067,9 +973,9 @@
     "nonFlexMaterials"
    ],
    [
-    "hx_drive_bastion_engine",
+    "hx_drive_pickup_engine",
     [
-     "bastion_engine"
+     "pickup_engine"
     ]
    ]
   ],
@@ -1134,7 +1040,7 @@
    ],
    [
     "hxSpin",
-    "hx_rotor_bastion_engine",
+    "hx_rotor_pickup_engine",
     "e2r",
     "e2l",
     "e1r",
@@ -1160,8 +1066,8 @@
     {
      "baseTranslationGlobal": {
       "x": 0.0,
-      "y": -1.55,
-      "z": 0.55
+      "y": -1.5436,
+      "z": 0.6734
      },
      "baseRotationGlobal": {
       "x": 0,

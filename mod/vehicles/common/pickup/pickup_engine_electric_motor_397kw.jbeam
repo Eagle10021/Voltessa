@@ -1,9 +1,9 @@
 {
- "pickup_engine_electric_motor_231kw": {
+ "pickup_engine_electric_motor_397kw": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Electric Motor (231 kW)",
-   "value": 9900.0
+   "name": "Electric Motor (397 kW)",
+   "value": 14900
   },
   "slotType": "pickup_engine",
   "slots": [
@@ -48,128 +48,128 @@
     ],
     [
      0,
-     483.6
+     691.4
     ],
     [
      500,
-     483.6
+     691.4
     ],
     [
      1000,
-     483.6
+     691.4
     ],
     [
      1500,
-     483.6
+     691.4
     ],
     [
      2000,
-     483.6
+     691.4
     ],
     [
      2500,
-     483.6
+     691.4
     ],
     [
      3000,
-     483.6
+     691.4
     ],
     [
      3500,
-     483.6
+     691.4
     ],
     [
      4000,
-     483.6
+     691.4
     ],
     [
      4500,
-     483.6
+     691.4
     ],
     [
      5000,
-     441.8
+     691.4
     ],
     [
      5500,
-     401.7
+     689.3
     ],
     [
      6000,
-     368.2
+     631.8
     ],
     [
      6500,
-     339.9
+     583.2
     ],
     [
      7000,
-     315.6
+     541.6
     ],
     [
      7500,
-     294.6
+     505.5
     ],
     [
      8000,
-     276.2
+     473.9
     ],
     [
      8500,
-     259.9
+     446.0
     ],
     [
      9000,
-     245.5
+     421.2
     ],
     [
      9500,
-     232.6
+     399.1
     ],
     [
      10000,
-     220.9
+     379.1
     ],
     [
      10500,
-     210.4
+     361.1
     ],
     [
      11000,
-     200.8
+     344.6
     ],
     [
      11500,
-     192.1
+     329.7
     ],
     [
      12000,
-     184.1
+     315.9
     ],
     [
      12500,
-     176.7
+     303.3
     ],
     [
      13000,
-     136.0
+     233.3
     ],
     [
      13500,
-     130.9
+     224.7
     ],
     [
      14000,
-     126.2
+     216.6
     ]
    ],
    "maxRPM": 14000,
    "inertia": 0.08,
    "friction": 2,
    "dynamicFriction": 0.0003,
-   "electricalEfficiency": 0.95,
-   "maxRegenPower": 139,
-   "maxRegenTorque": 266.0,
+   "electricalEfficiency": 1,
+   "maxRegenPower": 238,
+   "maxRegenTorque": 380.2,
    "energyStorage": "mainBattery",
    "uiName": "Electric Motor",
    "soundConfig": "soundConfigMotor",
@@ -220,7 +220,7 @@
     "nodeMaterial": "|NM_METAL"
    },
    {
-    "nodeWeight": 21.73
+    "nodeWeight": 21.49
    },
    {
     "group": "pickup_engine"

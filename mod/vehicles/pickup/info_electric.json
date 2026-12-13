@@ -14,19 +14,19 @@
  "Body Style": "Pickup",
  "Config Type": "Factory",
  "Drivetrain": "RWD",
- "Weight": 2206,
+ "Weight": 2843,
  "Years": {
   "max": 2003,
   "min": 1998
  },
  "defaultPaintName1": "White",
  "Configuration": "EV (Electric)",
- "Description": "Full electric conversion: 262 kW motor, single-speed gear and a 75 kWh battery.",
+ "Description": "Full electric conversion: 337 kW motor, single-speed gear and a 98 kWh battery. Figures from the Ford F-150 Lightning Standard Range.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 356,
- "Torque": 548,
+ "Power": 458,
+ "Torque": 1051,
  "Value": 58200,
  "Population": 2000
 }

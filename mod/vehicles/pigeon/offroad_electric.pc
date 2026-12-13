@@ -26,7 +26,7 @@
   "pigeon_doorglass_L": "pigeon_doorglass_L",
   "pigeon_doorglass_R": "pigeon_doorglass_R",
   "pigeon_driveshaft_R": "pigeon_driveshaft_R",
-  "pigeon_engine": "pigeon_engine_electric_motor_66kw",
+  "pigeon_engine": "pigeon_engine_electric_motor",
   "pigeon_enginemounts": "pigeon_enginemounts",
   "pigeon_exhaust": "",
   "pigeon_fenderflare_F_4w": "pigeon_fenderflare_F_4w",
