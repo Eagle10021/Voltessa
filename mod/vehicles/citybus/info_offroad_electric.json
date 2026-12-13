@@ -18,12 +18,12 @@
  "defaultPaintName2": "White",
  "defaultPaintName3": "Black",
  "Configuration": "Off-Road EV (Electric)",
- "Description": "Full electric conversion: 205 kW motor, single-speed gear and a 275 kWh battery.",
+ "Description": "Full electric conversion: 209 kW motor, single-speed gear and a 435 kWh battery.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 279,
- "Torque": 453,
+ "Power": 284,
+ "Torque": 628,
  "Value": 419000,
  "Population": 2000
 }

@@ -137,10 +137,10 @@ local function sizeComponents(device)
   end
   engineTorque = max(engineTorque, 40)
 
-  local heavy = 1 / (1 + tonnes / 8)
-  local launch = min((3.4 + 9.5 * enginePower / 1000 / (tonnes * 1000)) * heavy, 5)
+  local heavy = 1 / (1 + tonnes / (tonnes > 4 and 14 or 8))
+  local launch = min((4.4 + 9.5 * enginePower / 1000 / (tonnes * 1000)) * heavy, 6)
   --plug-in hybrids carry a stronger MG2 for driving without the engine
-  launch = device.plugIn and launch * 1.15 or launch
+  launch = device.plugIn and launch * 1.2 or launch
   device.maxCarrierTorque = data.mg1MaxTorque and data.mg1MaxTorque / device.sunCoef or engineTorque * 1.35
   device.crankTorque = data.crankTorque or max(engineTorque * 0.5, 60)
   device.mg2MaxTorque = data.mg2MaxTorque or unit * launch
@@ -153,15 +153,17 @@ local function sizeComponents(device)
 
   local size = tonnes ^ 0.8
   --strong enough to drive normally without any help from the engine
-  local boost = max(min((device.plugIn and 55 or 24) * size * 1000, enginePower * 0.9), (device.plugIn and 28 or 16) * size * 1000)
+  local boost = max(min((device.plugIn and 78 or 36) * size * 1000, enginePower * (device.plugIn and 1.1 or 0.6)), (device.plugIn and 40 or 22) * size * 1000)
   if tonnes > 4 then
-    --hybrid buses and trucks: the motors add about a quarter to a third of the engine power
-    boost = min(boost, enginePower * (device.plugIn and 0.6 or 0.35))
+    --buses and trucks: a plug-in climbs on its battery alone, a regular hybrid adds less than half
+    boost = min(boost, enginePower * (device.plugIn and 1 or 0.45))
   end
+  --engine and battery together stay within the range of real hybrid buses and trucks
+  device.systemPowerMax = tonnes > 4 and enginePower * (device.plugIn and 1.5 or 1.3) or math.huge
   device.batteryPowerMax = data.batteryPower and data.batteryPower * 1000 or boost
   device.batteryChargeMax = (data.batteryChargePower or (device.plugIn and 45 or 22) * size) * 1000
-  --wheel power a regular hybrid covers without its engine at the target charge, 14 kW for a 1.4 t car
-  device.electricPower = data.electricPower and data.electricPower * 1000 or min(10.7 * size * 1000, device.batteryPowerMax * 0.6)
+  --wheel power a regular hybrid covers without its engine at the target charge, 17 kW for a 1.4 t car
+  device.electricPower = data.electricPower and data.electricPower * 1000 or min(13 * size * 1000, device.batteryPowerMax * 0.6)
   device.chargeScale = size / 1.35
 
   local idle = engine.idleRPM or 800
@@ -202,11 +204,13 @@ local function buildOperatingLine(device)
       device.enginePeakRPM = rpm
     end
   end
+  device.idlePower = (device.engineTorque[floor(minRPM / 50)] or 0) * 0.12 * minRPM * rpmToAV
   local rpm = minRPM
   for kW = 0, floor(device.enginePeakPower / 1000) do
-    --load rises towards full throttle only for the last part of the power range
+    --load rises towards full throttle only for the last part of the power range, and little power is made at a light
+    --load: pulling hard close to idle speed drones
     local share = kW * 1000 / device.enginePeakPower
-    local load = 0.78 + 0.22 * share * share
+    local load = (0.78 + 0.22 * share * share) * min(0.2 + 5 * share, 1)
     while rpm < device.enginePeakRPM and (device.engineTorque[floor(rpm / 50)] or 0) * load * rpm * rpmToAV < kW * 1000 do
       rpm = rpm + 50
     end
@@ -289,7 +293,7 @@ local function updateGFX(device, dt)
     if device.mode == "reverse" then
       drive = effective * min(device.maxReverseTorque, device.batteryPowerMax / max(ringSpeed, 5))
     else
-      local full = min(device.maxRingTorque, (engineMax + device.dischargeLimit * device.motorEfficiency) / max(ringSpeed, 5))
+      local full = min(device.maxRingTorque, min(engineMax + device.dischargeLimit * device.motorEfficiency, device.systemPowerMax) / max(ringSpeed, 5))
       if sport then
         drive = effective * full
       else
@@ -374,7 +378,7 @@ local function updateGFX(device, dt)
   if not engineUsable then
     device.engineOn = false
   elseif device.engineOn then
-    if not needed and speed < device.maxElectricSpeed * 0.93 and device.engineTimer > device.minRunTime then
+    if not needed and speed < device.maxElectricSpeed * 0.93 and device.engineTimer > (speed < 0.5 and 1.5 or device.minRunTime) then
       device.engineOn = false
       device.engineTimer = 0
     end
@@ -393,7 +397,10 @@ local function updateGFX(device, dt)
   local target = 0
   if device.engineOn then
     local power = request
-    if soc < 0.95 and balance < 0.9 then
+    if not moving or speed < 1 and pedal < 0.05 then
+      --standing still it only turns over lightly, and charges harder when the battery really needs it
+      power = device.lowCharge and max(power, 5000 * device.chargeScale) or min(max(power, 0), device.idlePower)
+    elseif soc < 0.95 and balance < 0.9 then
       power = max(power, 5000 * device.chargeScale)
     end
     --the battery can only take so much of what the wheels do not use
@@ -463,7 +470,9 @@ local function updateGFX(device, dt)
 
   lights.update(device.lights, dt, ignition, device.batteryPower * 0.001, device.batteryPowerMax * 0.001, soc, device.mg1AV * avToRPM)
 
-  if streams.willSend("ecvtData") then
+  device.streamTimer = device.streamTimer + dt
+  if device.streamTimer > 0.06 and streams.willSend("ecvtData") then
+    device.streamTimer = 0
     gui.send(
       "ecvtData",
       {
@@ -667,6 +676,7 @@ local function resetState(device)
   device.kickTimer = 0
   device.loadTimer = 0
   device.engineTimer = 0
+  device.streamTimer = 0
   device.lowCharge = false
   device.targetAV = (device.engineMinRPM or 1000) * rpmToAV
   device.throttleTrim = 0

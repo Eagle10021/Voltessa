@@ -4,6 +4,7 @@ angular.module('beamng.apps')
 .directive('hybridPowerFlow', [function () {
   var SUN = 30, PLANET = 23, RING = 78
   var MODULE = 2.1                       // px of pitch diameter per tooth
+  var FRAME = 66                         // ms between redraws, every redraw costs the game frame time
   var SLOWDOWN = 8000                    // 8000 real rpm are shown as one turn per second
   var RAD = 180 / Math.PI
   var C = { engine: '#ffa552', mg1: '#6fb7ff', mg2: '#63dba8', battery: '#ffd866', off: '#4a525e', text: '#eef2f6', dim: '#9aa6b4', panel: '#1a2029' }
@@ -117,12 +118,15 @@ angular.module('beamng.apps')
       var el = {}
       Array.prototype.forEach.call(root.querySelectorAll('[data-id]'), function (n) { el[n.getAttribute('data-id')] = n })
       var orbit = (SUN + PLANET) * MODULE / 2
-      var data = null, seen = 0, shown = null, frame = 0, last = 0
+      var data = null, seen = 0, shown = null, frame = 0, last = 0, fresh = false
       var sun = 0, carrier = 0, wheel = 0
       var flows = { fEngine: 0, fRing: 0, fWheels: 0, fMg1m: 0, fMg2m: 0, fMg1: 0, fMg2: 0, fBattery: 0 }, offsets = {}
 
       function set (id, text) { if (el[id].textContent !== text) el[id].textContent = text }
-      function turn (id, angle, extra) { el[id].setAttribute('transform', (extra || '') + 'rotate(' + (angle * RAD).toFixed(2) + ')') }
+      var drawn = {}
+      // touching an element with an unchanged value would still cause a redraw
+      function attr (id, name, value) { var key = id + name; if (drawn[key] !== value) { drawn[key] = value; el[id].setAttribute(name, value) } }
+      function turn (id, angle, extra) { attr(id, 'transform', (extra || '') + 'rotate(' + (angle * RAD).toFixed(1) + ')') }
 
       var electricView = null
       function view (electric) {
@@ -146,7 +150,7 @@ angular.module('beamng.apps')
         set('wheelsA', kw(d.wheelPower))
         set('batteryA', Math.round(d.charge * 100) + '%')
         set('batteryB', d.batteryPower > 0.2 ? 'giving ' + kw(d.batteryPower) : d.batteryPower < -0.2 ? 'charging ' + kw(d.batteryPower) : 'resting')
-        el.charge.setAttribute('width', (144 * Math.min(Math.max(d.charge, 0), 1)).toFixed(1))
+        attr('charge', 'width', (144 * Math.min(Math.max(d.charge, 0), 1)).toFixed(1))
         if (d.electric) {
           set('ev', (d.distance / 1000).toFixed(1) + ' km')
           set('stored', d.stored.toFixed(1) + ' kWh')
@@ -154,7 +158,7 @@ angular.module('beamng.apps')
           set('range', d.consumption > 0 ? Math.round(d.stored / d.consumption * 100) + ' km' : '-')
         } else set('ev', Math.round(d.electricShare * 100) + '%')
         set('regen', d.recovered < 1000 ? Math.round(d.recovered) + ' Wh' : (d.recovered / 1000).toFixed(2) + ' kWh')
-        el.engineBox.setAttribute('stroke', d.engineFiring ? C.engine : C.off)
+        attr('engineBox', 'stroke', d.engineFiring ? C.engine : C.off)
         // positive runs along the drawn direction of the line
         flows.fWheels = d.wheelPower; flows.fMg2m = d.mg2Power; flows.fMg2 = d.mg2Power; flows.fBattery = d.batteryPower
         if (d.electric) { flows.fEngine = flows.fRing = flows.fMg1 = flows.fMg1m = 0; return }
@@ -163,8 +167,9 @@ angular.module('beamng.apps')
         flows.fRing = d.wheelPower - d.mg2Power
       }
 
-      function animate (now) {
-        frame = requestAnimationFrame(animate)
+      function animate () {
+        var now = performance.now()
+        if (fresh) { fresh = false; values(data) }
         var dt = Math.min((now - last) / 1000, 0.1); last = now
         var live = data && now - seen < 1500
         if (live !== shown) { shown = live; el.none.style.display = live ? 'none' : 'flex' }
@@ -182,22 +187,21 @@ angular.module('beamng.apps')
         }
         for (var id in flows) {
           var p = flows[id], size = Math.abs(p), on = size > 0.3
-          el[id].setAttribute('opacity', on ? 1 : 0)
+          attr(id, 'opacity', on ? 1 : 0)
           if (!on) continue
           offsets[id] = ((offsets[id] || 0) - (p > 0 ? 1 : -1) * (14 + 16 * Math.sqrt(Math.min(size, 60))) * dt) % 16
-          el[id].setAttribute('stroke-dashoffset', offsets[id].toFixed(1))
-          el[id].setAttribute('stroke-width', (4 + Math.min(Math.sqrt(size), 8) * 0.8).toFixed(1))
+          attr(id, 'stroke-dashoffset', offsets[id].toFixed(1))
+          attr(id, 'stroke-width', (4 + Math.min(Math.sqrt(size), 8) * 0.8).toFixed(1))
         }
       }
 
       scope.$on('streamsUpdate', function (event, s) {
         if (!s || !s.ecvtData) return
-        data = s.ecvtData; seen = performance.now()
-        values(data)
+        data = s.ecvtData; seen = performance.now(); fresh = true
       })
-      scope.$on('VehicleFocusChanged', function () { data = null })
-      frame = requestAnimationFrame(animate)
-      scope.$on('$destroy', function () { cancelAnimationFrame(frame); StreamsManager.remove(streams) })
+      scope.$on('VehicleFocusChanged', function () { data = null; fresh = false })
+      frame = setInterval(animate, FRAME)
+      scope.$on('$destroy', function () { clearInterval(frame); StreamsManager.remove(streams) })
     }
   }
 }])

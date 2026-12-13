@@ -17,12 +17,12 @@
  "defaultPaintName1": "White",
  "defaultPaintName2": "Aquamarine",
  "Configuration": "EV (Electric)",
- "Description": "Full electric conversion: 257 kW motor, single-speed gear and a 275 kWh battery.",
+ "Description": "Full electric conversion: 209 kW motor, single-speed gear and a 435 kWh battery.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 350,
- "Torque": 453,
+ "Power": 284,
+ "Torque": 628,
  "Value": 459000,
  "Population": 2000
 }

@@ -298,7 +298,6 @@
      1
     ],
     "emissiveIntensityNits": 2500,
-    "glow": true,
     "emissiveMap": "/vehicles/common/hybrid_ecvt/hx_flow_e.color.png",
     "animFlags": 1,
     "scrollDir": [
@@ -336,7 +335,6 @@
      1
     ],
     "emissiveIntensityNits": 2500,
-    "glow": true,
     "emissiveMap": "/vehicles/common/hybrid_ecvt/hx_regen_e.color.png",
     "animFlags": 1,
     "scrollDir": [
@@ -373,8 +371,7 @@
      0.55,
      1.0
     ],
-    "emissiveIntensityNits": 500,
-    "glow": true
+    "emissiveIntensityNits": 500
    },
    {},
    {},
@@ -404,8 +401,7 @@
      0.85,
      1.0
     ],
-    "emissiveIntensityNits": 4000,
-    "glow": true
+    "emissiveIntensityNits": 4000
    },
    {},
    {},
@@ -435,8 +431,7 @@
      1.0,
      0.4
     ],
-    "emissiveIntensityNits": 900,
-    "glow": true
+    "emissiveIntensityNits": 900
    },
    {},
    {},
@@ -466,8 +461,7 @@
      0.16,
      0.02
     ],
-    "emissiveIntensityNits": 1500,
-    "glow": true
+    "emissiveIntensityNits": 1500
    },
    {},
    {},

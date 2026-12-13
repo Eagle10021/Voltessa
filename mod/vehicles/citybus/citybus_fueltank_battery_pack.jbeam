@@ -2,8 +2,8 @@
  "citybus_fueltank_battery_pack": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Battery Pack (275 kWh)",
-   "value": 41250
+   "name": "Battery Pack (435 kWh)",
+   "value": 65250
   },
   "slotType": "citybus_fueltank",
   "flexbodies": [
@@ -445,9 +445,9 @@
     "range",
     "kWh",
     "Chassis",
-    247.5,
+    391.5,
     0,
-    275,
+    435,
     "Battery Charge",
     "Initial battery charge",
     {
@@ -457,7 +457,7 @@
   ],
   "mainBattery": {
    "energyType": "electricEnergy",
-   "batteryCapacity": 275,
+   "batteryCapacity": 435,
    "startingCapacity": "$charge",
    "breakTriggerBeam": "fuelTank"
   },

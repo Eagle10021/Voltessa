@@ -14,16 +14,20 @@ local function update(state, dt, ready, power, fullPower, charge, motorRPM)
   local load = state.smooth / max(fullPower, 1)
 
   --0 is off, up to 0.5 the blue drive pattern, above that the green recovery pattern
+  --every change swaps a material, so the pattern holds on until the power is clearly gone or reversed
+  local last = state.flow or 0
   local flow = 0
   if ready then
-    if load > 0.01 then
+    if load > (last == 0.4 and 0.004 or 0.015) then
       flow = 0.4
-    elseif load < -0.01 then
+    elseif load < (last == 1 and -0.004 or -0.015) then
       flow = 1
     end
   end
+  state.flow = flow
   values.hxFlow = flow
-  values.hxCore = ready and (abs(load) > 0.25 and 1 or 0.4) or 0
+  state.hot = abs(load) > (state.hot and 0.18 or 0.3)
+  values.hxCore = ready and (state.hot and 1 or 0.4) or 0
 
   --five charge bars: the next one blinks while charging, the last one turns red when nearly empty
   local filled = min(max(charge, 0), 1) * 5

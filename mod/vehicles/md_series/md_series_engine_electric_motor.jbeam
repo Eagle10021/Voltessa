@@ -76,51 +76,51 @@
     ],
     [
      0,
-     307.8
+     432.2
     ],
     [
      500,
-     307.8
+     432.2
     ],
     [
      1000,
-     307.8
+     432.2
     ],
     [
      1500,
-     307.8
+     432.2
     ],
     [
      2000,
-     307.8
+     432.2
     ],
     [
      2500,
-     307.8
+     432.2
     ],
     [
      3000,
-     307.8
+     432.2
     ],
     [
      3500,
-     307.8
+     432.2
     ],
     [
      4000,
-     307.8
+     432.2
     ],
     [
      4500,
-     307.8
+     396.4
     ],
     [
      5000,
-     307.8
+     356.8
     ],
     [
      5500,
-     307.8
+     324.4
     ],
     [
      6000,
@@ -197,7 +197,7 @@
    "dynamicFriction": 0.0003,
    "electricalEfficiency": 0.95,
    "maxRegenPower": 112,
-   "maxRegenTorque": 169.3,
+   "maxRegenTorque": 237.7,
    "energyStorage": "mainBattery",
    "uiName": "Electric Motor",
    "soundConfig": "soundConfigMotor",

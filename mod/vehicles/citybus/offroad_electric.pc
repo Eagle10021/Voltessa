@@ -22,7 +22,7 @@
   "citybus_sidedoor_R": "citybus_sidedoor_R",
   "citybus_steering_F": "citybus_steering_F",
   "citybus_tire_R": "citybus_tire_R",
-  "citybus_engine": "citybus_engine_electric_motor_205kw",
+  "citybus_engine": "citybus_engine_electric_motor",
   "citybus_shock_R": "citybus_shock_R",
   "citybus_mirror_R": "citybus_mirror_R",
   "paint_design": "citybus_skin_safari",

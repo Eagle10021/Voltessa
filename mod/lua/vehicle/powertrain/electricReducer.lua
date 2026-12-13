@@ -46,7 +46,9 @@ local function updateData(device, dt)
   device.peakPower = max(device.peakPower, abs(power) * 0.001)
   hybridLights.update(device.lights, dt, ready, electric * 0.001, device.peakPower, charge, (motor.outputAV1 or 0) * avToRPM)
 
-  if streams.willSend("ecvtData") then
+  device.streamTimer = (device.streamTimer or 0) + dt
+  if device.streamTimer > 0.06 and streams.willSend("ecvtData") then
+    device.streamTimer = 0
     local stored = battery and battery.storedEnergy or 0
     local capacity = battery and battery.energyCapacity or 1
     gui.send(
@@ -87,7 +89,8 @@ local function new(jbeamData)
   device.lights, device.peakPower = {}, 40
 
   device.calculateInertia = function(d)
-    d.gearRatio = jbeamData.gearRatio or chooseRatio(d)
+    --jbeamData.gearRatio is no use here: the powertrain sets it to 1 when the part leaves it out
+    d.gearRatio = jbeamData.fixedRatio or chooseRatio(d)
     baseInertia(d)
   end
   device.reset = function(d, data)
