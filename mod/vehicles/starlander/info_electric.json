@@ -1,0 +1,32 @@
+{
+ "BoundingBox": [
+  [
+   -0.8979,
+   -1.78,
+   -0.4895
+  ],
+  [
+   1.6504,
+   3.036,
+   1.493
+  ]
+ ],
+ "Body Style": "SUV",
+ "Config Type": "Factory",
+ "Drivetrain": "AWD",
+ "Weight": 3555,
+ "Years": {
+  "max": 1997,
+  "min": 1993
+ },
+ "defaultPaintName1": "Royal Blue",
+ "Configuration": "EV (Electric)",
+ "Description": "Full electric conversion: 432 kW motor, single-speed gear and a 116 kWh battery. Figures from the Mercedes-Benz G 580 with EQ Technology.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 587,
+ "Torque": 1164,
+ "Value": 99000,
+ "Population": 2000
+}

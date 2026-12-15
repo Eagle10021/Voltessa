@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.8979,
+   -1.812,
+   -0.4895
+  ],
+  [
+   1.6504,
+   3.145,
+   1.608
+  ]
+ ],
+ "Body Style": "SUV",
+ "Config Type": "Custom",
+ "Drivetrain": "AWD",
+ "Weight": 3045,
+ "Years": {
+  "max": 2002,
+  "min": 1993
+ },
+ "defaultPaintName1": "Brilliant Blue",
+ "Fuel Type": "Diesel",
+ "Induction Type": "Turbo",
+ "Power": 299,
+ "PowerPeakRPM": "2850 - 3400",
+ "Torque": 840,
+ "TorquePeakRPM": 1850,
+ "Configuration": "Off-Road H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 79000,
+ "Population": 3000
+}

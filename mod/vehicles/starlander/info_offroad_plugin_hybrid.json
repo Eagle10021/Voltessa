@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.8979,
+   -1.812,
+   -0.4895
+  ],
+  [
+   1.6504,
+   3.145,
+   1.608
+  ]
+ ],
+ "Body Style": "SUV",
+ "Config Type": "Custom",
+ "Drivetrain": "AWD",
+ "Weight": 3045,
+ "Years": {
+  "max": 2002,
+  "min": 1993
+ },
+ "defaultPaintName1": "Brilliant Blue",
+ "Fuel Type": "Diesel",
+ "Induction Type": "Turbo",
+ "Power": 393,
+ "PowerPeakRPM": "2850 - 3400",
+ "Torque": 1102,
+ "TorquePeakRPM": 1850,
+ "Configuration": "Off-Road PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 81500,
+ "Population": 3000
+}

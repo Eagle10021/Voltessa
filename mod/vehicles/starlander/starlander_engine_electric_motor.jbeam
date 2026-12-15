@@ -1,0 +1,778 @@
+{
+ "starlander_engine_electric_motor": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Electric Motor (432 kW)",
+   "value": 16000
+  },
+  "slotType": "starlander_engine",
+  "slots2": [
+   [
+    "name",
+    "allowTypes",
+    "denyTypes",
+    "default",
+    "description"
+   ],
+   [
+    "starlander_enginemounts",
+    [
+     "starlander_enginemounts"
+    ],
+    [],
+    "starlander_enginemounts",
+    "Engine Mounts",
+    {
+     "coreSlot": true
+    }
+   ],
+   [
+    "starlander_transmission",
+    [
+     "starlander_transmission"
+    ],
+    [],
+    "starlander_transmission_4A",
+    "Transmission"
+   ]
+  ],
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "electricMotor",
+    "mainEngine",
+    "dummy",
+    0
+   ]
+  ],
+  "mainEngine": {
+   "torque": [
+    [
+     "rpm",
+     "torque"
+    ],
+    [
+     0,
+     871.4
+    ],
+    [
+     500,
+     871.4
+    ],
+    [
+     1000,
+     871.4
+    ],
+    [
+     1500,
+     871.4
+    ],
+    [
+     2000,
+     871.4
+    ],
+    [
+     2500,
+     871.4
+    ],
+    [
+     3000,
+     871.4
+    ],
+    [
+     3500,
+     871.4
+    ],
+    [
+     4000,
+     871.4
+    ],
+    [
+     4500,
+     871.4
+    ],
+    [
+     5000,
+     825.1
+    ],
+    [
+     5500,
+     750.1
+    ],
+    [
+     6000,
+     687.5
+    ],
+    [
+     6500,
+     634.7
+    ],
+    [
+     7000,
+     589.3
+    ],
+    [
+     7500,
+     550.0
+    ],
+    [
+     8000,
+     515.7
+    ],
+    [
+     8500,
+     485.3
+    ],
+    [
+     9000,
+     458.4
+    ],
+    [
+     9500,
+     434.2
+    ],
+    [
+     10000,
+     412.5
+    ],
+    [
+     10500,
+     392.9
+    ],
+    [
+     11000,
+     375.0
+    ],
+    [
+     11500,
+     358.7
+    ],
+    [
+     12000,
+     343.8
+    ],
+    [
+     12500,
+     330.0
+    ],
+    [
+     13000,
+     253.9
+    ],
+    [
+     13500,
+     244.5
+    ],
+    [
+     14000,
+     235.7
+    ]
+   ],
+   "maxRPM": 14000,
+   "inertia": 0.08,
+   "friction": 2,
+   "dynamicFriction": 0.0003,
+   "electricalEfficiency": 1,
+   "maxRegenPower": 389,
+   "maxRegenTorque": 784.3,
+   "energyStorage": "mainBattery",
+   "uiName": "Electric Motor",
+   "soundConfig": "soundConfigMotor",
+   "torqueReactionNodes:": [
+    "e1l",
+    "e2l",
+    "e4r"
+   ],
+   "waterDamage": {
+    "[engineGroup]:": [
+     "engine_intake"
+    ]
+   },
+   "engineBlock": {
+    "[engineGroup]:": [
+     "engine_block"
+    ]
+   },
+   "breakTriggerBeam": "engine"
+  },
+  "vehicleController": {
+   "shiftLogicName": "electricMotor",
+   "motorNames": [
+    "mainEngine"
+   ],
+   "automaticModes": "PRND",
+   "topSpeedLimitReverse": 12,
+   "onePedalRegenCoef": 0.519,
+   "defaultRegenStrength": 1
+  },
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "nodeWeight": 35
+   },
+   {
+    "group": "starlander_engine"
+   },
+   {
+    "engineGroup": "engine_block"
+   },
+   [
+    "e1r",
+    -0.175,
+    -0.848,
+    0.656,
+    {
+     "chemEnergy": 1000,
+     "burnRate": 0.39,
+     "flashPoint": 800,
+     "specHeat": 0.1,
+     "selfIgnitionCoef": false,
+     "smokePoint": 650,
+     "baseTemp": "thermals",
+     "conductionRadius": 0.2
+    }
+   ],
+   [
+    "e1l",
+    0.175,
+    -0.848,
+    0.656,
+    {
+     "chemEnergy": 1000,
+     "burnRate": 0.39,
+     "flashPoint": 800,
+     "specHeat": 0.1,
+     "selfIgnitionCoef": false,
+     "smokePoint": 650,
+     "baseTemp": "thermals",
+     "conductionRadius": 0.2
+    }
+   ],
+   [
+    "e2r",
+    -0.175,
+    -1.416,
+    0.656
+   ],
+   [
+    "e2l",
+    0.175,
+    -1.416,
+    0.656
+   ],
+   {
+    "engineGroup": [
+     "engine_block",
+     "engine_intake"
+    ]
+   },
+   {
+    "group": [
+     "starlander_engine",
+     "starlander_engine_intake"
+    ]
+   },
+   [
+    "e3r",
+    -0.313,
+    -0.848,
+    1.197
+   ],
+   [
+    "e3l",
+    0.313,
+    -0.848,
+    1.197
+   ],
+   [
+    "e4r",
+    -0.313,
+    -1.416,
+    1.197
+   ],
+   [
+    "e4l",
+    0.313,
+    -1.416,
+    1.197,
+    {
+     "isExhaust": "mainEngine"
+    }
+   ],
+   {
+    "chemEnergy": false,
+    "burnRate": false,
+    "flashPoint": false,
+    "specHeat": false,
+    "smokePoint": false,
+    "selfIgnitionCoef": false,
+    "baseTemp": false,
+    "conductionRadius": false
+   },
+   {
+    "engineGroup": ""
+   },
+   {
+    "group": ""
+   },
+   [
+    "em1r",
+    -0.222,
+    -1.451,
+    0.586,
+    {
+     "nodeWeight": 3
+    }
+   ],
+   [
+    "em1l",
+    0.222,
+    -1.451,
+    0.586,
+    {
+     "nodeWeight": 3
+    }
+   ]
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 18800940,
+    "beamDamp": 470
+   },
+   {
+    "beamDeform": 315000,
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "deformGroup": "mainEngine",
+    "deformationTriggerRatio": 0.001
+   },
+   [
+    "e1r",
+    "e1l"
+   ],
+   [
+    "e1r",
+    "e2r"
+   ],
+   [
+    "e1r",
+    "e2l"
+   ],
+   [
+    "e1r",
+    "e3r"
+   ],
+   [
+    "e1r",
+    "e3l"
+   ],
+   [
+    "e1r",
+    "e4r"
+   ],
+   [
+    "e1r",
+    "e4l"
+   ],
+   [
+    "e1l",
+    "e2r"
+   ],
+   [
+    "e1l",
+    "e2l"
+   ],
+   [
+    "e1l",
+    "e3r"
+   ],
+   [
+    "e1l",
+    "e3l"
+   ],
+   [
+    "e1l",
+    "e4r"
+   ],
+   [
+    "e1l",
+    "e4l"
+   ],
+   [
+    "e2r",
+    "e2l"
+   ],
+   [
+    "e2r",
+    "e3r"
+   ],
+   [
+    "e2r",
+    "e3l"
+   ],
+   [
+    "e2r",
+    "e4r"
+   ],
+   [
+    "e2r",
+    "e4l"
+   ],
+   [
+    "e2l",
+    "e3r"
+   ],
+   [
+    "e2l",
+    "e3l"
+   ],
+   [
+    "e2l",
+    "e4r"
+   ],
+   [
+    "e2l",
+    "e4l"
+   ],
+   [
+    "e3r",
+    "e3l"
+   ],
+   [
+    "e3r",
+    "e4r"
+   ],
+   [
+    "e3r",
+    "e4l"
+   ],
+   [
+    "e3l",
+    "e4r"
+   ],
+   [
+    "e3l",
+    "e4l"
+   ],
+   [
+    "e4r",
+    "e4l"
+   ],
+   {
+    "beamSpring": 2956300,
+    "beamDamp": 130.43
+   },
+   {
+    "beamDeform": 63000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "em1r",
+    "e3l"
+   ],
+   [
+    "em1r",
+    "e3r"
+   ],
+   [
+    "em1r",
+    "e4l"
+   ],
+   [
+    "em1r",
+    "e4r"
+   ],
+   [
+    "em1r",
+    "e1r"
+   ],
+   [
+    "em1r",
+    "e1l"
+   ],
+   [
+    "em1r",
+    "e2l"
+   ],
+   [
+    "em1r",
+    "e2r"
+   ],
+   [
+    "em1l",
+    "e3l"
+   ],
+   [
+    "em1l",
+    "e3r"
+   ],
+   [
+    "em1l",
+    "e4l"
+   ],
+   [
+    "em1l",
+    "e4r"
+   ],
+   [
+    "em1l",
+    "e1r"
+   ],
+   [
+    "em1l",
+    "e1l"
+   ],
+   [
+    "em1l",
+    "e2l"
+   ],
+   [
+    "em1l",
+    "e2r"
+   ],
+   {
+    "deformGroup": ""
+   },
+   {
+    "beamPrecompression": 0.8,
+    "beamType": "|SUPPORT",
+    "beamLongBound": 0.8
+   },
+   {
+    "beamSpring": 9400,
+    "beamDamp": 0
+   },
+   {
+    "beamDeform": 350,
+    "beamStrength": 700
+   },
+   {
+    "deformGroup": [
+     "radhose_damage",
+     "mainEngine_intercoolerPiping"
+    ],
+    "deformationTriggerRatio": 0.01
+   },
+   {
+    "optional": true
+   },
+   [
+    "e2r",
+    "rad1r"
+   ],
+   [
+    "e2l",
+    "rad1r"
+   ],
+   [
+    "e4r",
+    "rad1r"
+   ],
+   [
+    "e4l",
+    "rad1r"
+   ],
+   [
+    "e2r",
+    "rad1l"
+   ],
+   [
+    "e2l",
+    "rad1l"
+   ],
+   [
+    "e4r",
+    "rad1l"
+   ],
+   [
+    "e4l",
+    "rad1l"
+   ],
+   {
+    "optional": false
+   },
+   {
+    "deformGroup": "",
+    "deformationTriggerRatio": ""
+   },
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "components": {
+   "engineType": {
+    "ICE": false,
+    "EV": true
+   }
+  },
+  "triangles": [],
+  "soundConfigMotor": {
+   "sampleName": "ElectricMotor",
+   "mainGain": -4.5
+  },
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "sound/AVAS",
+    {
+     "name": "AVAS"
+    }
+   ]
+  ],
+  "AVAS": {
+   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "warningMaxSpeed": 8,
+   "warningVolume": 0.4
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "hx_drive_starlander_engine",
+    [
+     "starlander_engine"
+    ]
+   ]
+  ],
+  "glowMap": {
+   "hx_flow": {
+    "simpleFunction": "hxFlow",
+    "off": "hx_flow",
+    "on": "hx_flow_on",
+    "on_intense": "hx_flow_regen"
+   },
+   "hx_core": {
+    "simpleFunction": "hxCore",
+    "off": "hx_core",
+    "on": "hx_core_on",
+    "on_intense": "hx_core_hot"
+   },
+   "hx_bar1": {
+    "simpleFunction": "hxBar1",
+    "off": "hx_bar1",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar2": {
+    "simpleFunction": "hxBar2",
+    "off": "hx_bar2",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar3": {
+    "simpleFunction": "hxBar3",
+    "off": "hx_bar3",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar4": {
+    "simpleFunction": "hxBar4",
+    "off": "hx_bar4",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar5": {
+    "simpleFunction": "hxBar5",
+    "off": "hx_bar5",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   }
+  },
+  "props": [
+   [
+    "func",
+    "mesh",
+    "idRef:",
+    "idX:",
+    "idY:",
+    "baseRotation",
+    "rotation",
+    "translation",
+    "min",
+    "max",
+    "offset",
+    "multiplier"
+   ],
+   [
+    "hxSpin",
+    "hx_rotor_starlander_engine",
+    "e2r",
+    "e2l",
+    "e1r",
+    {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    {
+     "x": 0,
+     "y": 1,
+     "z": 0
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    -360,
+    360,
+    0,
+    1,
+    {
+     "baseTranslationGlobal": {
+      "x": 0.04,
+      "y": -1.132,
+      "z": 0.8965
+     },
+     "baseRotationGlobal": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     }
+    }
+   ]
+  ]
+ }
+}

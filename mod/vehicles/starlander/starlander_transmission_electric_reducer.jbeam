@@ -1,0 +1,219 @@
+{
+ "starlander_transmission_electric_reducer": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Single-Speed Reduction (electric motor only), 180 km/h",
+   "value": 900
+  },
+  "slotType": "starlander_transmission",
+  "slots2": [
+   [
+    "name",
+    "allowTypes",
+    "denyTypes",
+    "default",
+    "description"
+   ],
+   [
+    "starlander_transfercase",
+    [
+     "starlander_transfercase"
+    ],
+    [],
+    "starlander_transfercase",
+    "Transfer Case"
+   ]
+  ],
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "electricReducer",
+    "gearbox",
+    "mainEngine",
+    1
+   ]
+  ],
+  "gearbox": {
+   "uiName": "Reduction Gear",
+   "topSpeed": 50.0,
+   "friction": 1.85,
+   "dynamicFriction": 0.00171,
+   "torqueLossCoef": 0.015
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "starlander_transmission",
+    [
+     "starlander_engine",
+     "starlander_transmission"
+    ]
+   ],
+   [
+    "starlander_transmission_frame_mount",
+    [
+     "starlander_frame",
+     "starlander_frame_F"
+    ]
+   ],
+   [
+    "starlander_transmission_mount",
+    [
+     "starlander_frame",
+     "starlander_frame_F"
+    ]
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "nodeWeight": 35
+   },
+   [
+    "tra1",
+    0.0,
+    -0.166,
+    0.732
+   ],
+   {
+    "group": "starlander_transmission"
+   },
+   {
+    "nodeWeight": 20
+   },
+   [
+    "tra2",
+    -0.169,
+    -0.166,
+    0.656
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 18800940,
+    "beamDamp": 470
+   },
+   {
+    "beamDeform": 175000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tra1",
+    "e1r"
+   ],
+   [
+    "tra1",
+    "e3r"
+   ],
+   [
+    "tra1",
+    "e1l"
+   ],
+   [
+    "tra1",
+    "e3l"
+   ],
+   [
+    "tra1",
+    "tra2"
+   ],
+   [
+    "tra2",
+    "e1l"
+   ],
+   [
+    "tra2",
+    "e1r"
+   ],
+   [
+    "tra2",
+    "e3l"
+   ],
+   [
+    "tra2",
+    "e3r"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "sound/AVAS",
+    {
+     "name": "AVAS"
+    }
+   ],
+   [
+    "ecvt/slipControl",
+    {
+     "name": "slipControl"
+    }
+   ],
+   [
+    "ecvt/netSync",
+    {
+     "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
+    }
+   ]
+  ],
+  "AVAS": {
+   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "warningMaxSpeed": 7,
+   "warningVolume": 0.3
+  },
+  "triangles": []
+ }
+}
