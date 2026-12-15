@@ -2,7 +2,7 @@
  "pickup_transmission_hybrid_battery_plugin_offroad": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Plug-in Hybrid Battery (20.3 kWh, 151 kg)",
+   "name": "Plug-in Hybrid Battery (20.3 kWh, 151 kg, off-road body)",
    "value": 8700.0
   },
   "slotType": "pickup_transmission_hybrid_battery",

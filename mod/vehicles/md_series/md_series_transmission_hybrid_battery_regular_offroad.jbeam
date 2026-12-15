@@ -2,7 +2,7 @@
  "md_series_transmission_hybrid_battery_regular_offroad": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Regular Hybrid Battery (7.11 kWh, 100 kg)",
+   "name": "Regular Hybrid Battery (7.11 kWh, 100 kg, school bus)",
    "value": 3400.0
   },
   "slotType": "md_series_transmission_hybrid_battery",

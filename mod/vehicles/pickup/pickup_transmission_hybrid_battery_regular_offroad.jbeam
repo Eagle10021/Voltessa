@@ -2,7 +2,7 @@
  "pickup_transmission_hybrid_battery_regular_offroad": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Regular Hybrid Battery (2.54 kWh, 36 kg)",
+   "name": "Regular Hybrid Battery (2.54 kWh, 36 kg, off-road body)",
    "value": 1600.0
   },
   "slotType": "pickup_transmission_hybrid_battery",

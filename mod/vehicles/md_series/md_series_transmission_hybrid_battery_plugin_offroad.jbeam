@@ -2,7 +2,7 @@
  "md_series_transmission_hybrid_battery_plugin_offroad": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Plug-in Hybrid Battery (56.9 kWh, 423 kg)",
+   "name": "Plug-in Hybrid Battery (56.9 kWh, 423 kg, school bus)",
    "value": 23400.0
   },
   "slotType": "md_series_transmission_hybrid_battery",

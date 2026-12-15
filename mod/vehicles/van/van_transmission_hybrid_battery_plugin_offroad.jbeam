@@ -2,7 +2,7 @@
  "van_transmission_hybrid_battery_plugin_offroad": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Plug-in Hybrid Battery (22.5 kWh, 167 kg)",
+   "name": "Plug-in Hybrid Battery (22.5 kWh, 167 kg, off-road body)",
    "value": 9600.0
   },
   "slotType": "van_transmission_hybrid_battery",

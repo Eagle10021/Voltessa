@@ -2,7 +2,7 @@
  "van_transmission_hybrid_battery_regular_offroad": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Regular Hybrid Battery (2.82 kWh, 39 kg)",
+   "name": "Regular Hybrid Battery (2.82 kWh, 39 kg, off-road body)",
    "value": 1700.0
   },
   "slotType": "van_transmission_hybrid_battery",
