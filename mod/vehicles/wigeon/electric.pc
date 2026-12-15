@@ -74,7 +74,8 @@
   "wigeon_towhook_F": "wigeon_towhook_F",
   "wigeon_wheeldata_F_4w": "wigeon_wheeldata_F_4w",
   "wigeon_wheeldata_R": "wigeon_wheeldata_R",
-  "wigeon_windshield": "wigeon_windshield"
+  "wigeon_windshield": "wigeon_windshield",
+  "voltessa_ride": "wigeon_voltessa_ride_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.3

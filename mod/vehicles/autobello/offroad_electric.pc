@@ -66,6 +66,7 @@
   "tire_F_15x6_alt": "tire_F_27_7_15_alt_offroad",
   "tire_R_15x8_alt": "tire_R_27_10_15_alt_offroad",
   "wheel_F_5": "autobello_wheel_03_15x6_F",
-  "wheel_R_5": "autobello_wheel_03_15x8_R"
+  "wheel_R_5": "autobello_wheel_03_15x8_R",
+  "voltessa_ride": "autobello_voltessa_ride_offroad_electric"
  }
 }

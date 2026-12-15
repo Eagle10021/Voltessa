@@ -99,7 +99,8 @@
   "tire_R_19x8": "tire_R_225_35_19_race",
   "wheel_F_centerlug": "centerlug_wheel_01a_19x8_F",
   "wheel_R_centerlug": "centerlug_wheel_01a_19x8_R",
-  "paint_design": "midsize_skin_touring"
+  "paint_design": "midsize_skin_touring",
+  "voltessa_ride": "midsize_voltessa_ride_sport_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.2,

@@ -64,7 +64,8 @@
   "etki_wheeldata_F": "etki_wheeldata_F",
   "etki_transmission": "etki_transmission_electric_reducer",
   "etki_fueltank": "etki_fueltank_battery_pack",
-  "etki_bumper_F": "etki_bumper_F_alt"
+  "etki_bumper_F": "etki_bumper_F_alt",
+  "voltessa_ride": "etki_voltessa_ride_electric"
  },
  "format": 2
 }

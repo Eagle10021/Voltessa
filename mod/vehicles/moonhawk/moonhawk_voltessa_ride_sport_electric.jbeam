@@ -1,0 +1,49 @@
+{
+ "moonhawk_voltessa_ride_sport_electric": {
+  "information": {
+   "authors": "Voltessa",
+   "name": "Helper Springs (battery weight, 37 mm)",
+   "value": 300
+  },
+  "slotType": "voltessa_ride",
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamDamp": 0,
+    "beamDeform": "FLT_MAX",
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "beamSpring": 15000
+   },
+   [
+    "axsl",
+    "rs1l",
+    {
+     "beamPrecompression": 1.435
+    }
+   ],
+   {
+    "beamSpring": 15000
+   },
+   [
+    "axsr",
+    "rs1r",
+    {
+     "beamPrecompression": 1.4405
+    }
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamSpring": 4300000,
+    "beamDamp": 580,
+    "beamDeform": 220000,
+    "beamStrength": "FLT_MAX"
+   }
+  ]
+ }
+}

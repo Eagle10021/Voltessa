@@ -104,7 +104,8 @@
   "tire_F_20x9": "tire_F_245_30_20_sport_plus",
   "tire_R_20x11": "tire_R_305_30_20_sport_plus",
   "wheel_F_5": "wheel_civetta_scintilla_20x9_F",
-  "wheel_R_5": "wheel_civetta_scintilla_20x11_R"
+  "wheel_R_5": "wheel_civetta_scintilla_20x11_R",
+  "voltessa_ride": "scintilla_voltessa_ride_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.2,

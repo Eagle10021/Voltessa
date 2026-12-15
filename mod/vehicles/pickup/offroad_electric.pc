@@ -134,6 +134,7 @@
   "pickup_suspension_R": "pickup_axle_R_4link",
   "pickup_runningboard": "pickup_runningboard",
   "pickup_door_FR": "pickup_door_FR",
-  "pickup_shifter": "pickup_shifter_M"
+  "pickup_shifter": "pickup_shifter_M",
+  "voltessa_ride": "pickup_voltessa_ride_offroad_electric"
  }
 }

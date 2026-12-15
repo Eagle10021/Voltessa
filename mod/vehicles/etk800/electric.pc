@@ -110,7 +110,8 @@
   "tire_F_18x9": "tire_F_245_40_18_sport",
   "tire_R_18x9": "tire_R_245_40_18_sport",
   "wheel_F_5": "etk_wheel_03a_18x9_F",
-  "wheel_R_5": "etk_wheel_03a_18x9_R"
+  "wheel_R_5": "etk_wheel_03a_18x9_R",
+  "voltessa_ride": "etk800_voltessa_ride_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.5

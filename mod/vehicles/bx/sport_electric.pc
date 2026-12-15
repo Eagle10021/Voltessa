@@ -108,7 +108,8 @@
   "tire_F_17x9": "tire_F_245_35_17_race",
   "tire_R_17x9": "tire_R_245_35_17_race",
   "wheel_F_5": "wheel_23b_17x9_F",
-  "wheel_R_5": "wheel_23b_17x9_R"
+  "wheel_R_5": "wheel_23b_17x9_R",
+  "voltessa_ride": "bx_voltessa_ride_sport_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.5,

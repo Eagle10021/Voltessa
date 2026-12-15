@@ -469,6 +469,18 @@
     "on": "hx_bar_on",
     "on_intense": "hx_bar_low"
    }
-  }
+  },
+  "slots": [
+   [
+    "type",
+    "default",
+    "description"
+   ],
+   [
+    "voltessa_ride",
+    "",
+    "Ride Height Helper Springs"
+   ]
+  ]
  }
 }

@@ -72,7 +72,8 @@
   "tire_F_10x6": "tire_F_20_8_10_mud",
   "tire_R_10x6": "tire_R_20_8_10_mud",
   "wheel_F_3": "wigeon_wheel_01a_F",
-  "wheel_R_3": "wigeon_wheel_01a_R"
+  "wheel_R_3": "wigeon_wheel_01a_R",
+  "voltessa_ride": "pigeon_voltessa_ride_offroad_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.6,

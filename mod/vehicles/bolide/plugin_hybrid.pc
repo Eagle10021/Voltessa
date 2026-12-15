@@ -117,7 +117,8 @@
   "tire_R_15x12": "tire_R_345_35_15_sport",
   "wheel_F_5": "wheel_08b_15x9_F",
   "wheel_R_5": "wheel_08b_15x12_R",
-  "bolide_transaxle_hybrid_battery": "bolide_transaxle_hybrid_battery_plugin"
+  "bolide_transaxle_hybrid_battery": "bolide_transaxle_hybrid_battery_plugin",
+  "voltessa_ride": "bolide_voltessa_ride_plugin_hybrid"
  },
  "vars": {
   "$headlightPitchComp": 0.5,

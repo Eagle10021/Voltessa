@@ -112,7 +112,8 @@
   "tire_R_13x5": "tire_R_175_70_13_standard",
   "wheel_F_4": "ibishu_wheel_11a_13x5_F",
   "wheel_R_4": "ibishu_wheel_11a_13x5_R",
-  "covet_transmission_hybrid_battery": "covet_transmission_hybrid_battery_plugin"
+  "covet_transmission_hybrid_battery": "covet_transmission_hybrid_battery_plugin",
+  "voltessa_ride": "covet_voltessa_ride_plugin_hybrid"
  },
  "vars": {
   "$headlightPitchComp": 0.2

@@ -1,0 +1,69 @@
+{
+ "autobello_voltessa_ride_offroad_electric": {
+  "information": {
+   "authors": "Voltessa",
+   "name": "Helper Springs (battery weight, 89 mm)",
+   "value": 300
+  },
+  "slotType": "voltessa_ride",
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamDamp": 0,
+    "beamDeform": "FLT_MAX",
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "beamSpring": 3000
+   },
+   [
+    "fh1r",
+    "fs1r",
+    {
+     "beamPrecompression": 1.8517
+    }
+   ],
+   {
+    "beamSpring": 3000
+   },
+   [
+    "fh1l",
+    "fs1l",
+    {
+     "beamPrecompression": 1.8901
+    }
+   ],
+   {
+    "beamSpring": 8750
+   },
+   [
+    "bs1r",
+    "rh4r",
+    {
+     "beamPrecompression": 0.713
+    }
+   ],
+   {
+    "beamSpring": 8750
+   },
+   [
+    "bs1l",
+    "rh4l",
+    {
+     "beamPrecompression": 0.9811
+    }
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamSpring": 4300000,
+    "beamDamp": 580,
+    "beamDeform": 220000,
+    "beamStrength": "FLT_MAX"
+   }
+  ]
+ }
+}

@@ -91,7 +91,8 @@
   "tire_F_17x10": "tire_F_265_40_17_race",
   "tire_R_18x12": "tire_R_345_35_18_race",
   "wheel_F_centerlug": "wheel_civetta_01a_17x10_F",
-  "wheel_R_centerlug": "civetta_wheel_02a_18x12_R"
+  "wheel_R_centerlug": "civetta_wheel_02a_18x12_R",
+  "voltessa_ride": "bolide_voltessa_ride_sport_electric"
  },
  "vars": {
   "$headlightPitchComp": 0,

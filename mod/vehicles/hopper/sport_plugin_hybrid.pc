@@ -118,7 +118,8 @@
   "hopper_trim": "hopper_trim_alt",
   "hopper_engine_i6_internals": "hopper_engine_i6_internals_heavy",
   "hopper_brake_F": "hopper_brake_F",
-  "hopper_transmission_hybrid_battery": "hopper_transmission_hybrid_battery_plugin"
+  "hopper_transmission_hybrid_battery": "hopper_transmission_hybrid_battery_plugin",
+  "voltessa_ride": "hopper_voltessa_ride_sport_plugin_hybrid"
  },
  "format": 2,
  "model": "hopper"

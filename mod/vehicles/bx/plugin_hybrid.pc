@@ -123,7 +123,8 @@
   "tire_R_15x7": "tire_R_195_60_15_standard",
   "wheel_F_4": "steelwheel_01a_15x7_F_4l",
   "wheel_R_4": "steelwheel_01a_15x7_R_4l",
-  "bx_transmission_hybrid_battery": "bx_transmission_hybrid_battery_plugin"
+  "bx_transmission_hybrid_battery": "bx_transmission_hybrid_battery_plugin",
+  "voltessa_ride": "bx_voltessa_ride_plugin_hybrid"
  },
  "vars": {
   "$headlightPitchComp": 0.7

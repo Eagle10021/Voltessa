@@ -111,7 +111,8 @@
   "hopper_seat_FL": "hopper_race_seat_FL",
   "hopper_hood_accessory": "",
   "hopper_trim": "hopper_trim_alt",
-  "hopper_brake_F": "hopper_brake_F"
+  "hopper_brake_F": "hopper_brake_F",
+  "voltessa_ride": "hopper_voltessa_ride_sport_electric"
  },
  "format": 2,
  "model": "hopper"

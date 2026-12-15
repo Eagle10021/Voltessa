@@ -119,7 +119,8 @@
   "vintage_seat_headrest": "",
   "wheel_F_5": "steelwheel_15b_15x10_F",
   "wheel_R_5": "steelwheel_15b_15x10_R",
-  "bluebuck_transmission_hybrid_battery": "bluebuck_transmission_hybrid_battery_plugin"
+  "bluebuck_transmission_hybrid_battery": "bluebuck_transmission_hybrid_battery_plugin",
+  "voltessa_ride": "bluebuck_voltessa_ride_sport_plugin_hybrid"
  },
  "vars": {
   "$1_gear_1": 2.2,

@@ -100,7 +100,8 @@
   "soundscape_horn": "soundscape_horn_104",
   "tire_F_22x9": "tire_F_265_30_22_sport",
   "wheel_F_5": "wheel_42b_22x9_F",
-  "wheel_R_5": "wheel_43b_18x12_R"
+  "wheel_R_5": "wheel_43b_18x12_R",
+  "voltessa_ride": "bastion_voltessa_ride_drag_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.4,

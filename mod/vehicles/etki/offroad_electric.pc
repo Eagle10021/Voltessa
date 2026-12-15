@@ -101,7 +101,8 @@
   "tire_F_15x8_altb": "tire_F_225_70_15_altb_offroad",
   "tire_R_15x8_altb": "tire_R_225_70_15_altb_offroad",
   "wheel_F_5": "wheel_39d_15x8_F",
-  "wheel_R_5": "wheel_39d_15x8_R"
+  "wheel_R_5": "wheel_39d_15x8_R",
+  "voltessa_ride": "etki_voltessa_ride_offroad_electric"
  },
  "vars": {
   "$headlightPitchComp": -1.6

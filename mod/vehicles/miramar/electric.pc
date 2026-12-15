@@ -97,7 +97,8 @@
   "tire_F_13x5": "tire_F_560_13_ww",
   "tire_R_13x5": "tire_R_560_13_ww",
   "wheel_F_4": "steelwheel_11b_13x5_F",
-  "wheel_R_4": "steelwheel_11b_13x5_R"
+  "wheel_R_4": "steelwheel_11b_13x5_R",
+  "voltessa_ride": "miramar_voltessa_ride_electric"
  },
  "vars": {
   "$headlightPitchComp": 1.3

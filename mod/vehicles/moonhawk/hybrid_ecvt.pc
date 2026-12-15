@@ -55,7 +55,8 @@
   "moonhawk_glass": "moonhawk_glass",
   "moonhawk_shifter": "moonhawk_shifter_A_column",
   "moonhawk_steeringbox": "moonhawk_steeringbox",
-  "moonhawk_transmission_hybrid_battery": "moonhawk_transmission_hybrid_battery_regular"
+  "moonhawk_transmission_hybrid_battery": "moonhawk_transmission_hybrid_battery_regular",
+  "voltessa_ride": "moonhawk_voltessa_ride_hybrid_ecvt"
  },
  "format": 2
 }

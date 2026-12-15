@@ -140,7 +140,8 @@
   "tire_R_15x7": "tire_R_205_75_15_offroad",
   "wheel_F_5": "wheel_17d_15x7_F_alt",
   "wheel_R_5": "wheel_17d_15x7_R_alt",
-  "sunburst2_transaxle_hybrid_battery": "sunburst2_transaxle_hybrid_battery_plugin"
+  "sunburst2_transaxle_hybrid_battery": "sunburst2_transaxle_hybrid_battery_plugin",
+  "voltessa_ride": "sunburst2_voltessa_ride_offroad_plugin_hybrid"
  },
  "vars": {
   "$headlightPitchComp": 0.1,

@@ -103,7 +103,8 @@
   "tire_F_13x5": "tire_F_175_70_13_standard",
   "tire_R_13x5": "tire_R_175_70_13_standard",
   "wheel_F_4": "ibishu_wheel_11a_13x5_F",
-  "wheel_R_4": "ibishu_wheel_11a_13x5_R"
+  "wheel_R_4": "ibishu_wheel_11a_13x5_R",
+  "voltessa_ride": "covet_voltessa_ride_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.2

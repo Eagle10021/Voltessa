@@ -1,0 +1,49 @@
+{
+ "bastion_voltessa_ride_sport_plugin_hybrid": {
+  "information": {
+   "authors": "Voltessa",
+   "name": "Helper Springs (battery weight, 4 mm)",
+   "value": 300
+  },
+  "slotType": "voltessa_ride",
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamDamp": 0,
+    "beamDeform": "FLT_MAX",
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "beamSpring": 62500
+   },
+   [
+    "rsp1l",
+    "rsp2l",
+    {
+     "beamPrecompression": 1.0696
+    }
+   ],
+   {
+    "beamSpring": 62500
+   },
+   [
+    "rsp1r",
+    "rsp2r",
+    {
+     "beamPrecompression": 1.0698
+    }
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamSpring": 4300000,
+    "beamDamp": 580,
+    "beamDeform": 220000,
+    "beamStrength": "FLT_MAX"
+   }
+  ]
+ }
+}

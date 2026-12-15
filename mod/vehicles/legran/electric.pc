@@ -83,7 +83,8 @@
   "tire_F_14x7": "tire_F_195_70_14_standard",
   "tire_R_14x7": "tire_R_195_70_14_standard",
   "wheel_F_5": "wheel_15b_14x7_F_alt",
-  "wheel_R_5": "wheel_15b_14x7_R_alt"
+  "wheel_R_5": "wheel_15b_14x7_R_alt",
+  "voltessa_ride": "legran_voltessa_ride_electric"
  },
  "model": "legran",
  "format": 2,

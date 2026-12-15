@@ -109,7 +109,8 @@
   "tire_F_16x7_alt": "tire_F_245_75_16_alt_standard",
   "tire_R_16x7_alt": "tire_R_245_75_16_alt_standard",
   "wheel_F_6": "wheel_30b_16x7_6_F",
-  "wheel_R_6": "wheel_30b_16x7_6_R"
+  "wheel_R_6": "wheel_30b_16x7_6_R",
+  "voltessa_ride": "roamer_voltessa_ride_electric"
  },
  "format": 2,
  "model": "roamer"

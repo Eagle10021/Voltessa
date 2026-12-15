@@ -97,7 +97,8 @@
   "tire_F_15x7_alt": "tire_F_205_75_15_alt_offroad",
   "tire_R_15x7_alt": "tire_R_205_75_15_alt_offroad",
   "wheel_F_5": "steelwheel_13a_15x7_F",
-  "wheel_R_5": "steelwheel_13a_15x7_R"
+  "wheel_R_5": "steelwheel_13a_15x7_R",
+  "voltessa_ride": "legran_voltessa_ride_offroad_electric"
  },
  "format": 2,
  "model": "legran"

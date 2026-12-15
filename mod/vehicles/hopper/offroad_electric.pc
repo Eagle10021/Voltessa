@@ -88,6 +88,7 @@
   "hopper_chmsl": "hopper_chmsl",
   "hopper_sparetireholder": "hopper_sparetireholder",
   "hopper_trim": "none",
-  "tire_R_15x9": "tire_R_31_12_15_offroad"
+  "tire_R_15x9": "tire_R_31_12_15_offroad",
+  "voltessa_ride": "hopper_voltessa_ride_offroad_electric"
  }
 }

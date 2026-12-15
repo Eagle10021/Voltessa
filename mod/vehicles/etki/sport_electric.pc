@@ -106,7 +106,8 @@
   "etki_trim": "etki_trim_kit",
   "licenseplate_design_2_1": "none",
   "etki_steer": "etki_steer_01a",
-  "etki_power_steering": "none"
+  "etki_power_steering": "none",
+  "voltessa_ride": "etki_voltessa_ride_sport_electric"
  },
  "format": 2
 }

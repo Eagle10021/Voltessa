@@ -1,0 +1,49 @@
+{
+ "autobello_voltessa_ride_sport_hybrid_ecvt": {
+  "information": {
+   "authors": "Voltessa",
+   "name": "Helper Springs (battery weight, 4 mm)",
+   "value": 300
+  },
+  "slotType": "voltessa_ride",
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamDamp": 0,
+    "beamDeform": "FLT_MAX",
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "beamSpring": 7500
+   },
+   [
+    "fh1r",
+    "fs1r",
+    {
+     "beamPrecompression": 0.888
+    }
+   ],
+   {
+    "beamSpring": 7500
+   },
+   [
+    "fh1l",
+    "fs1l",
+    {
+     "beamPrecompression": 0.887
+    }
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamSpring": 4300000,
+    "beamDamp": 580,
+    "beamDeform": 220000,
+    "beamStrength": "FLT_MAX"
+   }
+  ]
+ }
+}

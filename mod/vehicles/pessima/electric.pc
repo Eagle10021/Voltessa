@@ -55,7 +55,8 @@
   "pessima_headlight_L": "pessima_headlight_L",
   "wheel_F_4": "steelwheel_01a_14x5.5_F",
   "pessima_licenseplate_R": "pessima_licenseplate_R",
-  "pessima_power_steering": "none"
+  "pessima_power_steering": "none",
+  "voltessa_ride": "pessima_voltessa_ride_electric"
  },
  "format": 2
 }

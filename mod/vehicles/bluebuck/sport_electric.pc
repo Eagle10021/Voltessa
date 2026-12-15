@@ -111,7 +111,8 @@
   "vintage_seat_FL": "seat_vintage_black",
   "vintage_seat_headrest": "",
   "wheel_F_5": "steelwheel_15b_15x10_F",
-  "wheel_R_5": "steelwheel_15b_15x10_R"
+  "wheel_R_5": "steelwheel_15b_15x10_R",
+  "voltessa_ride": "bluebuck_voltessa_ride_sport_electric"
  },
  "vars": {
   "$1_gear_1": 2.2,

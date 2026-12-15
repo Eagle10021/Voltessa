@@ -142,7 +142,8 @@
   "tire_F_18x10": "tire_F_275_40_18_race",
   "tire_R_18x10": "tire_R_275_40_18_race",
   "wheel_F_5": "wheel_02a_18x10_F",
-  "wheel_R_5": "wheel_02a_18x10_R"
+  "wheel_R_5": "wheel_02a_18x10_R",
+  "voltessa_ride": "lansdale_voltessa_ride_sport_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.4,

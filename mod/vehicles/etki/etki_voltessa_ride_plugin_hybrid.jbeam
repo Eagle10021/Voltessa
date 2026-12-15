@@ -1,0 +1,49 @@
+{
+ "etki_voltessa_ride_plugin_hybrid": {
+  "information": {
+   "authors": "Voltessa",
+   "name": "Helper Springs (battery weight, 7 mm)",
+   "value": 300
+  },
+  "slotType": "voltessa_ride",
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamDamp": 0,
+    "beamDeform": "FLT_MAX",
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "beamSpring": 5750
+   },
+   [
+    "r1ll",
+    "rh4l",
+    {
+     "beamPrecompression": 1.1393
+    }
+   ],
+   {
+    "beamSpring": 5750
+   },
+   [
+    "r1rr",
+    "rh4r",
+    {
+     "beamPrecompression": 1.1389
+    }
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamSpring": 4300000,
+    "beamDamp": 580,
+    "beamDeform": 220000,
+    "beamStrength": "FLT_MAX"
+   }
+  ]
+ }
+}

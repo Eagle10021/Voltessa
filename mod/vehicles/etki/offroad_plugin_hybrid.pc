@@ -108,7 +108,8 @@
   "tire_R_15x8_altb": "tire_R_225_70_15_altb_offroad",
   "wheel_F_5": "wheel_39d_15x8_F",
   "wheel_R_5": "wheel_39d_15x8_R",
-  "etki_transmission_hybrid_battery": "etki_transmission_hybrid_battery_plugin"
+  "etki_transmission_hybrid_battery": "etki_transmission_hybrid_battery_plugin",
+  "voltessa_ride": "etki_voltessa_ride_offroad_plugin_hybrid"
  },
  "vars": {
   "$headlightPitchComp": -1.6

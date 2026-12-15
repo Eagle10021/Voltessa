@@ -115,7 +115,8 @@
   "tire_F_18x10_alt": "tire_F_33_12_18_offroad",
   "tire_R_18x10_alt": "tire_R_33_12_18_offroad",
   "wheel_F_5": "wheel_39c_18x10_F",
-  "wheel_R_5": "wheel_39c_18x10_R"
+  "wheel_R_5": "wheel_39c_18x10_R",
+  "voltessa_ride": "scintilla_voltessa_ride_offroad_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.1,

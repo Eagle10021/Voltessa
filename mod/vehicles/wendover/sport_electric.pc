@@ -114,6 +114,7 @@
   "wendover_wheeldata_R_independant": "wendover_wheeldata_R_independant",
   "wendover_windshield": "wendover_windshield",
   "wheel_F_5": "wheel_07a_18x10_F",
-  "wheel_R_5": "wheel_07a_18x10_R"
+  "wheel_R_5": "wheel_07a_18x10_R",
+  "voltessa_ride": "wendover_voltessa_ride_sport_electric"
  }
 }

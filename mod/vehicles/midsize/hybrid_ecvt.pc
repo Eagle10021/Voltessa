@@ -127,7 +127,8 @@
   "tire_R_15x7": "tire_R_205_60_15_standard",
   "wheel_F_5": "steelwheel_01a_15x7_F",
   "wheel_R_5": "steelwheel_01a_15x7_R",
-  "midsize_transmission_hybrid_battery": "midsize_transmission_hybrid_battery_regular"
+  "midsize_transmission_hybrid_battery": "midsize_transmission_hybrid_battery_regular",
+  "voltessa_ride": "midsize_voltessa_ride_hybrid_ecvt"
  },
  "vars": {
   "$headlightPitchComp": 0.5

@@ -48,7 +48,8 @@
   "fullsize_trunk": "fullsize_trunk",
   "fullsize_bumper_accessory_F": "",
   "fullsize_shock_F": "fullsize_shock_F",
-  "fullsize_transmission_hybrid_battery": "fullsize_transmission_hybrid_battery_regular"
+  "fullsize_transmission_hybrid_battery": "fullsize_transmission_hybrid_battery_regular",
+  "voltessa_ride": "fullsize_voltessa_ride_hybrid_ecvt"
  },
  "format": 2
 }

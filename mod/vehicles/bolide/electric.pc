@@ -109,7 +109,8 @@
   "tire_F_15x9_alt": "tire_F_245_50_15_alt_sport",
   "tire_R_15x12": "tire_R_345_35_15_sport",
   "wheel_F_5": "wheel_08b_15x9_F",
-  "wheel_R_5": "wheel_08b_15x12_R"
+  "wheel_R_5": "wheel_08b_15x12_R",
+  "voltessa_ride": "bolide_voltessa_ride_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.5,

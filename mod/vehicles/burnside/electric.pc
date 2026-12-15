@@ -99,7 +99,8 @@
   "tire_F_15x6": "tire_F_800_15_ww",
   "tire_R_15x6": "tire_R_800_15_ww",
   "wheel_F_5": "steelwheel_15b_15x6_F",
-  "wheel_R_5": "steelwheel_15b_15x6_R"
+  "wheel_R_5": "steelwheel_15b_15x6_R",
+  "voltessa_ride": "burnside_voltessa_ride_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.4

@@ -128,7 +128,8 @@
   "tire_R_16x7": "tire_R_215_65_16_standard",
   "wheel_F_5": "steelwheel_16b_16x7_F",
   "wheel_R_5": "steelwheel_16b_16x7_R",
-  "lansdale_transmission_hybrid_battery": "lansdale_transmission_hybrid_battery_plugin"
+  "lansdale_transmission_hybrid_battery": "lansdale_transmission_hybrid_battery_plugin",
+  "voltessa_ride": "lansdale_voltessa_ride_plugin_hybrid"
  },
  "vars": {
   "$headlightPitchComp": 0.6

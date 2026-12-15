@@ -109,7 +109,8 @@
   "tire_F_20x11": "tire_F_305_35_20_race",
   "tire_R_20x11": "tire_R_305_35_20_race",
   "wheel_F_5": "wheel_07a_20x11_F",
-  "wheel_R_5": "wheel_07a_20x11_R"
+  "wheel_R_5": "wheel_07a_20x11_R",
+  "voltessa_ride": "bastion_voltessa_ride_sport_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.4,

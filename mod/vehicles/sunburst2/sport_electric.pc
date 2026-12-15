@@ -155,7 +155,8 @@
   "tire_F_19x9": "tire_F_245_35_19_race",
   "tire_R_19x9": "tire_R_245_35_19_race",
   "wheel_F_5": "wheel_07a_19x9_F",
-  "wheel_R_5": "wheel_07a_19x9_R"
+  "wheel_R_5": "wheel_07a_19x9_R",
+  "voltessa_ride": "sunburst2_voltessa_ride_sport_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.3,

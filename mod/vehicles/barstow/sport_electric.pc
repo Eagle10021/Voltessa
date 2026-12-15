@@ -61,7 +61,8 @@
   "tire_F_15x8_alt": "tire_F_26_8_15_alt_race",
   "tire_R_15x9": "tire_R_26.5_8.5_15_race",
   "wheel_F_5": "wheel_04a_15x8_F",
-  "wheel_R_5": "wheel_04a_15x9_R"
+  "wheel_R_5": "wheel_04a_15x9_R",
+  "voltessa_ride": "barstow_voltessa_ride_sport_electric"
  },
  "format": 2
 }

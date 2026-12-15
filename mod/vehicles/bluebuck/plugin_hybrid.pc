@@ -86,7 +86,8 @@
   "n2o_system": "",
   "bluebuck_glass_RL_4door_sedan": "bluebuck_glass_RL_4door_sedan",
   "bluebuck_glass_FL_4door_sedan": "bluebuck_glass_FL_4door_sedan",
-  "bluebuck_transmission_hybrid_battery": "bluebuck_transmission_hybrid_battery_plugin"
+  "bluebuck_transmission_hybrid_battery": "bluebuck_transmission_hybrid_battery_plugin",
+  "voltessa_ride": "bluebuck_voltessa_ride_plugin_hybrid"
  },
  "format": 2
 }

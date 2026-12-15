@@ -80,7 +80,8 @@
   "bluebuck_doorpanel_RL_4door_sedan": "bluebuck_doorpanel_RL_4door_sedan",
   "bluebuck_radsupport": "bluebuck_radsupport",
   "bluebuck_glass_RL_4door_sedan": "bluebuck_glass_RL_4door_sedan",
-  "bluebuck_glass_FL_4door_sedan": "bluebuck_glass_FL_4door_sedan"
+  "bluebuck_glass_FL_4door_sedan": "bluebuck_glass_FL_4door_sedan",
+  "voltessa_ride": "bluebuck_voltessa_ride_electric"
  },
  "format": 2
 }

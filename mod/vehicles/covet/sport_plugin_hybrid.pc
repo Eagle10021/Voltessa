@@ -121,7 +121,8 @@
   "tire_R_15x7": "tire_R_195_50_15_race",
   "wheel_F_4": "wheel_20a_15x7_F",
   "wheel_R_4": "wheel_20a_15x7_R",
-  "covet_transmission_hybrid_battery": "covet_transmission_hybrid_battery_plugin"
+  "covet_transmission_hybrid_battery": "covet_transmission_hybrid_battery_plugin",
+  "voltessa_ride": "covet_voltessa_ride_sport_plugin_hybrid"
  },
  "vars": {
   "$headlightPitchComp": 0.5,

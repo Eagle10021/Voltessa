@@ -1,0 +1,49 @@
+{
+ "pigeon_voltessa_ride_offroad_electric": {
+  "information": {
+   "authors": "Voltessa",
+   "name": "Helper Springs (battery weight, 8 mm)",
+   "value": 300
+  },
+  "slotType": "voltessa_ride",
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamDamp": 0,
+    "beamDeform": "FLT_MAX",
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "beamSpring": 10000
+   },
+   [
+    "fh7r",
+    "shkt1r",
+    {
+     "beamPrecompression": 1.3249
+    }
+   ],
+   {
+    "beamSpring": 10000
+   },
+   [
+    "fh7l",
+    "shkt1l",
+    {
+     "beamPrecompression": 1.1771
+    }
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamSpring": 4300000,
+    "beamDamp": 580,
+    "beamDeform": 220000,
+    "beamStrength": "FLT_MAX"
+   }
+  ]
+ }
+}

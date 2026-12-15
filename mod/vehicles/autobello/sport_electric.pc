@@ -75,7 +75,8 @@
   "tire_R_14x9": "tire_R_245_45_14_race",
   "vintage_seat_headrest": "",
   "wheel_F_4": "autobello_wheel_02_14x7_F",
-  "wheel_R_4": "autobello_wheel_02_14x9_R"
+  "wheel_R_4": "autobello_wheel_02_14x9_R",
+  "voltessa_ride": "autobello_voltessa_ride_sport_electric"
  },
  "vars": {
   "$headlightPitchComp": -0.1,

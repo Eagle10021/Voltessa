@@ -106,7 +106,8 @@
   "trailer_small": "",
   "wheel_F_5": "steelwheel_13a_15x7_F",
   "wheel_R_5": "steelwheel_13a_15x7_R",
-  "legran_transmission_hybrid_battery": "legran_transmission_hybrid_battery_plugin"
+  "legran_transmission_hybrid_battery": "legran_transmission_hybrid_battery_plugin",
+  "voltessa_ride": "legran_voltessa_ride_offroad_plugin_hybrid"
  },
  "format": 2,
  "model": "legran"

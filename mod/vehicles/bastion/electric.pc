@@ -90,7 +90,8 @@
   "skin_interior": "bastion_skin_interior_luxe",
   "soundscape_horn": "soundscape_horn_104",
   "wheel_F_5": "bruckell_wheel_02a_18x8_F",
-  "wheel_R_5": "bruckell_wheel_02a_18x8_R"
+  "wheel_R_5": "bruckell_wheel_02a_18x8_R",
+  "voltessa_ride": "bastion_voltessa_ride_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.1

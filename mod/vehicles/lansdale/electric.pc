@@ -117,7 +117,8 @@
   "tire_F_16x7": "tire_F_215_65_16_standard",
   "tire_R_16x7": "tire_R_215_65_16_standard",
   "wheel_F_5": "steelwheel_16b_16x7_F",
-  "wheel_R_5": "steelwheel_16b_16x7_R"
+  "wheel_R_5": "steelwheel_16b_16x7_R",
+  "voltessa_ride": "lansdale_voltessa_ride_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.6

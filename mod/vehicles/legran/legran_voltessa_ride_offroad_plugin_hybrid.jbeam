@@ -1,0 +1,49 @@
+{
+ "legran_voltessa_ride_offroad_plugin_hybrid": {
+  "information": {
+   "authors": "Voltessa",
+   "name": "Helper Springs (battery weight, 25 mm)",
+   "value": 300
+  },
+  "slotType": "voltessa_ride",
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamDamp": 0,
+    "beamDeform": "FLT_MAX",
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "beamSpring": 13696
+   },
+   [
+    "r5ll",
+    "rh1l",
+    {
+     "beamPrecompression": 1.2048
+    }
+   ],
+   {
+    "beamSpring": 13696
+   },
+   [
+    "r5rr",
+    "rh1r",
+    {
+     "beamPrecompression": 1.2024
+    }
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamSpring": 4300000,
+    "beamDamp": 580,
+    "beamDeform": 220000,
+    "beamStrength": "FLT_MAX"
+   }
+  ]
+ }
+}

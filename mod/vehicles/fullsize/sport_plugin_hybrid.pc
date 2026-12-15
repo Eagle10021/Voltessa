@@ -82,7 +82,8 @@
   "fullsize_seat_FR": "",
   "fullsize_seat_FL": "fullsize_race_seat_FL",
   "fullsize_seats_R": "",
-  "fullsize_transmission_hybrid_battery": "fullsize_transmission_hybrid_battery_plugin"
+  "fullsize_transmission_hybrid_battery": "fullsize_transmission_hybrid_battery_plugin",
+  "voltessa_ride": "fullsize_voltessa_ride_sport_plugin_hybrid"
  },
  "format": 2
 }

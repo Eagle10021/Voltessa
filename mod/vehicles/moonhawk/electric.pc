@@ -50,7 +50,8 @@
   "moonhawk_fueltank": "moonhawk_fueltank_battery_pack",
   "moonhawk_fender_R": "moonhawk_fender_R",
   "moonhawk_shifter": "moonhawk_shifter_A_column",
-  "moonhawk_steeringbox": "moonhawk_steeringbox"
+  "moonhawk_steeringbox": "moonhawk_steeringbox",
+  "voltessa_ride": "moonhawk_voltessa_ride_electric"
  },
  "format": 2
 }

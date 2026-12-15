@@ -69,7 +69,8 @@
   "tire_R_15x9": "tire_R_26.5_8.5_15_race",
   "wheel_F_5": "wheel_04a_15x8_F",
   "wheel_R_5": "wheel_04a_15x9_R",
-  "barstow_transmission_hybrid_battery": "barstow_transmission_hybrid_battery_plugin"
+  "barstow_transmission_hybrid_battery": "barstow_transmission_hybrid_battery_plugin",
+  "voltessa_ride": "barstow_voltessa_ride_sport_plugin_hybrid"
  },
  "format": 2
 }

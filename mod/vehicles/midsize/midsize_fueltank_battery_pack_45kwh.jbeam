@@ -355,6 +355,18 @@
    "batteryCapacity": 45,
    "startingCapacity": "$charge",
    "breakTriggerBeam": "fuelTank"
-  }
+  },
+  "slots": [
+   [
+    "type",
+    "default",
+    "description"
+   ],
+   [
+    "voltessa_ride",
+    "",
+    "Ride Height Helper Springs"
+   ]
+  ]
  }
 }

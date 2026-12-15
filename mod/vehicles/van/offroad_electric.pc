@@ -113,7 +113,8 @@
   "van_wheeldata_R": "van_wheeldata_R",
   "van_windshield": "van_windshield",
   "wheel_F_6": "offroadwheel_02a_17x9_F",
-  "wheel_R_6": "offroadwheel_02a_17x9_R"
+  "wheel_R_6": "offroadwheel_02a_17x9_R",
+  "voltessa_ride": "van_voltessa_ride_offroad_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.3,

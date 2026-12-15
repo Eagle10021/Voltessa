@@ -107,7 +107,8 @@
   "tire_R_15x9": "tire_R_29_10_15_offroad",
   "wheel_F_5": "offroadwheel_03a_15x9_F_alt",
   "wheel_R_5": "offroadwheel_03a_15x9_R_alt",
-  "bastion_transmission_hybrid_battery": "bastion_transmission_hybrid_battery_plugin"
+  "bastion_transmission_hybrid_battery": "bastion_transmission_hybrid_battery_plugin",
+  "voltessa_ride": "bastion_voltessa_ride_offroad_plugin_hybrid"
  },
  "vars": {
   "$headlightPitchComp": 0.4,

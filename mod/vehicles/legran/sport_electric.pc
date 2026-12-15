@@ -109,7 +109,8 @@
   "tire_F_16x8_altb": "tire_F_225_50_16_altb_race",
   "tire_R_16x8_altb": "tire_R_225_50_16_altb_race",
   "wheel_F_5": "wheel_03d_16x8_F",
-  "wheel_R_5": "wheel_03d_16x8_R"
+  "wheel_R_5": "wheel_03d_16x8_R",
+  "voltessa_ride": "legran_voltessa_ride_sport_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.7,

@@ -80,7 +80,8 @@
   "hopper_seats_R": "hopper_seats_R",
   "hopper_brake_F": "hopper_brake_F",
   "hopper_power_steering": "none",
-  "hopper_transmission_hybrid_battery": "hopper_transmission_hybrid_battery_regular"
+  "hopper_transmission_hybrid_battery": "hopper_transmission_hybrid_battery_regular",
+  "voltessa_ride": "hopper_voltessa_ride_hybrid_ecvt"
  },
  "format": 2
 }

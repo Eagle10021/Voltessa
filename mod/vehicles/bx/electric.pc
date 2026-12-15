@@ -114,7 +114,8 @@
   "tire_F_15x7": "tire_F_195_60_15_standard",
   "tire_R_15x7": "tire_R_195_60_15_standard",
   "wheel_F_4": "steelwheel_01a_15x7_F_4l",
-  "wheel_R_4": "steelwheel_01a_15x7_R_4l"
+  "wheel_R_4": "steelwheel_01a_15x7_R_4l",
+  "voltessa_ride": "bx_voltessa_ride_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.7

@@ -77,7 +77,8 @@
   "midtruck_wheeldata_F": "midtruck_wheeldata_F",
   "midtruck_wheeldata_R": "midtruck_wheeldata_R",
   "midtruck_windshield": "midtruck_windshield",
-  "paint_design": ""
+  "paint_design": "",
+  "voltessa_ride": "midtruck_voltessa_ride_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.6

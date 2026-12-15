@@ -91,7 +91,8 @@
   "tire_R_18x10_alt": "tire_R_275_40_18_alt_race",
   "wheel_F_5": "wheel_02b_18x10_F_alt",
   "wheel_R_5": "wheel_02b_18x10_R_alt",
-  "moonhawk_transmission_hybrid_battery": "moonhawk_transmission_hybrid_battery_plugin"
+  "moonhawk_transmission_hybrid_battery": "moonhawk_transmission_hybrid_battery_plugin",
+  "voltessa_ride": "moonhawk_voltessa_ride_sport_plugin_hybrid"
  },
  "vars": {
   "$headlightPitchComp": 0.4,

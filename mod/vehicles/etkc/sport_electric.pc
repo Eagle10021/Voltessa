@@ -108,7 +108,8 @@
   "tire_F_19x9": "tire_F_245_35_19_race",
   "tire_R_19x10": "tire_R_265_35_19_race",
   "wheel_F_5": "etk_wheel_04a_19x9_F",
-  "wheel_R_5": "etk_wheel_04a_19x10_R"
+  "wheel_R_5": "etk_wheel_04a_19x10_R",
+  "voltessa_ride": "etkc_voltessa_ride_sport_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.3,

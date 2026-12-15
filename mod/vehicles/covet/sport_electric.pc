@@ -113,7 +113,8 @@
   "tire_F_15x7": "tire_F_195_50_15_race",
   "tire_R_15x7": "tire_R_195_50_15_race",
   "wheel_F_4": "wheel_20a_15x7_F",
-  "wheel_R_4": "wheel_20a_15x7_R"
+  "wheel_R_4": "wheel_20a_15x7_R",
+  "voltessa_ride": "covet_voltessa_ride_sport_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.5,

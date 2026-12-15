@@ -412,6 +412,18 @@
    {
     "beamPrecompression": 1
    }
+  ],
+  "slots": [
+   [
+    "type",
+    "default",
+    "description"
+   ],
+   [
+    "voltessa_ride",
+    "",
+    "Ride Height Helper Springs"
+   ]
   ]
  }
 }

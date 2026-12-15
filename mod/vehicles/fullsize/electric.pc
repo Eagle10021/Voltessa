@@ -44,7 +44,8 @@
   "fullsize_swaybar_F": "fullsize_swaybar_F",
   "fullsize_trunk": "fullsize_trunk",
   "fullsize_bumper_accessory_F": "",
-  "fullsize_shock_F": "fullsize_shock_F"
+  "fullsize_shock_F": "fullsize_shock_F",
+  "voltessa_ride": "fullsize_voltessa_ride_electric"
  },
  "format": 2
 }

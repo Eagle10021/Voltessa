@@ -93,6 +93,7 @@
   "vivace_wheeldata_R": "vivace_wheeldata_R",
   "wheel_F_5": "cherrier_wheel_04a_18x8_F",
   "wheel_R_5": "cherrier_wheel_04a_18x8_R",
-  "vivace_transmission_hybrid_battery": "vivace_transmission_hybrid_battery_plugin"
+  "vivace_transmission_hybrid_battery": "vivace_transmission_hybrid_battery_plugin",
+  "voltessa_ride": "vivace_voltessa_ride_plugin_hybrid"
  }
 }

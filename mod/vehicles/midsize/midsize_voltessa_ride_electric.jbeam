@@ -1,0 +1,69 @@
+{
+ "midsize_voltessa_ride_electric": {
+  "information": {
+   "authors": "Voltessa",
+   "name": "Helper Springs (battery weight, 41 mm)",
+   "value": 300
+  },
+  "slotType": "voltessa_ride",
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamDamp": 0,
+    "beamDeform": "FLT_MAX",
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "beamSpring": 7750
+   },
+   [
+    "fh4r",
+    "fs1r",
+    {
+     "beamPrecompression": 1.1045
+    }
+   ],
+   {
+    "beamSpring": 7750
+   },
+   [
+    "fh4l",
+    "fs1l",
+    {
+     "beamPrecompression": 1.1011
+    }
+   ],
+   {
+    "beamSpring": 6250
+   },
+   [
+    "r1ll",
+    "rh5l",
+    {
+     "beamPrecompression": 1.5642
+    }
+   ],
+   {
+    "beamSpring": 6250
+   },
+   [
+    "r1rr",
+    "rh5r",
+    {
+     "beamPrecompression": 1.5741
+    }
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamSpring": 4300000,
+    "beamDamp": 580,
+    "beamDeform": 220000,
+    "beamStrength": "FLT_MAX"
+   }
+  ]
+ }
+}

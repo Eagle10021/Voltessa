@@ -104,7 +104,8 @@
   "tire_R_18x8": "tire_R_235_55_18_standard",
   "wheel_F_5": "bruckell_wheel_02a_18x8_F",
   "wheel_R_5": "bruckell_wheel_02a_18x8_R",
-  "bastion_transmission_hybrid_battery": "bastion_transmission_hybrid_battery_plugin"
+  "bastion_transmission_hybrid_battery": "bastion_transmission_hybrid_battery_plugin",
+  "voltessa_ride": "bastion_voltessa_ride_plugin_hybrid"
  },
  "vars": {
   "$headlightPitchComp": 0.1

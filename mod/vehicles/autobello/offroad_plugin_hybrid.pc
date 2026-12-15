@@ -76,6 +76,7 @@
   "tire_R_15x8_alt": "tire_R_27_10_15_alt_offroad",
   "wheel_F_5": "autobello_wheel_03_15x6_F",
   "wheel_R_5": "autobello_wheel_03_15x8_R",
-  "autobello_transaxle_hybrid_battery": "autobello_transaxle_hybrid_battery_plugin"
+  "autobello_transaxle_hybrid_battery": "autobello_transaxle_hybrid_battery_plugin",
+  "voltessa_ride": "autobello_voltessa_ride_offroad_plugin_hybrid"
  }
 }

@@ -117,7 +117,8 @@
   "tire_R_19x10": "tire_R_265_35_19_race",
   "wheel_F_5": "etk_wheel_04a_19x9_F",
   "wheel_R_5": "etk_wheel_04a_19x10_R",
-  "etk_transmission_hybrid_battery": "etk_transmission_hybrid_battery_plugin"
+  "etk_transmission_hybrid_battery": "etk_transmission_hybrid_battery_plugin",
+  "voltessa_ride": "etkc_voltessa_ride_sport_plugin_hybrid"
  },
  "vars": {
   "$headlightPitchComp": 0.3,

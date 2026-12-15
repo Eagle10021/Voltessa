@@ -67,7 +67,8 @@
   "etki_transmission": "etki_transmission_hybrid_ecvt",
   "etki_fueltank": "etki_fueltank",
   "etki_bumper_F": "etki_bumper_F_alt",
-  "etki_transmission_hybrid_battery": "etki_transmission_hybrid_battery_plugin"
+  "etki_transmission_hybrid_battery": "etki_transmission_hybrid_battery_plugin",
+  "voltessa_ride": "etki_voltessa_ride_plugin_hybrid"
  },
  "format": 2
 }

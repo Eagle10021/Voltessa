@@ -83,7 +83,8 @@
   "tire_F_18x10_alt": "tire_F_275_40_18_alt_race",
   "tire_R_18x10_alt": "tire_R_275_40_18_alt_race",
   "wheel_F_5": "wheel_02b_18x10_F_alt",
-  "wheel_R_5": "wheel_02b_18x10_R_alt"
+  "wheel_R_5": "wheel_02b_18x10_R_alt",
+  "voltessa_ride": "moonhawk_voltessa_ride_sport_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.4,

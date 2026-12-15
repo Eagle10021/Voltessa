@@ -107,7 +107,8 @@
   "tire_F_16x8": "tire_F_225_45_16_race",
   "tire_R_16x8": "tire_R_225_45_16_race",
   "wheel_F_5": "wheel_11a_16x8_F",
-  "wheel_R_5": "wheel_11a_16x8_R"
+  "wheel_R_5": "wheel_11a_16x8_R",
+  "voltessa_ride": "pessima_voltessa_ride_sport_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.7,

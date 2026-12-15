@@ -1,0 +1,49 @@
+{
+ "sunburst2_voltessa_ride_plugin_hybrid": {
+  "information": {
+   "authors": "Voltessa",
+   "name": "Helper Springs (battery weight, 18 mm)",
+   "value": 300
+  },
+  "slotType": "voltessa_ride",
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamDamp": 0,
+    "beamDeform": "FLT_MAX",
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "beamSpring": 5750
+   },
+   [
+    "rh4l",
+    "rs1l",
+    {
+     "beamPrecompression": 1.603
+    }
+   ],
+   {
+    "beamSpring": 5750
+   },
+   [
+    "rh4r",
+    "rs1r",
+    {
+     "beamPrecompression": 1.6122
+    }
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamSpring": 4300000,
+    "beamDamp": 580,
+    "beamDeform": 220000,
+    "beamStrength": "FLT_MAX"
+   }
+  ]
+ }
+}

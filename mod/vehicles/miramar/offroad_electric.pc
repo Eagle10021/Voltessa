@@ -92,7 +92,8 @@
   "tire_F_13x5": "tire_F_175_70_13_offroad",
   "tire_R_13x5": "tire_R_175_80_13_offroad",
   "wheel_F_4": "wheel_12a_13x5_F",
-  "wheel_R_4": "wheel_12a_13x5_R"
+  "wheel_R_4": "wheel_12a_13x5_R",
+  "voltessa_ride": "miramar_voltessa_ride_offroad_electric"
  },
  "vars": {
   "$headlightPitchComp": 1.1,

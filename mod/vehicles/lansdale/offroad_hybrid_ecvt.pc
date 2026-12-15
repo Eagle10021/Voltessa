@@ -154,7 +154,8 @@
   "tire_R_15x7": "tire_R_28_8_15_offroad",
   "wheel_F_5": "lansdale_wheel_alloy_C_15x7_F",
   "wheel_R_5": "lansdale_wheel_alloy_C_15x7_R",
-  "lansdale_transmission_hybrid_battery": "lansdale_transmission_hybrid_battery_regular"
+  "lansdale_transmission_hybrid_battery": "lansdale_transmission_hybrid_battery_regular",
+  "voltessa_ride": "lansdale_voltessa_ride_offroad_hybrid_ecvt"
  },
  "vars": {
   "$headlightPitchComp": 0.8,

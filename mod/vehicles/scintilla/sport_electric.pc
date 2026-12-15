@@ -132,7 +132,8 @@
   "tire_F_19x11": "tire_F_295_35_19_race",
   "tire_R_19x12": "tire_R_345_35_19_race",
   "wheel_F_5": "wheel_dreid_c70_19x11_F",
-  "wheel_R_5": "wheel_dreid_c70_19x12_R"
+  "wheel_R_5": "wheel_dreid_c70_19x12_R",
+  "voltessa_ride": "scintilla_voltessa_ride_sport_electric"
  },
  "vars": {
   "$headlightPitchComp": 0.2,

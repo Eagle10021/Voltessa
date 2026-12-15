@@ -1,0 +1,49 @@
+{
+ "scintilla_voltessa_ride_offroad_plugin_hybrid": {
+  "information": {
+   "authors": "Voltessa",
+   "name": "Helper Springs (battery weight, 4 mm)",
+   "value": 300
+  },
+  "slotType": "voltessa_ride",
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamDamp": 0,
+    "beamDeform": "FLT_MAX",
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "beamSpring": 17500
+   },
+   [
+    "fs1r",
+    "fs2r",
+    {
+     "beamPrecompression": 1.0827
+    }
+   ],
+   {
+    "beamSpring": 17500
+   },
+   [
+    "fs1l",
+    "fs2l",
+    {
+     "beamPrecompression": 1.0846
+    }
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamSpring": 4300000,
+    "beamDamp": 580,
+    "beamDeform": 220000,
+    "beamStrength": "FLT_MAX"
+   }
+  ]
+ }
+}

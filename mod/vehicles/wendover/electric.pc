@@ -89,7 +89,8 @@
   "wendover_wheeldata_R_independant": "wendover_wheeldata_R_independant",
   "wendover_windshield": "wendover_windshield",
   "wheel_F_5": "wheel_37b_15x7_F",
-  "wheel_R_5": "wheel_37b_15x7_R"
+  "wheel_R_5": "wheel_37b_15x7_R",
+  "voltessa_ride": "wendover_voltessa_ride_electric"
  },
  "format": 2
 }

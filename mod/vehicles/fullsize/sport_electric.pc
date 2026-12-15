@@ -72,7 +72,8 @@
   "brakepad_R": "brakepad_R_semi_race",
   "fullsize_seat_FR": "",
   "fullsize_seat_FL": "fullsize_race_seat_FL",
-  "fullsize_seats_R": ""
+  "fullsize_seats_R": "",
+  "voltessa_ride": "fullsize_voltessa_ride_sport_electric"
  },
  "format": 2
 }

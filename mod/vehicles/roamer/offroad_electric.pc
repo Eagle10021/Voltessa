@@ -125,7 +125,8 @@
   "tire_R_17x9_offroad": "tire_R_33_12_17_offroad",
   "trailer_small": "",
   "wheel_F_6": "offroadwheel_01a_17x9_F",
-  "wheel_R_6": "offroadwheel_01a_17x9_R"
+  "wheel_R_6": "offroadwheel_01a_17x9_R",
+  "voltessa_ride": "roamer_voltessa_ride_offroad_electric"
  },
  "format": 2,
  "model": "roamer"
