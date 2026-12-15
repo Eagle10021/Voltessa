@@ -1,0 +1,32 @@
+{
+ "BoundingBox": [
+  [
+   -0.8979,
+   -1.9536,
+   -0.481
+  ],
+  [
+   1.6504,
+   4.3272,
+   1.613
+  ]
+ ],
+ "Body Style": "SUV",
+ "Config Type": "Custom",
+ "Drivetrain": "6x6",
+ "Weight": 4230,
+ "Years": {
+  "max": 1997,
+  "min": 1993
+ },
+ "defaultPaintName1": "Oxide Red",
+ "Configuration": "Maxed 6x6 EV (Electric)",
+ "Description": "Full electric conversion: 746 kW motor, single-speed gear and a 212.7 kWh battery. Figures from the GMC Hummer EV Edition 1.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 1014,
+ "Torque": 920,
+ "Value": 133000,
+ "Population": 2000
+}

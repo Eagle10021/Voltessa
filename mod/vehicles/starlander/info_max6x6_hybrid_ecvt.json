@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.8979,
+   -1.9536,
+   -0.481
+  ],
+  [
+   1.6504,
+   4.3272,
+   1.613
+  ]
+ ],
+ "Body Style": "SUV",
+ "Config Type": "Custom",
+ "Drivetrain": "6x6",
+ "Weight": 3570,
+ "Years": {
+  "max": 1997,
+  "min": 1993
+ },
+ "defaultPaintName1": "Oxide Red",
+ "Fuel Type": "Diesel",
+ "Induction Type": "Turbo + N2O",
+ "Power": 727,
+ "PowerPeakRPM": 3400,
+ "Torque": 1554,
+ "TorquePeakRPM": 3000,
+ "Configuration": "Maxed 6x6 H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 128000,
+ "Population": 3000
+}
