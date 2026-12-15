@@ -187,8 +187,8 @@
     "beamShortBound": 1.0
    },
    {
-    "beamSpring": 4001000,
-    "beamDamp": 180,
+    "beamSpring": 2560000.0,
+    "beamDamp": 128.0,
     "beamDeform": "FLT_MAX",
     "beamStrength": "FLT_MAX"
    },

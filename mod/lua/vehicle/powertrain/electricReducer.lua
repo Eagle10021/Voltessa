@@ -3,6 +3,7 @@
 local shaft = require("powertrain/shaft")
 local hybridLights = require("ecvt/lights")
 local electric = require("ecvt/electric")
+local dragPack = require("ecvt/dragPack")
 
 local M = {}
 M.outputPorts = shallowcopy(shaft.outputPorts)
@@ -84,6 +85,7 @@ local function setup(device)
   --a parked EV conditions its pack before a drive, but only so far
   device.pack = electric.newBattery(battery.energyCapacity / 3600000, peak * 1.15, "ev", min(max(ambient, 10), 35))
   device.baseRegenTorque = motor.maxWantedRegenTorque
+  dragPack.setup(device, battery)
   return true
 end
 
@@ -116,6 +118,10 @@ local function updateData(device, dt)
   local electricPower = terminal + cells
   electric.stepMotor(device.motor, heat * dt, dt, ambient, ready)
   electric.stepBattery(device.pack, cells * dt, dt, ambient, ready)
+  --overdriven drag cells never hold back when hot
+  if device.drag then
+    device.pack.dischargeDerate = 1
+  end
 
   --a hot motor, or a pack that is too hot or too cold, gives less
   local pack = device.pack
@@ -126,6 +132,11 @@ local function updateData(device, dt)
     limit = min(limit, electric.torqueForPower(device.motor, av, allowed) / max(curve, 1))
   end
   motor.torqueCoef = min(max(limit, 0.05), 1)
+  if device.drag then
+    --a burning drag pack gives nothing
+    local left = dragPack.update(device, dt, abs(terminal) / max(pack.power / 0.55, 1))
+    if left <= 0 then motor.torqueCoef = 0 end
+  end
   --launch mode (controller/ecvt/launch.lua): a light preload against the brakes while it winds up, then extra torque;
   --the stock motor caps torqueCoef at 1, so the extra goes through its output torque state, which is put back afterwards
   if device.launchHold then

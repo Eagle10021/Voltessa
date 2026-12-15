@@ -187,8 +187,8 @@
     "beamShortBound": 1.0
    },
    {
-    "beamSpring": 4001000,
-    "beamDamp": 180,
+    "beamSpring": 2410000.0,
+    "beamDamp": 120.5,
     "beamDeform": "FLT_MAX",
     "beamStrength": "FLT_MAX"
    },
@@ -308,7 +308,7 @@
     "hxp8"
    ],
    {
-    "beamSpring": 2501000,
+    "beamSpring": 2410000.0,
     "beamDamp": 120,
     "beamDeform": 90000,
     "beamStrength": 350000
