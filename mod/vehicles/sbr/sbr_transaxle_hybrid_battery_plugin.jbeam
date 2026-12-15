@@ -125,49 +125,49 @@
    },
    [
     "hxp1",
-    -0.638,
+    -0.253,
     0.447,
     0.55
    ],
    [
     "hxp2",
-    -0.638,
+    -0.253,
     0.447,
     0.785
    ],
    [
     "hxp3",
-    -0.638,
+    -0.253,
     0.847,
     0.55
    ],
    [
     "hxp4",
-    -0.638,
+    -0.253,
     0.847,
     0.785
    ],
    [
     "hxp5",
-    -0.132,
+    0.253,
     0.447,
     0.55
    ],
    [
     "hxp6",
-    -0.132,
+    0.253,
     0.447,
     0.785
    ],
    [
     "hxp7",
-    -0.132,
+    0.253,
     0.847,
     0.55
    ],
    [
     "hxp8",
-    -0.132,
+    0.253,
     0.847,
     0.785
    ],
@@ -363,11 +363,11 @@
    ],
    [
     "hxp5",
-    "f8r"
+    "f8l"
    ],
    [
     "hxp5",
-    "fi3r"
+    "fi3l"
    ],
    [
     "hxp5",
@@ -383,15 +383,15 @@
    ],
    [
     "hxp6",
-    "f8r"
+    "f8l"
    ],
    [
     "hxp7",
-    "f9r"
+    "f9l"
    ],
    [
     "hxp7",
-    "fi4r"
+    "fi4l"
    ],
    [
     "hxp7",
@@ -403,7 +403,7 @@
    ],
    [
     "hxp8",
-    "f9r"
+    "f9l"
    ],
    [
     "hxp8",
@@ -412,63 +412,6 @@
    {
     "beamPrecompression": 1
    }
-  ],
-  "flexbodies": [
-   [
-    "mesh",
-    "[group]:",
-    "nonFlexMaterials"
-   ],
-   [
-    "hx_pack_sbr_plugin",
-    [
-     "hx_pack"
-    ]
-   ]
-  ],
-  "glowMap": {
-   "hx_flow": {
-    "simpleFunction": "hxFlow",
-    "off": "hx_flow",
-    "on": "hx_flow_on",
-    "on_intense": "hx_flow_regen"
-   },
-   "hx_core": {
-    "simpleFunction": "hxCore",
-    "off": "hx_core",
-    "on": "hx_core_on",
-    "on_intense": "hx_core_hot"
-   },
-   "hx_bar1": {
-    "simpleFunction": "hxBar1",
-    "off": "hx_bar1",
-    "on": "hx_bar_on",
-    "on_intense": "hx_bar_low"
-   },
-   "hx_bar2": {
-    "simpleFunction": "hxBar2",
-    "off": "hx_bar2",
-    "on": "hx_bar_on",
-    "on_intense": "hx_bar_low"
-   },
-   "hx_bar3": {
-    "simpleFunction": "hxBar3",
-    "off": "hx_bar3",
-    "on": "hx_bar_on",
-    "on_intense": "hx_bar_low"
-   },
-   "hx_bar4": {
-    "simpleFunction": "hxBar4",
-    "off": "hx_bar4",
-    "on": "hx_bar_on",
-    "on_intense": "hx_bar_low"
-   },
-   "hx_bar5": {
-    "simpleFunction": "hxBar5",
-    "off": "hx_bar5",
-    "on": "hx_bar_on",
-    "on_intense": "hx_bar_low"
-   }
-  }
+  ]
  }
 }
