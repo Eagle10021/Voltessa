@@ -95,7 +95,7 @@
     "group": "bastion_transmission"
    },
    {
-    "nodeWeight": 14.4
+    "nodeWeight": 9.6
    },
    [
     "tra1",
@@ -104,7 +104,7 @@
     0.35
    ],
    {
-    "nodeWeight": 7.68
+    "nodeWeight": 5.12
    },
    [
     "traCol1r",
@@ -125,7 +125,7 @@
     0.31
    ],
    {
-    "nodeWeight": 11.52
+    "nodeWeight": 7.68
    },
    [
     "traCol2r",
@@ -471,6 +471,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

@@ -105,7 +105,7 @@
     "group": "bolide_transaxle"
    },
    {
-    "nodeWeight": 18.29
+    "nodeWeight": 13.0
    },
    [
     "tra1",
@@ -366,6 +366,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

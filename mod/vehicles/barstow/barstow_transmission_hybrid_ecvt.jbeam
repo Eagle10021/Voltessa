@@ -92,6 +92,12 @@
     {
      "name": "ecvtNetSync"
     }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
+    }
    ]
   ],
   "singleAxisLever": {
@@ -196,7 +202,7 @@
     "group": "barstow_transmission"
    },
    {
-    "nodeWeight": 60.0
+    "nodeWeight": 40
    },
    [
     "tra1",

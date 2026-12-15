@@ -167,7 +167,7 @@
     ]
    },
    {
-    "nodeWeight": 43.5
+    "nodeWeight": 29
    },
    [
     "tra1",
@@ -248,6 +248,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

@@ -76,7 +76,7 @@ local function updateTorque(device, dt)
 
   local mg2Torque = 0
   if mode == "drive" or mode == "reverse" then
-    local strongest = device.mg2MaxTorque * device.mg2Derate
+    local strongest = device.mg2MaxTorque * device.mg2Derate * (1 + (device.launchBoost or 0))
     mg2Torque = min(max(ringTorque - ringShare, -strongest), strongest)
     local speed = max(abs(ring), 5)
     if mg2Torque * ring >= 0 then
@@ -170,7 +170,8 @@ local function sizeComponents(device)
   device.mg2MaxTorque = data.mg2MaxTorque or unit * launch
   device.maxRingTorque = data.maxRingTorque or device.mg2MaxTorque + engineTorque * device.ringCoef * 0.6
   device.maxReverseTorque = data.maxReverseTorque or device.mg2MaxTorque * 0.8
-  device.maxRegenTorque = data.maxRegenTorque or unit * (tonnes > 4 and 1.3 or 2)
+  --about 0.35 g on cars (0.2 g on heavy vehicles) once the brake pedal asks for that much, the pads add the rest
+  device.maxRegenTorque = data.maxRegenTorque or unit * (tonnes > 4 and 2 or 3.5)
   device.coastTorque = data.coastTorque or unit * 0.22
   device.creepTorque = data.creepTorque or unit * 0.38
   device.slewScale = max(unit * launch / 420, 0.2)
@@ -185,7 +186,7 @@ local function sizeComponents(device)
   --engine and battery together stay within the range of real hybrid buses and trucks
   device.systemPowerMax = tonnes > 4 and enginePower * (device.plugIn and 1.5 or 1.3) or math.huge
   device.batteryPowerMax = data.batteryPower and data.batteryPower * 1000 or boost
-  device.batteryChargeMax = (data.batteryChargePower or (device.plugIn and 45 or 22) * size) * 1000
+  device.batteryChargeMax = (data.batteryChargePower or (device.plugIn and 60 or 30) * size) * 1000
   --wheel power a regular hybrid covers without its engine at the target charge, 17 kW for a 1.4 t car
   device.electricPower = data.electricPower and data.electricPower * 1000 or min(13 * size * 1000, device.batteryPowerMax * 0.6)
   device.chargeScale = size / 1.35
@@ -337,7 +338,13 @@ local function updateGFX(device, dt)
   device.soc = soc
   local pack = device.pack
   device.dischargeLimit = device.batteryPowerMax * min(max((soc - 0.06) / 0.06, 0), 1) * (pack and pack.dischargeDerate or 1)
-  device.chargeLimit = device.batteryChargeMax * min(max((1 - soc) / 0.04, 0), 1) * (pack and pack.chargeDerate or 1)
+  --short charge pulses go well above the steady rate, as with real packs: a harder brake pedal lets more in (up to twice),
+  --the extra heat comes through the pack's resistance
+  local pulse = 1 + min(max(values.brake_input or values.brake or 0, 0), 1)
+  device.chargeLimit = device.batteryChargeMax * pulse * min(max((1 - soc) / 0.04, 0), 1) * (pack and pack.chargeDerate or 1)
+  --launch mode releases extra battery power and motor torque for a few seconds
+  local boost = device.launchBoost or 0
+  device.dischargeLimit = device.dischargeLimit * (1 + 1.3 * boost)
   device.limited = pack and ((device.mg2Derate < 0.98 or device.mg1Derate < 0.98) and "motor" or pack.dischargeDerate < 0.98 and "battery" or pack.chargeDerate < 0.6 and "regen") or nil
 
   local ignition = (values.ignitionLevel or 0) > 1
@@ -374,7 +381,7 @@ local function updateGFX(device, dt)
     if device.mode == "reverse" then
       drive = effective * min(device.maxReverseTorque, device.batteryPowerMax / max(ringSpeed, 5))
     else
-      local full = min(device.maxRingTorque, min(engineMax + device.dischargeLimit * device.motorEfficiency, device.systemPowerMax) / max(ringSpeed, 5))
+      local full = min(device.maxRingTorque * (1 + boost), min(engineMax + device.dischargeLimit * device.motorEfficiency, device.systemPowerMax * (1 + 1.3 * boost)) / max(ringSpeed, 5))
       if sport then
         drive = effective * full
       else
@@ -407,6 +414,10 @@ local function updateGFX(device, dt)
     end
     drag = drag - direction * device.regenRequest
   end
+  --winding up for a launch: only a light preload against the brakes, the engine revs and charges meanwhile
+  if device.launchHold then
+    drive = min(drive, device.maxRingTorque * 0.12)
+  end
   device.driveTorque = drive * direction
   device.driveDemand = drive > 0 and max(pedal, 0.02) or 0
   device.dragTorque = drag
@@ -429,6 +440,9 @@ local function updateGFX(device, dt)
     device.kick = true
   elseif pedal < device.kickPedal - 0.2 or not moving or not meansIt then
     device.kick = false
+  end
+  if device.launchHold or boost > 0 then
+    device.kick = true
   end
 
   local offset = (soc - device.chargeTarget) / device.chargeBand

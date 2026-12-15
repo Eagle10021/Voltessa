@@ -143,6 +143,6 @@
   "pickup_runningboard": "pickup_runningboard",
   "pickup_door_FR": "pickup_door_FR",
   "pickup_shifter": "pickup_shifter_M",
-  "pickup_transmission_hybrid_battery": "pickup_transmission_hybrid_battery_regular"
+  "pickup_transmission_hybrid_battery": "pickup_transmission_hybrid_battery_regular_offroad"
  }
 }

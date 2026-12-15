@@ -2,7 +2,7 @@
  "bolide_v6_transmission_hybrid_battery_regular": {
   "information": {
    "authors": "BeamNG (modified)",
-   "name": "Regular Hybrid Battery (1.93 kWh)",
+   "name": "Regular Hybrid Battery (1.93 kWh, 27 kg)",
    "value": 1400.0
   },
   "slotType": "bolide_v6_transmission_hybrid_battery",
@@ -82,6 +82,378 @@
    "chargeTarget": "$hybridEngineStart",
    "chargeBand": 20,
    "quietEngineSpeed": "$hybridEngineSpeed"
+  },
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "group": "hx_pack"
+   },
+   {
+    "nodeWeight": 3.38
+   },
+   [
+    "hxp1",
+    -0.248,
+    0.631,
+    0.772
+   ],
+   [
+    "hxp2",
+    -0.248,
+    0.631,
+    0.928
+   ],
+   [
+    "hxp3",
+    -0.248,
+    0.997,
+    0.772
+   ],
+   [
+    "hxp4",
+    -0.248,
+    0.997,
+    0.928
+   ],
+   [
+    "hxp5",
+    0.258,
+    0.631,
+    0.772
+   ],
+   [
+    "hxp6",
+    0.258,
+    0.631,
+    0.928
+   ],
+   [
+    "hxp7",
+    0.258,
+    0.997,
+    0.772
+   ],
+   [
+    "hxp8",
+    0.258,
+    0.997,
+    0.928
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamPrecompression": 1,
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 4001000,
+    "beamDamp": 180,
+    "beamDeform": "FLT_MAX",
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "deformGroup": ""
+   },
+   [
+    "hxp1",
+    "hxp2"
+   ],
+   [
+    "hxp1",
+    "hxp3"
+   ],
+   [
+    "hxp1",
+    "hxp4"
+   ],
+   [
+    "hxp1",
+    "hxp5"
+   ],
+   [
+    "hxp1",
+    "hxp6"
+   ],
+   [
+    "hxp1",
+    "hxp7"
+   ],
+   [
+    "hxp1",
+    "hxp8"
+   ],
+   [
+    "hxp2",
+    "hxp3"
+   ],
+   [
+    "hxp2",
+    "hxp4"
+   ],
+   [
+    "hxp2",
+    "hxp5"
+   ],
+   [
+    "hxp2",
+    "hxp6"
+   ],
+   [
+    "hxp2",
+    "hxp7"
+   ],
+   [
+    "hxp2",
+    "hxp8"
+   ],
+   [
+    "hxp3",
+    "hxp4"
+   ],
+   [
+    "hxp3",
+    "hxp5"
+   ],
+   [
+    "hxp3",
+    "hxp6"
+   ],
+   [
+    "hxp3",
+    "hxp7"
+   ],
+   [
+    "hxp3",
+    "hxp8"
+   ],
+   [
+    "hxp4",
+    "hxp5"
+   ],
+   [
+    "hxp4",
+    "hxp6"
+   ],
+   [
+    "hxp4",
+    "hxp7"
+   ],
+   [
+    "hxp4",
+    "hxp8"
+   ],
+   [
+    "hxp5",
+    "hxp6"
+   ],
+   [
+    "hxp5",
+    "hxp7"
+   ],
+   [
+    "hxp5",
+    "hxp8"
+   ],
+   [
+    "hxp6",
+    "hxp7"
+   ],
+   [
+    "hxp6",
+    "hxp8"
+   ],
+   [
+    "hxp7",
+    "hxp8"
+   ],
+   {
+    "beamSpring": 2501000,
+    "beamDamp": 120,
+    "beamDeform": 90000,
+    "beamStrength": 350000
+   },
+   [
+    "hxp1",
+    "tb1r"
+   ],
+   [
+    "hxp1",
+    "f9r"
+   ],
+   [
+    "hxp1",
+    "rx8r"
+   ],
+   [
+    "hxp2",
+    "rf4r"
+   ],
+   [
+    "hxp2",
+    "rf4"
+   ],
+   [
+    "hxp2",
+    "rrf2"
+   ],
+   [
+    "hxp3",
+    "tb2r"
+   ],
+   [
+    "hxp3",
+    "rx5r"
+   ],
+   [
+    "hxp3",
+    "rx3r"
+   ],
+   [
+    "hxp4",
+    "rrf3r"
+   ],
+   [
+    "hxp4",
+    "tb2r"
+   ],
+   [
+    "hxp4",
+    "rrf2r"
+   ],
+   [
+    "hxp5",
+    "tb1l"
+   ],
+   [
+    "hxp5",
+    "f9l"
+   ],
+   [
+    "hxp5",
+    "rx8l"
+   ],
+   [
+    "hxp6",
+    "rf4l"
+   ],
+   [
+    "hxp6",
+    "rf4"
+   ],
+   [
+    "hxp6",
+    "rrf2l"
+   ],
+   [
+    "hxp7",
+    "tb2l"
+   ],
+   [
+    "hxp7",
+    "rx5l"
+   ],
+   [
+    "hxp7",
+    "rrf3l"
+   ],
+   [
+    "hxp8",
+    "rrf3l"
+   ],
+   [
+    "hxp8",
+    "tb2l"
+   ],
+   [
+    "hxp8",
+    "rrf2l"
+   ],
+   {
+    "beamPrecompression": 1
+   }
+  ],
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "hx_pack_bolide_regular",
+    [
+     "hx_pack"
+    ]
+   ]
+  ],
+  "glowMap": {
+   "hx_flow": {
+    "simpleFunction": "hxFlow",
+    "off": "hx_flow",
+    "on": "hx_flow_on",
+    "on_intense": "hx_flow_regen"
+   },
+   "hx_core": {
+    "simpleFunction": "hxCore",
+    "off": "hx_core",
+    "on": "hx_core_on",
+    "on_intense": "hx_core_hot"
+   },
+   "hx_bar1": {
+    "simpleFunction": "hxBar1",
+    "off": "hx_bar1",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar2": {
+    "simpleFunction": "hxBar2",
+    "off": "hx_bar2",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar3": {
+    "simpleFunction": "hxBar3",
+    "off": "hx_bar3",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar4": {
+    "simpleFunction": "hxBar4",
+    "off": "hx_bar4",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar5": {
+    "simpleFunction": "hxBar5",
+    "off": "hx_bar5",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   }
   }
  }
 }

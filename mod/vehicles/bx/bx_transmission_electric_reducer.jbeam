@@ -71,7 +71,7 @@
     "group": "bx_transmission"
    },
    {
-    "nodeWeight": 22.5
+    "nodeWeight": 15
    },
    [
     "tra1",
@@ -145,6 +145,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

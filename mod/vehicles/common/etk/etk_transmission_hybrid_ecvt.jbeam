@@ -106,7 +106,7 @@
     "group": "etk_transmission"
    },
    {
-    "nodeWeight": 63.0
+    "nodeWeight": 42
    },
    [
     "tra1",
@@ -182,6 +182,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

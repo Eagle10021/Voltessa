@@ -72,7 +72,7 @@
     "collision": true
    },
    {
-    "nodeWeight": 119.9
+    "nodeWeight": 100
    },
    {
     "frictionCoef": 0.5
@@ -489,6 +489,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

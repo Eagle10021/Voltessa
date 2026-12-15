@@ -1,0 +1,459 @@
+{
+ "pigeon_transmission_hybrid_battery_regular": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Regular Hybrid Battery (0.64 kWh, 9 kg)",
+   "value": 900.0
+  },
+  "slotType": "pigeon_transmission_hybrid_battery",
+  "variables": [
+   [
+    "name",
+    "type",
+    "unit",
+    "category",
+    "default",
+    "min",
+    "max",
+    "title",
+    "description"
+   ],
+   [
+    "$hybridCharge",
+    "range",
+    "%",
+    "Hybrid",
+    60,
+    0,
+    100,
+    "Starting Charge",
+    "Battery charge when the vehicle spawns",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$hybridEngineStart",
+    "range",
+    "%",
+    "Hybrid",
+    60,
+    40,
+    80,
+    "Charge Target",
+    "The engine and the motors share the work so the battery stays around this charge",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$hybridEngineSpeed",
+    "range",
+    "%",
+    "Hybrid",
+    100,
+    60,
+    160,
+    "Engine Speed Limit",
+    "Engine speed in normal driving compared to what suits this engine and weight best, flooring the pedal ignores it",
+    {
+     "stepDis": 5
+    }
+   ]
+  ],
+  "energyStorage": [
+   [
+    "type",
+    "name"
+   ],
+   [
+    "electricBattery",
+    "hybridBattery"
+   ]
+  ],
+  "hybridBattery": {
+   "energyType": "electricEnergy",
+   "batteryCapacity": 0.64,
+   "startingCapacity": "$=$hybridCharge * 0.0064"
+  },
+  "gearbox": {
+   "plugIn": false,
+   "engineStartCharge": "$hybridEngineStart",
+   "chargeTarget": "$hybridEngineStart",
+   "chargeBand": 20,
+   "quietEngineSpeed": "$hybridEngineSpeed"
+  },
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "group": "hx_pack"
+   },
+   {
+    "nodeWeight": 1.12
+   },
+   [
+    "hxp1",
+    -0.358,
+    0.477,
+    0.535
+   ],
+   [
+    "hxp2",
+    -0.358,
+    0.477,
+    0.691
+   ],
+   [
+    "hxp3",
+    -0.358,
+    0.766,
+    0.535
+   ],
+   [
+    "hxp4",
+    -0.358,
+    0.766,
+    0.691
+   ],
+   [
+    "hxp5",
+    0.378,
+    0.477,
+    0.535
+   ],
+   [
+    "hxp6",
+    0.378,
+    0.477,
+    0.691
+   ],
+   [
+    "hxp7",
+    0.378,
+    0.766,
+    0.535
+   ],
+   [
+    "hxp8",
+    0.378,
+    0.766,
+    0.691
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamPrecompression": 1,
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 4001000,
+    "beamDamp": 180,
+    "beamDeform": "FLT_MAX",
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "deformGroup": ""
+   },
+   [
+    "hxp1",
+    "hxp2"
+   ],
+   [
+    "hxp1",
+    "hxp3"
+   ],
+   [
+    "hxp1",
+    "hxp4"
+   ],
+   [
+    "hxp1",
+    "hxp5"
+   ],
+   [
+    "hxp1",
+    "hxp6"
+   ],
+   [
+    "hxp1",
+    "hxp7"
+   ],
+   [
+    "hxp1",
+    "hxp8"
+   ],
+   [
+    "hxp2",
+    "hxp3"
+   ],
+   [
+    "hxp2",
+    "hxp4"
+   ],
+   [
+    "hxp2",
+    "hxp5"
+   ],
+   [
+    "hxp2",
+    "hxp6"
+   ],
+   [
+    "hxp2",
+    "hxp7"
+   ],
+   [
+    "hxp2",
+    "hxp8"
+   ],
+   [
+    "hxp3",
+    "hxp4"
+   ],
+   [
+    "hxp3",
+    "hxp5"
+   ],
+   [
+    "hxp3",
+    "hxp6"
+   ],
+   [
+    "hxp3",
+    "hxp7"
+   ],
+   [
+    "hxp3",
+    "hxp8"
+   ],
+   [
+    "hxp4",
+    "hxp5"
+   ],
+   [
+    "hxp4",
+    "hxp6"
+   ],
+   [
+    "hxp4",
+    "hxp7"
+   ],
+   [
+    "hxp4",
+    "hxp8"
+   ],
+   [
+    "hxp5",
+    "hxp6"
+   ],
+   [
+    "hxp5",
+    "hxp7"
+   ],
+   [
+    "hxp5",
+    "hxp8"
+   ],
+   [
+    "hxp6",
+    "hxp7"
+   ],
+   [
+    "hxp6",
+    "hxp8"
+   ],
+   [
+    "hxp7",
+    "hxp8"
+   ],
+   {
+    "beamSpring": 2501000,
+    "beamDamp": 120,
+    "beamDeform": 90000,
+    "beamStrength": 350000
+   },
+   [
+    "hxp1",
+    "f11r"
+   ],
+   [
+    "hxp1",
+    "f10r"
+   ],
+   [
+    "hxp1",
+    "bd5rr"
+   ],
+   [
+    "hxp2",
+    "bd1rr"
+   ],
+   [
+    "hxp2",
+    "b8rr"
+   ],
+   [
+    "hxp2",
+    "bd5rr"
+   ],
+   [
+    "hxp3",
+    "bd6r"
+   ],
+   [
+    "hxp3",
+    "f12r"
+   ],
+   [
+    "hxp3",
+    "f11r"
+   ],
+   [
+    "hxp4",
+    "bd6r"
+   ],
+   [
+    "hxp4",
+    "bd2rr"
+   ],
+   [
+    "hxp4",
+    "f12r"
+   ],
+   [
+    "hxp5",
+    "f11l"
+   ],
+   [
+    "hxp5",
+    "f10l"
+   ],
+   [
+    "hxp5",
+    "bd5ll"
+   ],
+   [
+    "hxp6",
+    "bd1ll"
+   ],
+   [
+    "hxp6",
+    "b8ll"
+   ],
+   [
+    "hxp6",
+    "bd5ll"
+   ],
+   [
+    "hxp7",
+    "bd6l"
+   ],
+   [
+    "hxp7",
+    "f12l"
+   ],
+   [
+    "hxp7",
+    "f11l"
+   ],
+   [
+    "hxp8",
+    "bd6l"
+   ],
+   [
+    "hxp8",
+    "bd2ll"
+   ],
+   [
+    "hxp8",
+    "f12l"
+   ],
+   {
+    "beamPrecompression": 1
+   }
+  ],
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "hx_pack_pigeon_regular",
+    [
+     "hx_pack"
+    ]
+   ]
+  ],
+  "glowMap": {
+   "hx_flow": {
+    "simpleFunction": "hxFlow",
+    "off": "hx_flow",
+    "on": "hx_flow_on",
+    "on_intense": "hx_flow_regen"
+   },
+   "hx_core": {
+    "simpleFunction": "hxCore",
+    "off": "hx_core",
+    "on": "hx_core_on",
+    "on_intense": "hx_core_hot"
+   },
+   "hx_bar1": {
+    "simpleFunction": "hxBar1",
+    "off": "hx_bar1",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar2": {
+    "simpleFunction": "hxBar2",
+    "off": "hx_bar2",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar3": {
+    "simpleFunction": "hxBar3",
+    "off": "hx_bar3",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar4": {
+    "simpleFunction": "hxBar4",
+    "off": "hx_bar4",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar5": {
+    "simpleFunction": "hxBar5",
+    "off": "hx_bar5",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   }
+  }
+ }
+}

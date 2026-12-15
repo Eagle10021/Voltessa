@@ -64,7 +64,7 @@
     "group": "fullsize_transmission"
    },
    {
-    "nodeWeight": 49.88
+    "nodeWeight": 33.25
    },
    [
     "tra1",
@@ -138,6 +138,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

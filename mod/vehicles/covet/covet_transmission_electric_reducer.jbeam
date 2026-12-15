@@ -94,7 +94,7 @@
     "group": "covet_transmission"
    },
    {
-    "nodeWeight": 12.0
+    "nodeWeight": 8
    },
    [
     "tra1",
@@ -285,6 +285,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

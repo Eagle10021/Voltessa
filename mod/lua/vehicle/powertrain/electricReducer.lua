@@ -126,6 +126,25 @@ local function updateData(device, dt)
     limit = min(limit, electric.torqueForPower(device.motor, av, allowed) / max(curve, 1))
   end
   motor.torqueCoef = min(max(limit, 0.05), 1)
+  --launch mode (controller/ecvt/launch.lua): a light preload against the brakes while it winds up, then extra torque;
+  --the stock motor caps torqueCoef at 1, so the extra goes through its output torque state, which is put back afterwards
+  if device.launchHold then
+    motor.torqueCoef = min(motor.torqueCoef, 0.15)
+  end
+  local boost = device.launchBoost or 0
+  if boost > 0 then
+    if not device.launchBase then
+      device.launchBase = motor.outputTorqueState
+    end
+    device.launchApplied = device.launchBase * (1 + boost)
+    motor.outputTorqueState = device.launchApplied
+  elseif device.launchBase then
+    --damage in the meantime wins over the stored value
+    if motor.outputTorqueState == device.launchApplied then
+      motor.outputTorqueState = device.launchBase
+    end
+    device.launchBase, device.launchApplied = nil, nil
+  end
   if device.baseRegenTorque then
     motor.maxWantedRegenTorque = device.baseRegenTorque * pack.chargeDerate
   end

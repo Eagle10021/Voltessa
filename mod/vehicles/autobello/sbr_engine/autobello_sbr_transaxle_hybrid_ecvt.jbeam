@@ -270,6 +270,12 @@
     {
      "name": "ecvtNetSync"
     }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
+    }
    ]
   ],
   "hPattern": {
@@ -443,7 +449,7 @@
     "group": "autobello_sbr_transaxle"
    },
    {
-    "nodeWeight": 33.0
+    "nodeWeight": 22
    },
    [
     "tra1",

@@ -114,7 +114,7 @@
     "group": "scintilla_transaxle"
    },
    {
-    "nodeWeight": 7.5
+    "nodeWeight": 5.0
    },
    [
     "tra1r",
@@ -341,6 +341,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

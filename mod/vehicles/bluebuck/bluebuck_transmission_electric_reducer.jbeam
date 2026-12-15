@@ -80,7 +80,7 @@
     "group": "bluebuck_transmission"
    },
    {
-    "nodeWeight": 58.28
+    "nodeWeight": 38.85
    },
    [
     "tra1",
@@ -154,6 +154,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

@@ -79,7 +79,7 @@
     "nodeMaterial": "|NM_METAL"
    },
    {
-    "nodeWeight": 9.0
+    "nodeWeight": 6.0
    },
    {
     "group": "midtruck_transmission"
@@ -284,6 +284,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

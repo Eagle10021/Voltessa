@@ -149,6 +149,12 @@
     {
      "name": "ecvtNetSync"
     }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
+    }
    ]
   ],
   "singleAxisLever": {
@@ -253,7 +259,7 @@
     "group": "etki_transmission"
    },
    {
-    "nodeWeight": 45.0
+    "nodeWeight": 30
    },
    [
     "tra1",

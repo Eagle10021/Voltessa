@@ -52,7 +52,7 @@
   "citybus_wheel_F": "citybus_wheel_F_steel",
   "licenseplate_design_2_1": "none",
   "citybus_wheeldata_R": "citybus_wheeldata_R",
-  "citybus_frame": "citybus_frame",
+  "citybus_frame": "citybus_frame_hybrid",
   "citybus_fueltank": "citybus_fueltank",
   "citybus_safety": "citybus_safety",
   "citybus_axle_F": "citybus_axle_F",

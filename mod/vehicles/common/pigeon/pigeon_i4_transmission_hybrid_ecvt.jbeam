@@ -75,7 +75,7 @@
     "group": "pigeon_transmission"
    },
    {
-    "nodeWeight": 19.5
+    "nodeWeight": 13
    },
    [
     "tra1",
@@ -169,6 +169,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

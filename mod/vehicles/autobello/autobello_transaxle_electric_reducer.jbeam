@@ -143,6 +143,12 @@
     {
      "name": "ecvtNetSync"
     }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
+    }
    ]
   ],
   "hPattern": {
@@ -312,7 +318,7 @@
     "group": "transaxle"
    },
    {
-    "nodeWeight": 10.5
+    "nodeWeight": 7
    },
    [
     "tra1",
@@ -327,7 +333,7 @@
     "collision": false
    },
    {
-    "nodeWeight": 9.0
+    "nodeWeight": 6
    },
    [
     "tra2r",

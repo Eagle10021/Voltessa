@@ -99,7 +99,7 @@
     "group": "covet_transaxle"
    },
    {
-    "nodeWeight": 17.41
+    "nodeWeight": 13.0
    },
    [
     "tra1",
@@ -429,6 +429,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

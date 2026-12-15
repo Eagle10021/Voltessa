@@ -111,7 +111,7 @@
     "group": "bolide_transmission"
    },
    {
-    "nodeWeight": 18.0
+    "nodeWeight": 12
    },
    [
     "tra1r",
@@ -274,6 +274,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

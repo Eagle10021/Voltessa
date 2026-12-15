@@ -111,7 +111,7 @@
     "nodeMaterial": "|NM_METAL"
    },
    {
-    "nodeWeight": 52.5
+    "nodeWeight": 35
    },
    {
     "group": "hopper_transmission"
@@ -191,6 +191,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

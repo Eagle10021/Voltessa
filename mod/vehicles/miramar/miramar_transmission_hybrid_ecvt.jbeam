@@ -88,7 +88,7 @@
     "group": "miramar_transmission"
    },
    {
-    "nodeWeight": 24.0
+    "nodeWeight": 16
    },
    [
     "tra1",
@@ -165,6 +165,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

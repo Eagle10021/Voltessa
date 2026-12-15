@@ -87,7 +87,7 @@
     "group": "moonhawk_transmission"
    },
    {
-    "nodeWeight": 49.5
+    "nodeWeight": 33
    },
    [
     "tra1",
@@ -164,6 +164,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

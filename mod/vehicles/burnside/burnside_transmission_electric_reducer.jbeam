@@ -64,7 +64,7 @@
     "group": "burnside_transmission"
    },
    {
-    "nodeWeight": 61.18
+    "nodeWeight": 40.784
    },
    [
     "tra1",
@@ -138,6 +138,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

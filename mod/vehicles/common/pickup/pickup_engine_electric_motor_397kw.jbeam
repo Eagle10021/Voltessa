@@ -168,8 +168,8 @@
    "friction": 2,
    "dynamicFriction": 0.0003,
    "electricalEfficiency": 1,
-   "maxRegenPower": 238,
-   "maxRegenTorque": 380.2,
+   "maxRegenPower": 357,
+   "maxRegenTorque": 622.2,
    "energyStorage": "mainBattery",
    "uiName": "Electric Motor",
    "soundConfig": "soundConfigMotor",
@@ -197,7 +197,7 @@
    ],
    "automaticModes": "PRND",
    "topSpeedLimitReverse": 12,
-   "onePedalRegenCoef": 0.85,
+   "onePedalRegenCoef": 0.519,
    "defaultRegenStrength": 1
   },
   "nodes": [

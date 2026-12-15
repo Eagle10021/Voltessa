@@ -81,7 +81,7 @@
     "nodeMaterial": "|NM_METAL"
    },
    {
-    "nodeWeight": 20.92
+    "nodeWeight": 15
    },
    {
     "group": "pickup_transmission"
@@ -93,7 +93,7 @@
     0.46
    ],
    {
-    "nodeWeight": 13.95
+    "nodeWeight": 10
    },
    [
     "traCol1r",
@@ -114,7 +114,7 @@
     0.42
    ],
    {
-    "nodeWeight": 20.92
+    "nodeWeight": 15
    },
    [
     "traCol2r",
@@ -461,6 +461,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

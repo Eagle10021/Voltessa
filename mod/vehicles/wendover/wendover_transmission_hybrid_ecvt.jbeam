@@ -131,7 +131,7 @@
     "group": "wendover_transmission"
    },
    {
-    "nodeWeight": 21.0
+    "nodeWeight": 14
    },
    [
     "tra1r",
@@ -294,6 +294,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

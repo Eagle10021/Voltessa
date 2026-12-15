@@ -123,7 +123,7 @@
   "van_windshield": "van_windshield",
   "wheel_F_6": "offroadwheel_02a_17x9_F",
   "wheel_R_6": "offroadwheel_02a_17x9_R",
-  "van_transmission_hybrid_battery": "van_transmission_hybrid_battery_plugin"
+  "van_transmission_hybrid_battery": "van_transmission_hybrid_battery_plugin_offroad"
  },
  "vars": {
   "$headlightPitchComp": 0.3,

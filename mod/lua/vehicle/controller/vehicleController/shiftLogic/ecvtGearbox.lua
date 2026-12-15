@@ -125,7 +125,7 @@ local function isActive(value)
   return value == true or (type(value) == "number" and value > 0)
 end
 
---the first part of the brake pedal is electric, the pads only take what MG2 can not
+--the brake pedal is electric first and stays so up to a full stop, harder braking asks MG2 for more; the pads only take what MG2 can not
 local function blendBrakes(dt)
   local values = electrics.values
   if gearbox.netRegen then
@@ -136,7 +136,7 @@ local function blendBrakes(dt)
   end
   local request = 0
   local demand = M.brake > 0 and frictionTorque(M.brake) or 0
-  local allowed = M.throttle <= 0 and M.brake < 0.9 and not isActive(values.escActive) and not isActive(values.abs) and not isActive(values.absActive) and (values.parkingbrake or 0) < 0.1
+  local allowed = M.throttle <= 0 and not isActive(values.escActive) and not isActive(values.abs) and not isActive(values.absActive) and (values.parkingbrake or 0) < 0.1
   if demand > 0 and allowed then
     request = min(demand / max(gearbox.finalRatio or 1, 0.1), gearbox.regenCapacity)
   end

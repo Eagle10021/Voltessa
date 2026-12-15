@@ -128,7 +128,7 @@
     "group": "vivace_transmission"
    },
    {
-    "nodeWeight": 13.5
+    "nodeWeight": 9
    },
    [
     "tra1r",
@@ -416,6 +416,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

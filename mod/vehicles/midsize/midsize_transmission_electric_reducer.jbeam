@@ -82,7 +82,7 @@
     "group": "midsize_transmission"
    },
    {
-    "nodeWeight": 17.28
+    "nodeWeight": 12
    },
    [
     "tra1r",
@@ -264,6 +264,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

@@ -111,7 +111,7 @@
     "nodeMaterial": "|NM_METAL"
    },
    {
-    "nodeWeight": 56.4
+    "nodeWeight": 37.6
    },
    {
     "group": "van_transmission"
@@ -191,6 +191,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

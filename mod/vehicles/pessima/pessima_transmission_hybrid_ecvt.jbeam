@@ -213,6 +213,12 @@
     {
      "name": "ecvtNetSync"
     }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
+    }
    ]
   ],
   "singleAxisLever": {
@@ -317,7 +323,7 @@
     "group": "pessima_transmission"
    },
    {
-    "nodeWeight": 17.4
+    "nodeWeight": 12
    },
    [
     "tra1r",

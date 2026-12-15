@@ -57,7 +57,7 @@
   "citybus_body": "citybus_body",
   "licenseplate_design_2_1": "none",
   "citybus_wheeldata_R": "citybus_wheeldata_R",
-  "citybus_frame": "citybus_frame",
+  "citybus_frame": "citybus_frame_hybrid",
   "citybus_fueltank": "citybus_fueltank",
   "citybus_safety": "citybus_safety",
   "citybus_adcarrier_R": "citybus_adcarrier_R",

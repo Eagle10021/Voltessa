@@ -111,7 +111,7 @@
     "group": "sbr_transaxle"
    },
    {
-    "nodeWeight": 45.0
+    "nodeWeight": 30
    },
    [
     "tra1",
@@ -188,6 +188,12 @@
     "ecvt/netSync",
     {
      "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
     }
    ]
   ],

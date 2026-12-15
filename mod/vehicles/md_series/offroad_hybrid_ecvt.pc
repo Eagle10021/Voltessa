@@ -135,7 +135,7 @@
   "soundscape_horn": "soundscape_horn_126",
   "wheel_F_5_old": "wheel_F_5_old",
   "wheel_R_5_old": "wheel_R_5_old",
-  "md_series_transmission_hybrid_battery": "md_series_transmission_hybrid_battery_regular"
+  "md_series_transmission_hybrid_battery": "md_series_transmission_hybrid_battery_regular_offroad"
  },
  "vars": {
   "$headlightPitchComp": 0.1,
