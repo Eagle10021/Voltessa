@@ -1,0 +1,158 @@
+{
+ "moonhawk_transmission_electric_reducer_250kmh": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Single-Speed Reduction (electric motor only), 250 km/h",
+   "value": 900
+  },
+  "slotType": "moonhawk_transmission",
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "electricReducer",
+    "gearbox",
+    "mainEngine",
+    1
+   ]
+  ],
+  "gearbox": {
+   "uiName": "Reduction Gear",
+   "topSpeed": 69.5,
+   "friction": 1.65,
+   "dynamicFriction": 0.00167,
+   "torqueLossCoef": 0.015
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "moonhawk_transmission",
+    [
+     "moonhawk_engine",
+     "moonhawk_transmission"
+    ]
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "group": "moonhawk_transmission"
+   },
+   {
+    "nodeWeight": 33
+   },
+   [
+    "tra1",
+    0.0,
+    -0.38,
+    0.32
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 20001000,
+    "beamDamp": 400
+   },
+   {
+    "beamDeform": 205000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tra1",
+    "e1r"
+   ],
+   [
+    "tra1",
+    "e3r"
+   ],
+   [
+    "tra1",
+    "e1l"
+   ],
+   [
+    "tra1",
+    "e3l"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "sound/AVAS",
+    {
+     "name": "AVAS"
+    }
+   ],
+   [
+    "ecvt/slipControl",
+    {
+     "name": "slipControl"
+    }
+   ],
+   [
+    "ecvt/netSync",
+    {
+     "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
+    }
+   ]
+  ],
+  "AVAS": {
+   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "warningMaxSpeed": 7,
+   "warningVolume": 0.3
+  },
+  "triangles": []
+ }
+}

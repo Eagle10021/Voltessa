@@ -1,0 +1,165 @@
+{
+ "miramar_transmission_electric_reducer_230kmh": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Single-Speed Reduction (electric motor only), 230 km/h",
+   "value": 900
+  },
+  "slotType": "miramar_transmission",
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "electricReducer",
+    "gearbox",
+    "mainEngine",
+    1
+   ]
+  ],
+  "gearbox": {
+   "uiName": "Reduction Gear",
+   "topSpeed": 64.0,
+   "friction": 0.84,
+   "dynamicFriction": 0.00084,
+   "torqueLossCoef": 0.015
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "miramar_transmission",
+    [
+     "miramar_engine",
+     "miramar_transmission"
+    ]
+   ],
+   [
+    "miramar_transmission_auto",
+    [
+     "miramar_engine",
+     "miramar_transmission"
+    ]
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "group": "miramar_transmission"
+   },
+   {
+    "nodeWeight": 16
+   },
+   [
+    "tra1",
+    0.0,
+    -0.1,
+    0.31
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 15001000,
+    "beamDamp": 400
+   },
+   {
+    "beamDeform": 175000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tra1",
+    "e1r"
+   ],
+   [
+    "tra1",
+    "e3r"
+   ],
+   [
+    "tra1",
+    "e1l"
+   ],
+   [
+    "tra1",
+    "e3l"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "sound/AVAS",
+    {
+     "name": "AVAS"
+    }
+   ],
+   [
+    "ecvt/slipControl",
+    {
+     "name": "slipControl"
+    }
+   ],
+   [
+    "ecvt/netSync",
+    {
+     "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
+    }
+   ]
+  ],
+  "AVAS": {
+   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "warningMaxSpeed": 7,
+   "warningVolume": 0.3
+  },
+  "triangles": []
+ }
+}

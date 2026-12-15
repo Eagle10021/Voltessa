@@ -1,0 +1,360 @@
+{
+ "wendover_seats_R_battery_pack": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Battery Pack (65 kWh)",
+   "value": 9750
+  },
+  "slotType": "wendover_seats_R",
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "wendover_fuelcell",
+    [
+     "wendover_body"
+    ],
+    [],
+    {
+     "pos": {
+      "x": 0.15,
+      "y": 0.0,
+      "z": 0.0
+     }
+    }
+   ]
+  ],
+  "energyStorage": [
+   [
+    "type",
+    "name"
+   ],
+   [
+    "electricBattery",
+    "mainBattery"
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "frictionCoef": 1
+   },
+   {
+    "collision": true
+   },
+   {
+    "selfCollision": true
+   },
+   {
+    "group": ""
+   },
+   {
+    "nodeWeight": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_PLASTIC"
+   },
+   [
+    "ft1",
+    -0.21,
+    0.83,
+    0.53,
+    {
+     "nodeWeight": 53.31
+    }
+   ],
+   [
+    "ft1l",
+    -0.01,
+    0.83,
+    0.57,
+    {
+     "nodeWeight": 53.31
+    }
+   ],
+   [
+    "ft1r",
+    -0.41,
+    0.83,
+    0.53,
+    {
+     "nodeWeight": 53.31
+    }
+   ],
+   [
+    "ft2l",
+    -0.01,
+    0.7,
+    0.57,
+    {
+     "nodeWeight": 53.31
+    }
+   ],
+   [
+    "ft2r",
+    -0.41,
+    0.7,
+    0.49,
+    {
+     "selfCollision": false,
+     "nodeWeight": 53.31
+    }
+   ],
+   {
+    "selfCollision": false
+   },
+   [
+    "ft3",
+    -0.21,
+    0.56,
+    0.49,
+    {
+     "nodeWeight": 53.31
+    }
+   ],
+   [
+    "ft3l",
+    -0.01,
+    0.56,
+    0.57,
+    {
+     "nodeWeight": 53.31
+    }
+   ],
+   [
+    "ft3r",
+    -0.41,
+    0.56,
+    0.52,
+    {
+     "nodeWeight": 53.31
+    }
+   ]
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1,
+    "beamShortBound": 1
+   },
+   {
+    "beamSpring": 240600,
+    "beamDamp": 100
+   },
+   {
+    "beamDeform": 3620,
+    "beamStrength": 31600
+   },
+   {
+    "disableMeshBreaking": true,
+    "disableTriangleBreaking": true
+   },
+   {
+    "deformLimitExpansion": ""
+   },
+   [
+    "ft1",
+    "f3r"
+   ],
+   [
+    "ft1",
+    "f4l"
+   ],
+   [
+    "ft1",
+    "f4r"
+   ],
+   {
+    "breakGroupType": 1
+   },
+   {
+    "breakGroup": "fueltank1"
+   },
+   [
+    "ft1l",
+    "f3r"
+   ],
+   [
+    "ft1l",
+    "f4l"
+   ],
+   [
+    "ft1l",
+    "f4r"
+   ],
+   [
+    "ft1r",
+    "f3r"
+   ],
+   [
+    "ft1r",
+    "f4l"
+   ],
+   [
+    "ft1r",
+    "f4r"
+   ],
+   [
+    "ft2l",
+    "f3r"
+   ],
+   [
+    "ft2l",
+    "f4l"
+   ],
+   [
+    "ft2l",
+    "f4r"
+   ],
+   [
+    "ft2r",
+    "f3r"
+   ],
+   [
+    "ft2r",
+    "f4l"
+   ],
+   [
+    "ft2r",
+    "f4r"
+   ],
+   [
+    "ft3",
+    "f3r"
+   ],
+   [
+    "ft3",
+    "f4l"
+   ],
+   [
+    "ft3",
+    "f4r"
+   ],
+   [
+    "ft3l",
+    "f3r"
+   ],
+   [
+    "ft3l",
+    "f4l"
+   ],
+   [
+    "ft3l",
+    "f4r"
+   ],
+   [
+    "ft3r",
+    "f3r"
+   ],
+   [
+    "ft3r",
+    "f4l"
+   ],
+   [
+    "ft3r",
+    "f4r"
+   ],
+   {
+    "breakGroupType": 0
+   },
+   {
+    "beamSpring": 100,
+    "beamDamp": 20
+   },
+   {
+    "beamDeform": 120,
+    "beamStrength": 160
+   },
+   {
+    "optional": true
+   },
+   [
+    "f8l",
+    "f9r",
+    {
+     "name": "fuelTank1",
+     "containerBeam": "fuelTank1"
+    }
+   ],
+   [
+    "f8r",
+    "f9l"
+   ],
+   [
+    "f9l",
+    "f9r"
+   ],
+   [
+    "f8r",
+    "f8l"
+   ],
+   [
+    "f8l",
+    "f9l"
+   ],
+   [
+    "f9r",
+    "f8r"
+   ],
+   {
+    "optional": false
+   },
+   {
+    "deformLimitExpansion": 1.1
+   },
+   {
+    "breakGroup": ""
+   },
+   {
+    "disableMeshBreaking": false,
+    "disableTriangleBreaking": false
+   }
+  ],
+  "variables": [
+   [
+    "name",
+    "type",
+    "unit",
+    "category",
+    "default",
+    "min",
+    "max",
+    "title",
+    "description"
+   ],
+   [
+    "$charge",
+    "range",
+    "kWh",
+    "Chassis",
+    58.5,
+    0,
+    65,
+    "Battery Charge",
+    "Initial battery charge",
+    {
+     "stepDis": 1
+    }
+   ]
+  ],
+  "mainBattery": {
+   "energyType": "electricEnergy",
+   "batteryCapacity": 65,
+   "startingCapacity": "$charge",
+   "breakTriggerBeam": "fuelTank1"
+  }
+ }
+}

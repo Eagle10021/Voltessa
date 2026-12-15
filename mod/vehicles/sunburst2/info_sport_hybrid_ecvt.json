@@ -1,0 +1,30 @@
+{
+ "BoundingBox": [
+  [
+   -0.577,
+   -1.887,
+   -0.227
+  ],
+  [
+   1.223,
+   2.631,
+   1.226
+  ]
+ ],
+ "Body Style": "Sedan",
+ "Config Type": "Race",
+ "Drivetrain": "AWD",
+ "Weight": 1301,
+ "Fuel Type": "Gasoline",
+ "Induction Type": "Turbo",
+ "Power": 671,
+ "PowerPeakRPM": 7450,
+ "Torque": 637,
+ "TorquePeakRPM": "5750 - 7650",
+ "Configuration": "Sport H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 124000,
+ "Population": 3000
+}

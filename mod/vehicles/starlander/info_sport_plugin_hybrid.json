@@ -1,0 +1,37 @@
+{
+ "BoundingBox": [
+  [
+   -0.8979,
+   -1.78,
+   -0.501
+  ],
+  [
+   1.6504,
+   3.003,
+   1.493
+  ]
+ ],
+ "Body Style": "SUV",
+ "Config Type": "Custom",
+ "Drivetrain": "AWD",
+ "Weight": 2860,
+ "Years": {
+  "max": 2002,
+  "min": 1998
+ },
+ "defaultPaintName1": "Army Green",
+ "defaultPaintName2": "Satin Gray",
+ "defaultPaintName3": "Oxide Red",
+ "Fuel Type": "Diesel",
+ "Induction Type": "Turbo + N2O",
+ "Power": 838,
+ "PowerPeakRPM": 3400,
+ "Torque": 1790,
+ "TorquePeakRPM": 3000,
+ "Configuration": "Sport PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 121500,
+ "Population": 3000
+}

@@ -1,0 +1,33 @@
+{
+ "BoundingBox": [
+  [
+   -0.7272,
+   -1.919,
+   -0.2478
+  ],
+  [
+   1.529,
+   3.194,
+   1.514
+  ]
+ ],
+ "Config Type": "Race",
+ "Drivetrain": "FWD",
+ "Weight": 1696,
+ "Years": {
+  "max": 2007,
+  "min": 2003
+ },
+ "Fuel Type": "Gasoline",
+ "Induction Type": "SC",
+ "Power": 406,
+ "PowerPeakRPM": "4750 - 5300",
+ "Torque": 619,
+ "TorquePeakRPM": "3650 - 4750",
+ "Configuration": "Sport H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 119000,
+ "Population": 3000
+}

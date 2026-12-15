@@ -1,0 +1,34 @@
+{
+ "BoundingBox": [
+  [
+   -0.64,
+   -1.95,
+   -0.222
+  ],
+  [
+   1.28,
+   2.73,
+   1.165
+  ]
+ ],
+ "Config Type": "Race",
+ "Drivetrain": "RWD",
+ "Weight": 1521,
+ "Years": {
+  "max": 1989,
+  "min": 1987
+ },
+ "defaultPaintName1": "White",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "Turbo",
+ "Power": 488,
+ "PowerPeakRPM": "6150 - 6950",
+ "Torque": 603,
+ "TorquePeakRPM": "4750 - 5500",
+ "Configuration": "Sport PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 164500,
+ "Population": 3000
+}

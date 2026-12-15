@@ -1,0 +1,29 @@
+{
+ "BoundingBox": [
+  [
+   -0.73,
+   -2.12,
+   -0.17
+  ],
+  [
+   1.39,
+   2.33,
+   1.21
+  ]
+ ],
+ "Config Type": "Race",
+ "Drivetrain": "AWD",
+ "Weight": 1616,
+ "Fuel Type": "Gasoline",
+ "Induction Type": "Turbo",
+ "Power": 536,
+ "PowerPeakRPM": "6050 - 6900",
+ "Torque": 670,
+ "TorquePeakRPM": "2600 - 5300",
+ "Configuration": "Sport H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 99000,
+ "Population": 3000
+}

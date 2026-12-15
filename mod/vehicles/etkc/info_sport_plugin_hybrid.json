@@ -1,0 +1,29 @@
+{
+ "BoundingBox": [
+  [
+   -0.73,
+   -2.12,
+   -0.17
+  ],
+  [
+   1.39,
+   2.33,
+   1.21
+  ]
+ ],
+ "Config Type": "Race",
+ "Drivetrain": "AWD",
+ "Weight": 1616,
+ "Fuel Type": "Gasoline",
+ "Induction Type": "Turbo",
+ "Power": 620,
+ "PowerPeakRPM": "6050 - 6900",
+ "Torque": 775,
+ "TorquePeakRPM": "2600 - 5300",
+ "Configuration": "Sport PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 101500,
+ "Population": 3000
+}

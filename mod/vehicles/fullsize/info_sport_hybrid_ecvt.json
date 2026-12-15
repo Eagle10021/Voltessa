@@ -1,0 +1,33 @@
+{
+ "BoundingBox": [
+  [
+   -0.29,
+   -2.03,
+   -0.228
+  ],
+  [
+   1.93,
+   3.32,
+   1.245
+  ]
+ ],
+ "Body Style": "Sedan",
+ "Config Type": "Race",
+ "Drivetrain": "RWD",
+ "Weight": 1836,
+ "defaultPaintName1": "Sea Blue",
+ "defaultPaintName2": "Sea Blue",
+ "defaultPaintName3": "Carbon Gray",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "SC",
+ "Power": 516,
+ "PowerPeakRPM": "4200 - 4950",
+ "Torque": 940,
+ "TorquePeakRPM": "2950 - 3650",
+ "Configuration": "Sport H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 169000,
+ "Population": 3000
+}

@@ -1,0 +1,30 @@
+{
+ "BoundingBox": [
+  [
+   -0.865,
+   -2.253,
+   -0.223
+  ],
+  [
+   1.265,
+   2.937,
+   1.252
+  ]
+ ],
+ "Config Type": "Race",
+ "Drivetrain": "RWD",
+ "Weight": 2021,
+ "defaultPaintName1": "super_blue",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "SC",
+ "Power": 699,
+ "PowerPeakRPM": "4850 - 5550",
+ "Torque": 1038,
+ "TorquePeakRPM": "3900 - 4850",
+ "Configuration": "Sport H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 106400,
+ "Population": 3000
+}

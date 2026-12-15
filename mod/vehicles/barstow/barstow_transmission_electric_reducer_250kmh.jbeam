@@ -1,0 +1,250 @@
+{
+ "barstow_transmission_electric_reducer_250kmh": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Single-Speed Reduction (electric motor only), 250 km/h",
+   "value": 900
+  },
+  "slotType": "barstow_transmission",
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "electricReducer",
+    "gearbox",
+    "mainEngine",
+    1
+   ]
+  ],
+  "gearbox": {
+   "uiName": "Reduction Gear",
+   "topSpeed": 69.5,
+   "friction": 1.52,
+   "dynamicFriction": 0.00153,
+   "torqueLossCoef": 0.015
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "barstow_transmission",
+    [
+     "barstow_engine",
+     "barstow_transmission"
+    ]
+   ],
+   [
+    "barstow_shifterbase_A",
+    [
+     "barstow_body",
+     "barstow_floor"
+    ]
+   ]
+  ],
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "propAnimation/singleAxisLever",
+    {
+     "name": "singleAxisLever"
+    }
+   ],
+   [
+    "sound/AVAS",
+    {
+     "name": "AVAS"
+    }
+   ],
+   [
+    "ecvt/slipControl",
+    {
+     "name": "slipControl"
+    }
+   ],
+   [
+    "ecvt/netSync",
+    {
+     "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
+    }
+   ]
+  ],
+  "singleAxisLever": {
+   "gearCoordinates": [
+    [
+     "gearIndex",
+     "value"
+    ],
+    [
+     1,
+     0.0
+    ],
+    [
+     2,
+     0.2
+    ],
+    [
+     3,
+     0.4
+    ],
+    [
+     4,
+     0.6
+    ],
+    [
+     5,
+     0.8
+    ],
+    [
+     6,
+     1
+    ]
+   ],
+   "shiftSoundNode:": [
+    "int_shft"
+   ],
+   "shiftSoundEventSingleAxisLever": "event:>Vehicle>Interior>Gearshift>automatic_04",
+   "shiftSoundVolumeSingleAxisLever": 0.5
+  },
+  "props": [
+   [
+    "func",
+    "mesh",
+    "idRef:",
+    "idX:",
+    "idY:",
+    "baseRotation",
+    "rotation",
+    "translation",
+    "min",
+    "max",
+    "offset",
+    "multiplier"
+   ],
+   [
+    "gearModeIndex",
+    "barstow_shifter_A",
+    "b2r",
+    "b2l",
+    "b3r",
+    {
+     "x": 90,
+     "y": 0,
+     "z": 0
+    },
+    {
+     "x": -35,
+     "y": 0,
+     "z": 0
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "group": "barstow_transmission"
+   },
+   {
+    "nodeWeight": 40
+   },
+   [
+    "tra1",
+    0.0,
+    -0.36,
+    0.29
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 20001000,
+    "beamDamp": 500
+   },
+   {
+    "beamDeform": 212500,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tra1",
+    "e1r"
+   ],
+   [
+    "tra1",
+    "e3r"
+   ],
+   [
+    "tra1",
+    "e1l"
+   ],
+   [
+    "tra1",
+    "e3l"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "AVAS": {
+   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "warningMaxSpeed": 7,
+   "warningVolume": 0.3
+  },
+  "triangles": []
+ }
+}

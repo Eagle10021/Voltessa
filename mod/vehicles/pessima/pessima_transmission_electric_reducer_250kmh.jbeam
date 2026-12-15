@@ -1,0 +1,440 @@
+{
+ "pessima_transmission_electric_reducer_250kmh": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Single-Speed Reduction (electric motor only), 250 km/h",
+   "value": 900
+  },
+  "slotType": "pessima_transmission",
+  "slots2": [
+   [
+    "name",
+    "allowTypes",
+    "denyTypes",
+    "default",
+    "description"
+   ],
+   [
+    "pessima_transfer_case",
+    [
+     "pessima_transfer_case"
+    ],
+    [],
+    "pessima_transfer_case_FWD",
+    "Transfer Case"
+   ],
+   [
+    "pessima_differential_F",
+    [
+     "pessima_differential_F"
+    ],
+    [],
+    "pessima_differential_F",
+    "Front Differential"
+   ]
+  ],
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "electricReducer",
+    "gearbox",
+    "mainEngine",
+    1
+   ]
+  ],
+  "gearbox": {
+   "uiName": "Reduction Gear",
+   "topSpeed": 69.5,
+   "friction": 1.2,
+   "dynamicFriction": 0.00125,
+   "torqueLossCoef": 0.015
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "pessima_transmission",
+    [
+     "pessima_engine",
+     "pessima_transmission"
+    ]
+   ],
+   [
+    "pessima_shifterbase_A",
+    [
+     "pessima_body"
+    ]
+   ],
+   [
+    "pessima_gearindicator_A",
+    [
+     "pessima_dash"
+    ]
+   ]
+  ],
+  "glowMap": {
+   "auto_P": {
+    "simpleFunction": "auto_p",
+    "off": "pessima_gauges",
+    "on": "pessima_gauges_on"
+   },
+   "auto_R": {
+    "simpleFunction": "auto_r",
+    "off": "pessima_gauges",
+    "on": "pessima_gauges_on"
+   },
+   "auto_N": {
+    "simpleFunction": "auto_n",
+    "off": "pessima_gauges",
+    "on": "pessima_gauges_on"
+   },
+   "auto_D": {
+    "simpleFunction": "auto_d",
+    "off": "pessima_gauges",
+    "on": "pessima_gauges_on"
+   },
+   "auto_2": {
+    "simpleFunction": "auto_2",
+    "off": "pessima_gauges",
+    "on": "pessima_gauges_on"
+   },
+   "auto_1": {
+    "simpleFunction": "auto_1",
+    "off": "pessima_gauges",
+    "on": "pessima_gauges_on"
+   }
+  },
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "propAnimation/singleAxisLever",
+    {
+     "name": "singleAxisLever"
+    }
+   ],
+   [
+    "sound/AVAS",
+    {
+     "name": "AVAS"
+    }
+   ],
+   [
+    "ecvt/slipControl",
+    {
+     "name": "slipControl"
+    }
+   ],
+   [
+    "ecvt/netSync",
+    {
+     "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
+    }
+   ]
+  ],
+  "singleAxisLever": {
+   "gearCoordinates": [
+    [
+     "gearIndex",
+     "value"
+    ],
+    [
+     1,
+     0.0
+    ],
+    [
+     2,
+     0.2
+    ],
+    [
+     3,
+     0.38
+    ],
+    [
+     4,
+     0.55
+    ],
+    [
+     5,
+     0.7
+    ],
+    [
+     6,
+     0.9
+    ]
+   ],
+   "shiftSoundNode:": [
+    "int_shft"
+   ],
+   "shiftSoundEventSingleAxisLever": "event:>Vehicle>Interior>Gearshift>automatic_02",
+   "shiftSoundVolumeSingleAxisLever": 0.5
+  },
+  "props": [
+   [
+    "func",
+    "mesh",
+    "idRef:",
+    "idX:",
+    "idY:",
+    "baseRotation",
+    "rotation",
+    "translation",
+    "min",
+    "max",
+    "offset",
+    "multiplier"
+   ],
+   [
+    "gearModeIndex",
+    "pessima_shifter_A",
+    "f7r",
+    "f7l",
+    "f8r",
+    {
+     "x": 85,
+     "y": 0,
+     "z": 0
+    },
+    {
+     "x": 1,
+     "y": 0,
+     "z": 0
+    },
+    {
+     "x": 0,
+     "y": 0.2,
+     "z": 0.0
+    },
+    0,
+    1,
+    0,
+    1
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "group": "pessima_transmission"
+   },
+   {
+    "nodeWeight": 12
+   },
+   [
+    "tra1r",
+    -0.29,
+    -1.29,
+    0.31,
+    {
+     "group": [
+      "pessima_transmission",
+      "pessima_halfshaft_FR"
+     ]
+    }
+   ],
+   [
+    "tra1l",
+    0.29,
+    -1.29,
+    0.31,
+    {
+     "group": [
+      "pessima_transmission",
+      "pessima_halfshaft_FL"
+     ]
+    }
+   ],
+   {
+    "group": [
+     "pessima_halfshaft_FR",
+     "pessima_halfshaft_FL"
+    ]
+   },
+   [
+    "ta1",
+    0,
+    -1.29,
+    0.31
+   ],
+   {
+    "group": ""
+   },
+   [
+    "em1l",
+    0.275,
+    -1.5,
+    0.55,
+    {
+     "nodeWeight": 3
+    }
+   ]
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 15001000,
+    "beamDamp": 400
+   },
+   {
+    "beamDeform": 175000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tra1l",
+    "e2r"
+   ],
+   [
+    "tra1l",
+    "e4r"
+   ],
+   [
+    "tra1l",
+    "e2l"
+   ],
+   [
+    "tra1l",
+    "e4l"
+   ],
+   [
+    "tra1r",
+    "e1r"
+   ],
+   [
+    "tra1r",
+    "e3r"
+   ],
+   [
+    "tra1r",
+    "e1l"
+   ],
+   [
+    "tra1r",
+    "e3l"
+   ],
+   [
+    "tra1r",
+    "tra1l"
+   ],
+   [
+    "ta1",
+    "e1l"
+   ],
+   [
+    "ta1",
+    "e2l"
+   ],
+   [
+    "ta1",
+    "e4l"
+   ],
+   [
+    "ta1",
+    "e3l"
+   ],
+   [
+    "ta1",
+    "tra1l"
+   ],
+   [
+    "ta1",
+    "tra1r"
+   ],
+   {
+    "beamSpring": 4400000,
+    "beamDamp": 150
+   },
+   {
+    "beamDeform": 90000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "em1l",
+    "e3l"
+   ],
+   [
+    "em1l",
+    "e3r"
+   ],
+   [
+    "em1l",
+    "e4l"
+   ],
+   [
+    "em1l",
+    "e4r"
+   ],
+   [
+    "em1l",
+    "e1r"
+   ],
+   [
+    "em1l",
+    "e1l"
+   ],
+   [
+    "em1l",
+    "e2l"
+   ],
+   [
+    "em1l",
+    "e2r"
+   ],
+   [
+    "em1l",
+    "tra1l"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "AVAS": {
+   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "warningMaxSpeed": 7,
+   "warningVolume": 0.3
+  },
+  "triangles": []
+ }
+}

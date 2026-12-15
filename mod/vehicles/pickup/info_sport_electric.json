@@ -1,0 +1,31 @@
+{
+ "BoundingBox": [
+  [
+   -0.6,
+   -1.42,
+   -0.2779
+  ],
+  [
+   1.7,
+   3.55,
+   1.41
+  ]
+ ],
+ "Body Style": "Pickup",
+ "Config Type": "Race",
+ "Drivetrain": "AWD",
+ "Weight": 2971,
+ "Years": {
+  "max": 2003,
+  "min": 1998
+ },
+ "Configuration": "Sport EV (Electric)",
+ "Description": "Full electric conversion: 462 kW motor, single-speed gear and a 110 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 628,
+ "Torque": 616,
+ "Value": 177000,
+ "Population": 2000
+}

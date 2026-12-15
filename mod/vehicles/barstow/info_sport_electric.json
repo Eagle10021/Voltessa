@@ -1,0 +1,29 @@
+{
+ "BoundingBox": [
+  [
+   -0.65,
+   -2.32,
+   -0.265
+  ],
+  [
+   1.27,
+   2.565,
+   1.13
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "RWD",
+ "Weight": 2021,
+ "defaultPaintName1": "White",
+ "defaultPaintName2": "Matte Black",
+ "defaultPaintName3": "Chrome",
+ "Configuration": "Sport EV (Electric)",
+ "Description": "Full electric conversion: 286 kW motor, single-speed gear and a 60 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 389,
+ "Torque": 616,
+ "Value": 79000,
+ "Population": 2000
+}

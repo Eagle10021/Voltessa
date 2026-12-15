@@ -1,0 +1,26 @@
+{
+ "BoundingBox": [
+  [
+   -0.69,
+   -2.08,
+   -0.12
+  ],
+  [
+   1.33,
+   2.76,
+   1.22
+  ]
+ ],
+ "Config Type": "Race",
+ "Drivetrain": "FWD",
+ "Weight": 1348,
+ "Configuration": "Sport EV (Electric)",
+ "Description": "Full electric conversion: 244 kW motor, single-speed gear and a 45 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 331,
+ "Torque": 400,
+ "Value": 211500,
+ "Population": 2000
+}

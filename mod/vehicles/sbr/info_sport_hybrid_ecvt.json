@@ -1,0 +1,29 @@
+{
+ "BoundingBox": [
+  [
+   -0.67,
+   -1.11,
+   -0.187
+  ],
+  [
+   1.33,
+   3.1073,
+   1.07
+  ]
+ ],
+ "Config Type": "Race",
+ "Drivetrain": "RWD",
+ "Weight": 1456,
+ "Fuel Type": "Gasoline",
+ "Induction Type": "Turbo",
+ "Power": 550,
+ "PowerPeakRPM": "6300 - 7300",
+ "Torque": 636,
+ "TorquePeakRPM": "4800 - 6150",
+ "Configuration": "Sport H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 199000,
+ "Population": 3000
+}

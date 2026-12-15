@@ -1,0 +1,795 @@
+{
+ "scintilla_engine_electric_motor_601kw": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Electric Motor (601 kW)",
+   "value": 21000.0
+  },
+  "slotType": "scintilla_engine",
+  "slots2": [
+   [
+    "name",
+    "allowTypes",
+    "denyTypes",
+    "default",
+    "description"
+   ],
+   [
+    "scintilla_transaxle",
+    [
+     "scintilla_transaxle"
+    ],
+    [],
+    "scintilla_transaxle_7DCT",
+    "Transaxle"
+   ],
+   [
+    "scintilla_enginemounts",
+    [
+     "scintilla_enginemounts"
+    ],
+    [],
+    "scintilla_enginemounts",
+    "Engine Mounts"
+   ]
+  ],
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "electricMotor",
+    "mainEngine",
+    "dummy",
+    0
+   ]
+  ],
+  "mainEngine": {
+   "torque": [
+    [
+     "rpm",
+     "torque"
+    ],
+    [
+     0,
+     637.8
+    ],
+    [
+     500,
+     637.8
+    ],
+    [
+     1000,
+     637.8
+    ],
+    [
+     1500,
+     637.8
+    ],
+    [
+     2000,
+     637.8
+    ],
+    [
+     2500,
+     637.8
+    ],
+    [
+     3000,
+     637.8
+    ],
+    [
+     3500,
+     637.8
+    ],
+    [
+     4000,
+     637.8
+    ],
+    [
+     4500,
+     637.8
+    ],
+    [
+     5000,
+     637.8
+    ],
+    [
+     5500,
+     637.8
+    ],
+    [
+     6000,
+     637.8
+    ],
+    [
+     6500,
+     637.8
+    ],
+    [
+     7000,
+     637.8
+    ],
+    [
+     7500,
+     637.8
+    ],
+    [
+     8000,
+     637.8
+    ],
+    [
+     8500,
+     637.8
+    ],
+    [
+     9000,
+     637.8
+    ],
+    [
+     9500,
+     604.2
+    ],
+    [
+     10000,
+     574.0
+    ],
+    [
+     10500,
+     546.7
+    ],
+    [
+     11000,
+     521.8
+    ],
+    [
+     11500,
+     499.2
+    ],
+    [
+     12000,
+     478.4
+    ],
+    [
+     12500,
+     459.2
+    ],
+    [
+     13000,
+     353.3
+    ],
+    [
+     13500,
+     340.2
+    ],
+    [
+     14000,
+     328.0
+    ]
+   ],
+   "maxRPM": 14000,
+   "inertia": 0.08,
+   "friction": 2,
+   "dynamicFriction": 0.0003,
+   "electricalEfficiency": 1,
+   "maxRegenPower": 541,
+   "maxRegenTorque": 574.0,
+   "energyStorage": "mainBattery",
+   "uiName": "Electric Motor",
+   "soundConfig": "soundConfigMotor",
+   "torqueReactionNodes:": [
+    "e1l",
+    "e2l",
+    "e4r"
+   ],
+   "waterDamage": {
+    "[engineGroup]:": [
+     "engine_intake"
+    ]
+   },
+   "engineBlock": {
+    "[engineGroup]:": [
+     "engine_block"
+    ]
+   },
+   "breakTriggerBeam": "engine"
+  },
+  "vehicleController": {
+   "shiftLogicName": "electricMotor",
+   "motorNames": [
+    "mainEngine"
+   ],
+   "automaticModes": "PRND",
+   "topSpeedLimitReverse": 12,
+   "onePedalRegenCoef": 0.519,
+   "defaultRegenStrength": 1
+  },
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "group": "scintilla_engine"
+   },
+   {
+    "engineGroup": "engine_block"
+   },
+   {
+    "nodeWeight": 21
+   },
+   {
+    "chemEnergy": 500,
+    "burnRate": 0.39,
+    "flashPoint": 800,
+    "specHeat": 0.2,
+    "selfIgnitionCoef": false,
+    "smokePoint": 650,
+    "baseTemp": "thermals",
+    "conductionRadius": 0.12
+   },
+   [
+    "e1r",
+    -0.143,
+    0.605,
+    0.154,
+    {
+     "isExhaust": "mainEngine"
+    }
+   ],
+   [
+    "e1l",
+    0.143,
+    0.605,
+    0.154,
+    {
+     "isExhaust": "mainEngine"
+    }
+   ],
+   [
+    "e2r",
+    -0.143,
+    1.198,
+    0.154
+   ],
+   [
+    "e2l",
+    0.143,
+    1.198,
+    0.154
+   ],
+   {
+    "engineGroup": [
+     "engine_block",
+     "engine_intake"
+    ]
+   },
+   {
+    "selfCollision": true
+   },
+   [
+    "e3r",
+    -0.31,
+    0.605,
+    0.535
+   ],
+   [
+    "e3l",
+    0.31,
+    0.605,
+    0.535
+   ],
+   [
+    "e4r",
+    -0.31,
+    1.198,
+    0.535
+   ],
+   [
+    "e4l",
+    0.31,
+    1.198,
+    0.535
+   ],
+   {
+    "chemEnergy": false,
+    "burnRate": false,
+    "flashPoint": false,
+    "specHeat": false,
+    "selfIgnitionCoef": false,
+    "smokePoint": false,
+    "baseTemp": false,
+    "conductionRadius": false
+   },
+   {
+    "engineGroup": ""
+   },
+   {
+    "group": "scintilla_enignemounts"
+   },
+   [
+    "em1r",
+    -0.29,
+    0.768,
+    0.199,
+    {
+     "nodeWeight": 3
+    }
+   ],
+   [
+    "em1l",
+    0.29,
+    0.768,
+    0.199,
+    {
+     "nodeWeight": 3
+    }
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 11200800,
+    "beamDamp": 258
+   },
+   {
+    "beamDeform": 1120000,
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "deformLimitExpansion": 1.2
+   },
+   {
+    "deformGroup": "mainEngine",
+    "deformationTriggerRatio": 0.001
+   },
+   [
+    "e1r",
+    "e1l"
+   ],
+   [
+    "e2r",
+    "e2l"
+   ],
+   [
+    "e3r",
+    "e3l"
+   ],
+   [
+    "e4r",
+    "e4l"
+   ],
+   [
+    "e1r",
+    "e2r"
+   ],
+   [
+    "e1l",
+    "e2l"
+   ],
+   [
+    "e3r",
+    "e4r"
+   ],
+   [
+    "e3l",
+    "e4l"
+   ],
+   [
+    "e1r",
+    "e3r"
+   ],
+   [
+    "e1l",
+    "e3l"
+   ],
+   [
+    "e2r",
+    "e4r"
+   ],
+   [
+    "e2l",
+    "e4l"
+   ],
+   [
+    "e2r",
+    "e3r"
+   ],
+   [
+    "e2l",
+    "e3l"
+   ],
+   [
+    "e2r",
+    "e3l"
+   ],
+   [
+    "e2l",
+    "e3r"
+   ],
+   [
+    "e1r",
+    "e4r"
+   ],
+   [
+    "e1l",
+    "e4l"
+   ],
+   [
+    "e1r",
+    "e4l"
+   ],
+   [
+    "e1l",
+    "e4r"
+   ],
+   [
+    "e1r",
+    "e2l"
+   ],
+   [
+    "e1l",
+    "e2r"
+   ],
+   [
+    "e3r",
+    "e4l"
+   ],
+   [
+    "e3l",
+    "e4r"
+   ],
+   [
+    "e1r",
+    "e3l"
+   ],
+   [
+    "e1l",
+    "e3r"
+   ],
+   [
+    "e2r",
+    "e4l"
+   ],
+   [
+    "e2l",
+    "e4r"
+   ],
+   {
+    "deformGroup": "",
+    "deformationTriggerRatio": ""
+   },
+   {
+    "beamSpring": 2956300,
+    "beamDamp": 130.43
+   },
+   {
+    "beamDeform": 63000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "em1r",
+    "e3l"
+   ],
+   [
+    "em1r",
+    "e3r"
+   ],
+   [
+    "em1r",
+    "e4l"
+   ],
+   [
+    "em1r",
+    "e4r"
+   ],
+   [
+    "em1r",
+    "e1r"
+   ],
+   [
+    "em1r",
+    "e1l"
+   ],
+   [
+    "em1r",
+    "e2l"
+   ],
+   [
+    "em1r",
+    "e2r"
+   ],
+   [
+    "em1l",
+    "e3l"
+   ],
+   [
+    "em1l",
+    "e3r"
+   ],
+   [
+    "em1l",
+    "e4l"
+   ],
+   [
+    "em1l",
+    "e4r"
+   ],
+   [
+    "em1l",
+    "e1r"
+   ],
+   [
+    "em1l",
+    "e1l"
+   ],
+   [
+    "em1l",
+    "e2l"
+   ],
+   [
+    "em1l",
+    "e2r"
+   ],
+   {
+    "beamSpring": 15000,
+    "beamDamp": 300
+   },
+   {
+    "beamDeform": 1450,
+    "beamStrength": 3600
+   },
+   {
+    "deformGroup": "radhose_damage",
+    "deformationTriggerRatio": 0.1
+   },
+   {
+    "optional": true
+   },
+   [
+    "em1l",
+    "e3l"
+   ],
+   [
+    "em1l",
+    "e3r"
+   ],
+   [
+    "em1l",
+    "e4l"
+   ],
+   [
+    "em1l",
+    "e4r"
+   ],
+   [
+    "em1l",
+    "e1r"
+   ],
+   [
+    "em1l",
+    "e1l"
+   ],
+   [
+    "em1l",
+    "e2l"
+   ],
+   [
+    "em1l",
+    "e2r"
+   ],
+   [
+    "e1r",
+    "f3r"
+   ],
+   [
+    "e3r",
+    "f3r"
+   ],
+   [
+    "e1r",
+    "f3l"
+   ],
+   [
+    "e1l",
+    "f3l"
+   ],
+   [
+    "e1l",
+    "f3r"
+   ],
+   [
+    "e1l",
+    "f9l"
+   ],
+   [
+    "e1r",
+    "f9r"
+   ],
+   [
+    "e3l",
+    "f3l"
+   ],
+   {
+    "optional": false
+   },
+   {
+    "deformGroup": "",
+    "deformationTriggerRatio": ""
+   },
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "components": {
+   "engineType": {
+    "ICE": false,
+    "EV": true
+   }
+  },
+  "triangles": [],
+  "soundConfigMotor": {
+   "sampleName": "ElectricMotor",
+   "mainGain": -4.5
+  },
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "sound/AVAS",
+    {
+     "name": "AVAS"
+    }
+   ]
+  ],
+  "AVAS": {
+   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+   "warningMaxSpeed": 8,
+   "warningVolume": 0.4
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "hx_drive_scintilla_engine",
+    [
+     "scintilla_engine"
+    ]
+   ]
+  ],
+  "glowMap": {
+   "hx_flow": {
+    "simpleFunction": "hxFlow",
+    "off": "hx_flow",
+    "on": "hx_flow_on",
+    "on_intense": "hx_flow_regen"
+   },
+   "hx_core": {
+    "simpleFunction": "hxCore",
+    "off": "hx_core",
+    "on": "hx_core_on",
+    "on_intense": "hx_core_hot"
+   },
+   "hx_bar1": {
+    "simpleFunction": "hxBar1",
+    "off": "hx_bar1",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar2": {
+    "simpleFunction": "hxBar2",
+    "off": "hx_bar2",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar3": {
+    "simpleFunction": "hxBar3",
+    "off": "hx_bar3",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar4": {
+    "simpleFunction": "hxBar4",
+    "off": "hx_bar4",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar5": {
+    "simpleFunction": "hxBar5",
+    "off": "hx_bar5",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   }
+  },
+  "props": [
+   [
+    "func",
+    "mesh",
+    "idRef:",
+    "idX:",
+    "idY:",
+    "baseRotation",
+    "rotation",
+    "translation",
+    "min",
+    "max",
+    "offset",
+    "multiplier"
+   ],
+   [
+    "hxSpin",
+    "hx_rotor_scintilla_engine",
+    "e1r",
+    "e1l",
+    "e2r",
+    {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    {
+     "x": 0,
+     "y": 1,
+     "z": 0
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    -360,
+    360,
+    0,
+    1,
+    {
+     "baseTranslationGlobal": {
+      "x": 0.0,
+      "y": 0.8615,
+      "z": 0.382
+     },
+     "baseRotationGlobal": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     }
+    }
+   ]
+  ]
+ }
+}

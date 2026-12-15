@@ -1,0 +1,31 @@
+{
+ "BoundingBox": [
+  [
+   -0.64,
+   -1.95,
+   -0.222
+  ],
+  [
+   1.28,
+   2.73,
+   1.165
+  ]
+ ],
+ "Config Type": "Race",
+ "Drivetrain": "RWD",
+ "Weight": 1911,
+ "Years": {
+  "max": 1989,
+  "min": 1987
+ },
+ "defaultPaintName1": "White",
+ "Configuration": "Sport EV (Electric)",
+ "Description": "Full electric conversion: 304 kW motor, single-speed gear and a 60 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 413,
+ "Torque": 577,
+ "Value": 167000,
+ "Population": 2000
+}

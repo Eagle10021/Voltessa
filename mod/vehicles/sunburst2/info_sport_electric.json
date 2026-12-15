@@ -1,0 +1,27 @@
+{
+ "BoundingBox": [
+  [
+   -0.577,
+   -1.887,
+   -0.227
+  ],
+  [
+   1.223,
+   2.631,
+   1.226
+  ]
+ ],
+ "Body Style": "Sedan",
+ "Config Type": "Race",
+ "Drivetrain": "AWD",
+ "Weight": 1626,
+ "Configuration": "Sport EV (Electric)",
+ "Description": "Full electric conversion: 494 kW motor, single-speed gear and a 50 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 672,
+ "Torque": 524,
+ "Value": 129000,
+ "Population": 2000
+}

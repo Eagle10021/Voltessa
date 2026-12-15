@@ -1,0 +1,34 @@
+{
+ "BoundingBox": [
+  [
+   -0.6,
+   -1.42,
+   -0.2779
+  ],
+  [
+   1.7,
+   3.55,
+   1.41
+  ]
+ ],
+ "Body Style": "Pickup",
+ "Config Type": "Race",
+ "Drivetrain": "AWD",
+ "Weight": 2256,
+ "Years": {
+  "max": 2003,
+  "min": 1998
+ },
+ "Fuel Type": "Gasoline",
+ "Induction Type": "SC",
+ "Power": 636,
+ "PowerPeakRPM": "4200 - 4950",
+ "Torque": 1161,
+ "TorquePeakRPM": "2950 - 3650",
+ "Configuration": "Sport PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 174500,
+ "Population": 3000
+}

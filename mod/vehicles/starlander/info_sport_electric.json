@@ -1,0 +1,34 @@
+{
+ "BoundingBox": [
+  [
+   -0.8979,
+   -1.78,
+   -0.501
+  ],
+  [
+   1.6504,
+   3.003,
+   1.493
+  ]
+ ],
+ "Body Style": "SUV",
+ "Config Type": "Custom",
+ "Drivetrain": "AWD",
+ "Weight": 3520,
+ "Years": {
+  "max": 2002,
+  "min": 1998
+ },
+ "defaultPaintName1": "Army Green",
+ "defaultPaintName2": "Satin Gray",
+ "defaultPaintName3": "Oxide Red",
+ "Configuration": "Sport EV (Electric)",
+ "Description": "Full electric conversion: 631 kW motor, single-speed gear and a 130 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 858,
+ "Torque": 780,
+ "Value": 124000,
+ "Population": 2000
+}

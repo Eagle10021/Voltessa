@@ -1,0 +1,568 @@
+{
+ "starlander_fueltank_battery_pack_130kwh": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Battery Pack (130 kWh)",
+   "value": 19500
+  },
+  "slotType": "starlander_fueltank",
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "starlander_gas_tank",
+    [
+     "starlander_frame",
+     "starlander_frame_R",
+     "starlander_fueltank"
+    ],
+    [],
+    {
+     "pos": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+     }
+    }
+   ]
+  ],
+  "energyStorage": [
+   [
+    "type",
+    "name"
+   ],
+   [
+    "electricBattery",
+    "mainBattery"
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "frictionCoef": 1
+   },
+   {
+    "collision": true
+   },
+   {
+    "selfCollision": true
+   },
+   {
+    "group": ""
+   },
+   {
+    "nodeMaterial": "|NM_PLASTIC"
+   },
+   {
+    "nodeWeight": 0.47
+   },
+   [
+    "ft1",
+    -0.337,
+    0.179,
+    0.58,
+    {
+     "collision": false,
+     "nodeWeight": 60.47
+    }
+   ],
+   [
+    "ft1l",
+    -0.215,
+    0.179,
+    0.58,
+    {
+     "collision": false,
+     "nodeWeight": 60.47
+    }
+   ],
+   [
+    "ft1r",
+    -0.085,
+    0.179,
+    0.58,
+    {
+     "collision": false,
+     "nodeWeight": 60.47
+    }
+   ],
+   [
+    "ft2",
+    -0.337,
+    0.698,
+    0.58,
+    {
+     "nodeWeight": 60.47
+    }
+   ],
+   [
+    "ft2l",
+    -0.16,
+    0.698,
+    0.58,
+    {
+     "nodeWeight": 60.47
+    }
+   ],
+   [
+    "ft2r",
+    -0.027,
+    0.698,
+    0.58,
+    {
+     "nodeWeight": 60.47
+    }
+   ],
+   [
+    "ft3",
+    -0.337,
+    1.217,
+    0.685,
+    {
+     "nodeWeight": 60.47
+    }
+   ],
+   [
+    "ft3l",
+    -0.215,
+    1.217,
+    0.685,
+    {
+     "nodeWeight": 60.47
+    }
+   ],
+   [
+    "ft3r",
+    -0.094,
+    1.217,
+    0.685,
+    {
+     "nodeWeight": 60.47
+    }
+   ],
+   {
+    "group": "starlander_fueltank"
+   },
+   {
+    "nodeWeight": 1.41
+   },
+   [
+    "ftf1",
+    -0.215,
+    1.217,
+    0.884,
+    {
+     "collision": false,
+     "selfCollision": false,
+     "nodeWeight": 61.41
+    }
+   ],
+   [
+    "ftf2",
+    -0.215,
+    0.179,
+    0.884,
+    {
+     "collision": false,
+     "selfCollision": false,
+     "nodeWeight": 61.41
+    }
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 94000,
+    "beamDamp": 188
+   },
+   {
+    "beamDeform": "FLT_MAX",
+    "beamStrength": 60000
+   },
+   {
+    "disableMeshBreaking": true,
+    "disableTriangleBreaking": true
+   },
+   {
+    "breakGroupType": 1
+   },
+   {
+    "breakGroup": "fueltank"
+   },
+   {
+    "deformLimitExpansion": ""
+   },
+   [
+    "ft1",
+    "ftf2"
+   ],
+   [
+    "ft1",
+    "f11l",
+    {
+     "disable": "$=$components.splitFrame == true"
+    }
+   ],
+   [
+    "ft1",
+    "f11bl",
+    {
+     "disable": "$=$components.splitFrame ~= true"
+    }
+   ],
+   {
+    "breakGroup": ""
+   },
+   [
+    "ft1",
+    "f13l"
+   ],
+   {
+    "breakGroup": "fueltank"
+   },
+   [
+    "ft1l",
+    "ftf2"
+   ],
+   {
+    "breakGroup": ""
+   },
+   [
+    "ft1l",
+    "f11l",
+    {
+     "disable": "$=$components.splitFrame == true"
+    }
+   ],
+   [
+    "ft1l",
+    "f11bl",
+    {
+     "disable": "$=$components.splitFrame ~= true"
+    }
+   ],
+   [
+    "ft1l",
+    "f13l"
+   ],
+   {
+    "breakGroup": "fueltank"
+   },
+   [
+    "ft1r",
+    "ftf2"
+   ],
+   {
+    "breakGroup": ""
+   },
+   [
+    "ft1r",
+    "f11l",
+    {
+     "disable": "$=$components.splitFrame == true"
+    }
+   ],
+   [
+    "ft1r",
+    "f11bl",
+    {
+     "disable": "$=$components.splitFrame ~= true"
+    }
+   ],
+   [
+    "ft1r",
+    "f13l"
+   ],
+   {
+    "breakGroup": "fueltank"
+   },
+   [
+    "ft2",
+    "ftf2"
+   ],
+   [
+    "ft2",
+    "ftf1"
+   ],
+   [
+    "ft2",
+    "f11l",
+    {
+     "disable": "$=$components.splitFrame == true"
+    }
+   ],
+   [
+    "ft2",
+    "f11bl",
+    {
+     "disable": "$=$components.splitFrame ~= true"
+    }
+   ],
+   [
+    "ft2",
+    "f13l"
+   ],
+   [
+    "ft2l",
+    "ftf2"
+   ],
+   [
+    "ft2l",
+    "ftf1"
+   ],
+   [
+    "ft2l",
+    "f11l",
+    {
+     "disable": "$=$components.splitFrame == true"
+    }
+   ],
+   [
+    "ft2l",
+    "f11bl",
+    {
+     "disable": "$=$components.splitFrame ~= true"
+    }
+   ],
+   [
+    "ft2l",
+    "f13l"
+   ],
+   [
+    "ft2r",
+    "ftf2"
+   ],
+   [
+    "ft2r",
+    "ftf1"
+   ],
+   [
+    "ft2r",
+    "f11l",
+    {
+     "disable": "$=$components.splitFrame == true"
+    }
+   ],
+   [
+    "ft2r",
+    "f11bl",
+    {
+     "disable": "$=$components.splitFrame ~= true"
+    }
+   ],
+   [
+    "ft2r",
+    "f13l"
+   ],
+   [
+    "ft3",
+    "ftf1"
+   ],
+   [
+    "ft3",
+    "f16l"
+   ],
+   [
+    "ft3",
+    "f13l"
+   ],
+   [
+    "ft3l",
+    "ftf1"
+   ],
+   [
+    "ft3l",
+    "f16l"
+   ],
+   [
+    "ft3l",
+    "f13l"
+   ],
+   [
+    "ft3r",
+    "ftf1"
+   ],
+   [
+    "ft3r",
+    "f16l"
+   ],
+   [
+    "ft3r",
+    "f13l"
+   ],
+   {
+    "breakGroupType": 0
+   },
+   {
+    "breakGroup": "fueltank"
+   },
+   {
+    "beamSpring": 940940,
+    "beamDamp": 235
+   },
+   {
+    "beamDeform": 6000,
+    "beamStrength": 63000
+   },
+   {
+    "optional": true
+   },
+   [
+    "ftf2",
+    "ftf1",
+    {
+     "name": "fuelTank",
+     "containerBeam": "fuelTank"
+    }
+   ],
+   [
+    "ftf1",
+    "f12r",
+    {
+     "disable": "$=$components.splitFrame == true"
+    }
+   ],
+   [
+    "ftf1",
+    "f12br",
+    {
+     "disable": "$=$components.splitFrame ~= true"
+    }
+   ],
+   [
+    "ftf2",
+    "f14r"
+   ],
+   {
+    "breakGroup": ""
+   },
+   {
+    "beamDeform": 9000,
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "disableMeshBreaking": false,
+    "disableTriangleBreaking": false
+   },
+   [
+    "ftf2",
+    "f12r",
+    {
+     "disable": "$=$components.splitFrame == true"
+    }
+   ],
+   [
+    "ftf2",
+    "f12br",
+    {
+     "disable": "$=$components.splitFrame ~= true"
+    }
+   ],
+   [
+    "ftf2",
+    "f12l",
+    {
+     "disable": "$=$components.splitFrame == true"
+    }
+   ],
+   [
+    "ftf2",
+    "f12bl",
+    {
+     "disable": "$=$components.splitFrame ~= true"
+    }
+   ],
+   [
+    "ftf1",
+    "f14l"
+   ],
+   [
+    "ftf1",
+    "f14r"
+   ],
+   [
+    "ftf1",
+    "f16r"
+   ],
+   [
+    "ftf2",
+    "f10r",
+    {
+     "disable": "$=$components.splitFrame == true"
+    }
+   ],
+   [
+    "ftf2",
+    "f13r",
+    {
+     "disable": "$=$components.splitFrame ~= true"
+    }
+   ],
+   {
+    "optional": false
+   },
+   {
+    "deformLimitExpansion": 1.2
+   },
+   {
+    "breakGroup": ""
+   }
+  ],
+  "variables": [
+   [
+    "name",
+    "type",
+    "unit",
+    "category",
+    "default",
+    "min",
+    "max",
+    "title",
+    "description"
+   ],
+   [
+    "$charge",
+    "range",
+    "kWh",
+    "Chassis",
+    117.0,
+    0,
+    130,
+    "Battery Charge",
+    "Initial battery charge",
+    {
+     "stepDis": 1
+    }
+   ]
+  ],
+  "mainBattery": {
+   "energyType": "electricEnergy",
+   "batteryCapacity": 130,
+   "startingCapacity": "$charge",
+   "breakTriggerBeam": [
+    "fuelTank",
+    "fuelLineF",
+    "fuelLineR"
+   ]
+  }
+ }
+}

@@ -1,0 +1,491 @@
+{
+ "etki_fueltank_battery_pack_60kwh": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Battery Pack (60 kWh)",
+   "value": 9000
+  },
+  "slotType": "etki_fueltank",
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "hx_battery_etki_fueltank",
+    [
+     "etki_body"
+    ]
+   ]
+  ],
+  "energyStorage": [
+   [
+    "type",
+    "name"
+   ],
+   [
+    "electricBattery",
+    "mainBattery"
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "frictionCoef": 1
+   },
+   {
+    "collision": true
+   },
+   {
+    "selfCollision": true
+   },
+   {
+    "group": ""
+   },
+   {
+    "nodeWeight": 0.48
+   },
+   {
+    "nodeMaterial": "|NM_PLASTIC"
+   },
+   [
+    "ft1l",
+    -0.28,
+    1.98,
+    0.49,
+    {
+     "collision": false,
+     "nodeWeight": 43.81
+    }
+   ],
+   [
+    "ft1",
+    -0.42,
+    1.98,
+    0.49,
+    {
+     "collision": false,
+     "nodeWeight": 43.81
+    }
+   ],
+   [
+    "ft1r",
+    -0.55,
+    1.98,
+    0.49,
+    {
+     "collision": false,
+     "nodeWeight": 43.81
+    }
+   ],
+   [
+    "ft2l",
+    -0.28,
+    2.16,
+    0.49,
+    {
+     "collision": false,
+     "nodeWeight": 43.81
+    }
+   ],
+   [
+    "ft2",
+    -0.42,
+    2.16,
+    0.49,
+    {
+     "collision": false,
+     "nodeWeight": 43.81
+    }
+   ],
+   [
+    "ft2r",
+    -0.55,
+    2.16,
+    0.49,
+    {
+     "collision": false,
+     "nodeWeight": 43.81
+    }
+   ],
+   {
+    "selfCollision": false
+   },
+   [
+    "ft3l",
+    -0.28,
+    1.78,
+    0.49,
+    {
+     "nodeWeight": 43.81
+    }
+   ],
+   [
+    "ft3",
+    -0.42,
+    1.78,
+    0.49,
+    {
+     "nodeWeight": 43.81
+    }
+   ],
+   [
+    "ft3r",
+    -0.55,
+    1.78,
+    0.49,
+    {
+     "nodeWeight": 43.81
+    }
+   ]
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1,
+    "beamShortBound": 1
+   },
+   {
+    "beamSpring": 60600,
+    "beamDamp": 12
+   },
+   {
+    "beamDeform": 1620,
+    "beamStrength": 21600
+   },
+   {
+    "disableMeshBreaking": true,
+    "disableTriangleBreaking": true
+   },
+   {
+    "beamSpring": 100000,
+    "beamDamp": 500
+   },
+   {
+    "breakGroupType": 1
+   },
+   {
+    "breakGroup": ""
+   },
+   {
+    "deformLimitExpansion": ""
+   },
+   [
+    "ft1",
+    "r3"
+   ],
+   {
+    "beamSpring": 100000,
+    "beamDamp": 200
+   },
+   {
+    "breakGroup": "fueltank"
+   },
+   [
+    "ft1",
+    "r2rr"
+   ],
+   [
+    "ft1",
+    "r3rr"
+   ],
+   {
+    "breakGroup": ""
+   },
+   {
+    "beamSpring": 2000,
+    "beamDamp": 500
+   },
+   [
+    "ft1l",
+    "r3"
+   ],
+   {
+    "breakGroup": "fueltank"
+   },
+   {
+    "beamSpring": 100000,
+    "beamDamp": 200
+   },
+   [
+    "ft1l",
+    "r2rr"
+   ],
+   [
+    "ft1l",
+    "r3rr"
+   ],
+   {
+    "breakGroup": ""
+   },
+   [
+    "ft1r",
+    "r3"
+   ],
+   {
+    "breakGroup": "fueltank"
+   },
+   [
+    "ft1r",
+    "r2rr"
+   ],
+   [
+    "ft1r",
+    "r3rr"
+   ],
+   {
+    "breakGroup": ""
+   },
+   [
+    "ft2",
+    "r3"
+   ],
+   {
+    "breakGroup": "fueltank"
+   },
+   [
+    "ft2",
+    "r2rr"
+   ],
+   [
+    "ft2",
+    "r3rr"
+   ],
+   {
+    "breakGroup": ""
+   },
+   [
+    "ft2l",
+    "r3"
+   ],
+   {
+    "breakGroup": "fueltank"
+   },
+   [
+    "ft2l",
+    "r2rr"
+   ],
+   [
+    "ft2l",
+    "r3rr"
+   ],
+   {
+    "breakGroup": ""
+   },
+   [
+    "ft2r",
+    "r3"
+   ],
+   {
+    "breakGroup": "fueltank"
+   },
+   [
+    "ft2r",
+    "r2rr"
+   ],
+   [
+    "ft2r",
+    "r3rr"
+   ],
+   [
+    "ft3",
+    "r3"
+   ],
+   [
+    "ft3",
+    "r2rr"
+   ],
+   [
+    "ft3",
+    "r3rr"
+   ],
+   [
+    "ft3l",
+    "r3"
+   ],
+   [
+    "ft3l",
+    "r2rr"
+   ],
+   [
+    "ft3l",
+    "r3rr"
+   ],
+   [
+    "ft3r",
+    "r3"
+   ],
+   [
+    "ft3r",
+    "r2rr"
+   ],
+   [
+    "ft3r",
+    "r3rr"
+   ],
+   [
+    "ft1r",
+    "r6"
+   ],
+   [
+    "ft1",
+    "r6"
+   ],
+   [
+    "ft1l",
+    "r6"
+   ],
+   [
+    "ft2r",
+    "r6"
+   ],
+   [
+    "ft2",
+    "r6"
+   ],
+   [
+    "ft2l",
+    "r6"
+   ],
+   [
+    "ft3r",
+    "r6"
+   ],
+   [
+    "ft3",
+    "r6"
+   ],
+   [
+    "ft3l",
+    "r6"
+   ],
+   {
+    "breakGroupType": 0
+   },
+   {
+    "beamSpring": 75,
+    "beamDamp": 14.6
+   },
+   {
+    "beamDeform": 90,
+    "beamStrength": 110
+   },
+   {
+    "optional": true
+   },
+   [
+    "r4rr",
+    "r3",
+    {
+     "name": "fuelTank",
+     "containerBeam": "fuelTank"
+    }
+   ],
+   [
+    "r3rr",
+    "r3"
+   ],
+   {
+    "optional": false
+   },
+   {
+    "deformLimitExpansion": 1.1
+   },
+   {
+    "disableMeshBreaking": false,
+    "disableTriangleBreaking": false
+   },
+   {
+    "breakGroup": ""
+   }
+  ],
+  "variables": [
+   [
+    "name",
+    "type",
+    "unit",
+    "category",
+    "default",
+    "min",
+    "max",
+    "title",
+    "description"
+   ],
+   [
+    "$charge",
+    "range",
+    "kWh",
+    "Chassis",
+    54.0,
+    0,
+    60,
+    "Battery Charge",
+    "Initial battery charge",
+    {
+     "stepDis": 1
+    }
+   ]
+  ],
+  "mainBattery": {
+   "energyType": "electricEnergy",
+   "batteryCapacity": 60,
+   "startingCapacity": "$charge",
+   "breakTriggerBeam": "fuelTank"
+  },
+  "glowMap": {
+   "hx_flow": {
+    "simpleFunction": "hxFlow",
+    "off": "hx_flow",
+    "on": "hx_flow_on",
+    "on_intense": "hx_flow_regen"
+   },
+   "hx_core": {
+    "simpleFunction": "hxCore",
+    "off": "hx_core",
+    "on": "hx_core_on",
+    "on_intense": "hx_core_hot"
+   },
+   "hx_bar1": {
+    "simpleFunction": "hxBar1",
+    "off": "hx_bar1",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar2": {
+    "simpleFunction": "hxBar2",
+    "off": "hx_bar2",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar3": {
+    "simpleFunction": "hxBar3",
+    "off": "hx_bar3",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar4": {
+    "simpleFunction": "hxBar4",
+    "off": "hx_bar4",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar5": {
+    "simpleFunction": "hxBar5",
+    "off": "hx_bar5",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   }
+  }
+ }
+}

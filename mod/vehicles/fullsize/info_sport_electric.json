@@ -1,0 +1,30 @@
+{
+ "BoundingBox": [
+  [
+   -0.29,
+   -2.03,
+   -0.228
+  ],
+  [
+   1.93,
+   3.32,
+   1.245
+  ]
+ ],
+ "Body Style": "Sedan",
+ "Config Type": "Race",
+ "Drivetrain": "RWD",
+ "Weight": 2258,
+ "defaultPaintName1": "Sea Blue",
+ "defaultPaintName2": "Sea Blue",
+ "defaultPaintName3": "Carbon Gray",
+ "Configuration": "Sport EV (Electric)",
+ "Description": "Full electric conversion: 381 kW motor, single-speed gear and a 65 kWh battery.",
+ "Propulsion": "Electric",
+ "Fuel Type": "Battery",
+ "Transmission": "Single speed",
+ "Power": 518,
+ "Torque": 696,
+ "Value": 174000,
+ "Population": 2000
+}
