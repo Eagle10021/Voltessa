@@ -122,6 +122,6 @@
   "wendover_windshield": "wendover_windshield",
   "wheel_F_5": "wheel_07a_18x10_F",
   "wheel_R_5": "wheel_07a_18x10_R",
-  "wendover_transmission_hybrid_battery": "wendover_transmission_hybrid_battery_regular"
+  "wendover_transmission_hybrid_battery": "wendover_transmission_hybrid_battery_regular_sport"
  }
 }

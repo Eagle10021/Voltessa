@@ -11,6 +11,7 @@ local floor, abs = math.floor, math.abs
 local gearIndices = {R = -1, N = 0, P = 1, D = 2, S = 3, ["2"] = 4, ["1"] = 5}
 --values that change all the time and are worked out on each computer anyway
 local privateValues = {"ecvtCharge", "ecvtElectric", "ecvtBatteryPower", "ecvtEnginePower", "ecvtMotorPower", "ecvtRegen", "ecvtEngineThrottle", "ecvtRegenFactor",
+  "evMotorTemp", "evBatteryTemp", "evAuxPower",
   "hxBar1", "hxBar2", "hxBar3", "hxBar4", "hxBar5", "hxCore", "hxFlow", "hxSpin"}
 
 local gearbox, battery

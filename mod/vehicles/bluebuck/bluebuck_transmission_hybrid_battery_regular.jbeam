@@ -59,6 +59,76 @@
     {
      "stepDis": 5
     }
+   ],
+   [
+    "$packConditioner",
+    "range",
+    "",
+    "Battery",
+    1,
+    0,
+    1,
+    "Battery Conditioner",
+    "1: cools and heats the battery pack to keep it in its best range, using some of its power",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$packCoolAbove",
+    "range",
+    "C",
+    "Battery",
+    30,
+    20,
+    45,
+    "Conditioner: Cool Above",
+    "Pack temperature from which the conditioner cools it",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$packHeatBelow",
+    "range",
+    "C",
+    "Battery",
+    10,
+    -10,
+    25,
+    "Conditioner: Heat Below",
+    "Pack temperature below which the conditioner warms it",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$reverseVolume",
+    "range",
+    "%",
+    "Sound",
+    60,
+    0,
+    100,
+    "Reverse Sound",
+    "Volume of the warning sound outside the car in reverse",
+    {
+     "stepDis": 5
+    }
+   ],
+   [
+    "$reverseChime",
+    "range",
+    "",
+    "Sound",
+    1,
+    0,
+    1,
+    "Reverse Chime",
+    "1: a soft repeating beep in the cabin while reverse is selected",
+    {
+     "stepDis": 1
+    }
    ]
   ],
   "energyStorage": [
@@ -74,7 +144,10 @@
   "hybridBattery": {
    "energyType": "electricEnergy",
    "batteryCapacity": 1.9,
-   "startingCapacity": "$=$hybridCharge * 0.019"
+   "startingCapacity": "$=$hybridCharge * 0.019",
+   "conditioner": "$packConditioner",
+   "coolAbove": "$packCoolAbove",
+   "heatBelow": "$packHeatBelow"
   },
   "gearbox": {
    "plugIn": false,
@@ -158,6 +231,9 @@
    ],
    {
     "group": ""
+   },
+   {
+    "collision": true
    }
   ],
   "beams": [
@@ -311,6 +387,10 @@
     "f8r"
    ],
    [
+    "hxp1",
+    "f9l"
+   ],
+   [
     "hxp2",
     "f19r"
    ],
@@ -321,6 +401,10 @@
    [
     "hxp2",
     "f18r"
+   ],
+   [
+    "hxp2",
+    "f19l"
    ],
    [
     "hxp3",
@@ -335,6 +419,10 @@
     "f10"
    ],
    [
+    "hxp3",
+    "f10l"
+   ],
+   [
     "hxp4",
     "f20r"
    ],
@@ -345,6 +433,10 @@
    [
     "hxp4",
     "f20"
+   ],
+   [
+    "hxp4",
+    "f20l"
    ],
    [
     "hxp5",
@@ -359,6 +451,10 @@
     "f8l"
    ],
    [
+    "hxp5",
+    "f9r"
+   ],
+   [
     "hxp6",
     "f19l"
    ],
@@ -369,6 +465,10 @@
    [
     "hxp6",
     "f18l"
+   ],
+   [
+    "hxp6",
+    "f19r"
    ],
    [
     "hxp7",
@@ -383,6 +483,10 @@
     "f20l"
    ],
    [
+    "hxp7",
+    "f10r"
+   ],
+   [
     "hxp8",
     "f20l"
    ],
@@ -393,6 +497,10 @@
    [
     "hxp8",
     "f20"
+   ],
+   [
+    "hxp8",
+    "f20r"
    ],
    {
     "beamPrecompression": 1

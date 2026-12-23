@@ -203,7 +203,7 @@
     "mainEngine"
    ],
    "automaticModes": "PRND",
-   "topSpeedLimitReverse": 12,
+   "topSpeedLimitReverse": -1,
    "onePedalRegenCoef": 0.519,
    "defaultRegenStrength": 1
   },
@@ -674,17 +674,17 @@
     "fileName"
    ],
    [
-    "sound/AVAS",
+    "ecvt/walkingSound",
     {
-     "name": "AVAS"
+     "name": "walkingSound"
     }
    ]
   ],
-  "AVAS": {
-   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
-   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+  "walkingSound": {
    "warningMaxSpeed": 8,
-   "warningVolume": 0.4
+   "warningVolume": 0.4,
+   "reverseVolume": "$reverseVolume",
+   "reverseChime": "$reverseChime"
   },
   "flexbodies": [
    [

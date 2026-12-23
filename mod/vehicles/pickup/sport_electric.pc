@@ -47,7 +47,7 @@
   "pickup_doorpanel_FR": "",
   "pickup_driveshaft_F": "pickup_driveshaft_F",
   "pickup_driveshaft_R": "pickup_driveshaft_R",
-  "pickup_engine": "pickup_engine_electric_motor_462kw",
+  "pickup_engine": "pickup_engine_electric_motor_577kw",
   "pickup_facelift_shifter": "pickup_facelift_shifter_M_sport",
   "pickup_fascia": "pickup_fascia_facelift_alt",
   "pickup_fender_L": "pickup_fender_L_facelift",

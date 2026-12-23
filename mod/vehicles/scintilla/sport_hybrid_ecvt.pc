@@ -147,7 +147,7 @@
   "tire_R_19x12": "tire_R_345_35_19_race",
   "wheel_F_5": "wheel_dreid_c70_19x11_F",
   "wheel_R_5": "wheel_dreid_c70_19x12_R",
-  "scintilla_transaxle_hybrid_battery": "scintilla_transaxle_hybrid_battery_regular"
+  "scintilla_transaxle_hybrid_battery": "scintilla_transaxle_hybrid_battery_regular_sport"
  },
  "vars": {
   "$headlightPitchComp": 0.2,

@@ -1,0 +1,5 @@
+{
+  "voltessaDriveMode": {"cat": "vehicle", "order": 910, "ctx": "vlua", "title": "Voltessa: next plug-in drive mode", "desc": "Plug-in hybrids: Auto, EV (electric only), Hold (keep the charge) and Charge (engine fills the battery).", "onDown": "controller.getControllerSafe('ecvtDriveMode').next()"},
+  "voltessaElectricOnly": {"cat": "vehicle", "order": 911, "ctx": "vlua", "title": "Voltessa: electric only on / off", "desc": "Plug-in hybrids: keeps the engine off until the battery is low.", "onDown": "controller.getControllerSafe('ecvtDriveMode').toggleElectric()"},
+  "voltessaBrakeMode": {"cat": "vehicle", "order": 912, "ctx": "vlua", "title": "Voltessa: strong lift-off braking (B) on / off", "desc": "Hybrids: lifting off the accelerator slows the car harder and recovers more energy.", "onDown": "controller.getControllerSafe('ecvtDriveMode').toggleBrakeMode()"}
+}

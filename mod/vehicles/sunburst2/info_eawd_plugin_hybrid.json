@@ -1,0 +1,32 @@
+{
+ "BoundingBox": [
+  [
+   -0.647,
+   -1.778,
+   -0.212
+  ],
+  [
+   1.293,
+   2.578,
+   1.208
+  ]
+ ],
+ "Body Style": "Sedan",
+ "Config Type": "Factory",
+ "Drivetrain": "AWD",
+ "Weight": 1366,
+ "defaultPaintName1": "Earth",
+ "defaultPaintName2": "Quicksilver",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 282,
+ "PowerPeakRPM": "5750 - 6800",
+ "Torque": 386,
+ "TorquePeakRPM": "3250 - 4900",
+ "Configuration": "E-AWD PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored. A motor of its own drives the rear wheels, with no driveshaft from the front.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 40000,
+ "Population": 3000
+}

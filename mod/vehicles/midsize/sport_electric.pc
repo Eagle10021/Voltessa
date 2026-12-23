@@ -29,7 +29,7 @@
   "midsize_doorpanel_FR": "",
   "midsize_doorpanel_RL": "",
   "midsize_doorpanel_RR": "",
-  "midsize_engine": "midsize_engine_electric_motor_244kw",
+  "midsize_engine": "midsize_engine_electric_motor_305kw",
   "midsize_enginemounts": "midsize_enginemounts_ultra",
   "midsize_fender_L": "midsize_fender_L_wide",
   "midsize_fender_R": "midsize_fender_R_wide",

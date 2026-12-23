@@ -118,7 +118,7 @@
   "tire_R_16x8_altb": "tire_R_225_50_16_altb_race",
   "wheel_F_5": "wheel_03d_16x8_F",
   "wheel_R_5": "wheel_03d_16x8_R",
-  "legran_transmission_hybrid_battery": "legran_transmission_hybrid_battery_plugin",
+  "legran_transmission_hybrid_battery": "legran_transmission_hybrid_battery_plugin_sport",
   "voltessa_ride": "legran_voltessa_ride_sport_plugin_hybrid"
  },
  "vars": {

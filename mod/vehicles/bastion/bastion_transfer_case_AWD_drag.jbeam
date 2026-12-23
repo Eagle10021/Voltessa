@@ -1,0 +1,167 @@
+{
+ "bastion_transfer_case_AWD_drag": {
+  "information": {
+   "authors": "BeamNG",
+   "name": "AWD Transfer Case, locked drag split",
+   "value": 1650
+  },
+  "slotType": "bastion_transfer_case",
+  "slots2": [
+   [
+    "name",
+    "allowTypes",
+    "denyTypes",
+    "default",
+    "description"
+   ],
+   [
+    "bastion_driveshaft_R_awd",
+    [
+     "bastion_driveshaft_R_awd"
+    ],
+    [],
+    "bastion_driveshaft_R_awd",
+    "Rear Driveshaft"
+   ],
+   [
+    "bastion_driveshaft_F",
+    [
+     "bastion_driveshaft_F"
+    ],
+    [],
+    "bastion_driveshaft_F",
+    "Front Driveshaft"
+   ]
+  ],
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "drivingDynamics/actuators/electronicSplitShaftLock",
+    {
+     "name": "electronicSplitShaftLock",
+     "splitShaftName": "transfercase"
+    }
+   ]
+  ],
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "splitShaft",
+    "transfercase",
+    "gearbox",
+    1,
+    {
+     "splitType": "locked",
+     "primaryOutputID": 1,
+     "lockTorque": 20000,
+     "friction": 0.55,
+     "dynamicFriction": 0.00053,
+     "torqueLossCoef": 0.012,
+     "uiName": "Electrically Clutched Torque Splitter",
+     "defaultVirtualInertia": 0.1
+    }
+   ]
+  ],
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "bastion_transfercase_awd",
+    [
+     "bastion_transmission",
+     "bastion_engine"
+    ]
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": false
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "group": "bastion_transmission"
+   },
+   {
+    "nodeWeight": 76
+   },
+   [
+    "tcase",
+    0.13,
+    -0.43,
+    0.33
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 10001000,
+    "beamDamp": 400
+   },
+   {
+    "beamDeform": 150000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tcase",
+    "e1r"
+   ],
+   [
+    "tcase",
+    "e3r"
+   ],
+   [
+    "tcase",
+    "e1l"
+   ],
+   [
+    "tcase",
+    "e3l"
+   ],
+   [
+    "tcase",
+    "tra1"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ]
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "BoundingBox": [
+  [
+   -0.85,
+   -1.798,
+   -0.288
+  ],
+  [
+   1.17,
+   2.489,
+   1.217
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "AWD",
+ "Weight": 1651,
+ "defaultPaintName1": "Bronze",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "Turbo",
+ "Power": 236,
+ "PowerPeakRPM": "5650 - 6300",
+ "Torque": 384,
+ "TorquePeakRPM": "1250 - 3400",
+ "Configuration": "E-AWD H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself. A motor of its own drives the rear wheels, with no driveshaft from the front.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 36000,
+ "Population": 3000
+}

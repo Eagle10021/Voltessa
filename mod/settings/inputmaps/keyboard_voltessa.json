@@ -1,0 +1,6 @@
+{
+  "bindings": [
+    {"control": "alt e", "action": "voltessaDriveMode"},
+    {"control": "alt b", "action": "voltessaBrakeMode"}
+  ]
+}

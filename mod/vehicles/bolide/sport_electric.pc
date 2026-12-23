@@ -19,7 +19,7 @@
   "bolide_doorglass_R": "bolide_doorglass_R_lightweight",
   "bolide_doorpanel_L": "bolide_doorpanel_L_lightweight",
   "bolide_doorpanel_R": "bolide_doorpanel_R_lightweight",
-  "bolide_engine": "bolide_engine_electric_motor_526kw",
+  "bolide_engine": "bolide_engine_electric_motor_657kw",
   "bolide_enginemounts": "bolide_enginemounts_ultra",
   "bolide_fender_L": "bolide_fender_c_L",
   "bolide_fender_R": "bolide_fender_c_R",

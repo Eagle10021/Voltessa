@@ -65,7 +65,7 @@
   "skin_softtop": "hopper_skin_softtop",
   "hopper_hub_F": "hopper_hub_F_5_alt",
   "hopper_hub_R": "hopper_hub_R_5",
-  "hopper_engine": "hopper_engine_electric_motor_161kw",
+  "hopper_engine": "hopper_engine_electric_motor_201kw",
   "hopper_transfercase": "hopper_transfercase_rwd",
   "hopper_snorkel": "",
   "hopper_frame": "hopper_frame",

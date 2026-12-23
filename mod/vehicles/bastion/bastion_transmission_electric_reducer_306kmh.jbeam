@@ -1,0 +1,505 @@
+{
+ "bastion_transmission_electric_reducer_306kmh": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Single-Speed Reduction (electric motor only), 306 km/h",
+   "value": 900
+  },
+  "slotType": "bastion_transmission",
+  "slots2": [
+   [
+    "name",
+    "allowTypes",
+    "denyTypes",
+    "default",
+    "description"
+   ],
+   [
+    "bastion_transfer_case",
+    [
+     "bastion_transfer_case"
+    ],
+    [],
+    "bastion_transfer_case_RWD",
+    "Transfer Case"
+   ]
+  ],
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "electricReducer",
+    "gearbox",
+    "mainEngine",
+    1
+   ]
+  ],
+  "gearbox": {
+   "uiName": "Reduction Gear",
+   "topSpeed": "$=$evTopSpeed / 3.6",
+   "friction": 1.83,
+   "dynamicFriction": 0.00183,
+   "torqueLossCoef": 0.015
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "bastion_transmission",
+    [
+     "bastion_engine",
+     "bastion_transmission"
+    ],
+    []
+   ],
+   [
+    "bastion_transmission_support",
+    [
+     "bastion_body"
+    ],
+    []
+   ]
+  ],
+  "components": {
+   "transmission": {
+    "disableBellHousingTris": true
+   }
+  },
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": true
+   },
+   {
+    "collision": true
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "group": "bastion_transmission"
+   },
+   {
+    "nodeWeight": 9.6
+   },
+   [
+    "tra1",
+    0.0,
+    -0.44,
+    0.35
+   ],
+   {
+    "nodeWeight": 5.12
+   },
+   [
+    "traCol1r",
+    -0.05,
+    -0.54,
+    0.31
+   ],
+   [
+    "traCol1",
+    0.0,
+    -0.54,
+    0.41
+   ],
+   [
+    "traCol1l",
+    0.05,
+    -0.54,
+    0.31
+   ],
+   {
+    "nodeWeight": 7.68
+   },
+   [
+    "traCol2r",
+    -0.1,
+    -1.16,
+    0.29
+   ],
+   [
+    "traCol2",
+    0.0,
+    -1.12,
+    0.53
+   ],
+   [
+    "traCol2l",
+    0.1,
+    -1.16,
+    0.29
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 8001000,
+    "beamDamp": 500
+   },
+   {
+    "beamDeform": 250000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tra1",
+    "e1r"
+   ],
+   [
+    "tra1",
+    "e1l"
+   ],
+   [
+    "tra1",
+    "e3r"
+   ],
+   [
+    "tra1",
+    "e3l"
+   ],
+   {
+    "beamSpring": 1001000,
+    "beamDamp": 250
+   },
+   {
+    "beamDeform": 150000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "traCol2",
+    "e1r"
+   ],
+   [
+    "traCol2",
+    "e3r"
+   ],
+   [
+    "traCol2",
+    "e1l"
+   ],
+   [
+    "traCol2",
+    "e3l"
+   ],
+   [
+    "traCol2r",
+    "e1r"
+   ],
+   [
+    "traCol2r",
+    "e3r"
+   ],
+   [
+    "traCol2r",
+    "e1l"
+   ],
+   [
+    "traCol2r",
+    "e3l"
+   ],
+   [
+    "traCol2l",
+    "e1r"
+   ],
+   [
+    "traCol2l",
+    "e3r"
+   ],
+   [
+    "traCol2l",
+    "e1l"
+   ],
+   [
+    "traCol2l",
+    "e3l"
+   ],
+   [
+    "traCol2",
+    "e2r"
+   ],
+   [
+    "traCol2",
+    "e4r"
+   ],
+   [
+    "traCol2",
+    "e2l"
+   ],
+   [
+    "traCol2",
+    "e4l"
+   ],
+   [
+    "traCol2r",
+    "e2r"
+   ],
+   [
+    "traCol2r",
+    "e4r"
+   ],
+   [
+    "traCol2l",
+    "e2l"
+   ],
+   [
+    "traCol2l",
+    "e4l"
+   ],
+   [
+    "tra1",
+    "traCol1l"
+   ],
+   [
+    "tra1",
+    "traCol1r"
+   ],
+   [
+    "tra1",
+    "traCol1"
+   ],
+   [
+    "traCol2l",
+    "traCol1l"
+   ],
+   [
+    "traCol2",
+    "traCol1"
+   ],
+   [
+    "traCol2r",
+    "traCol1r"
+   ],
+   [
+    "traCol1r",
+    "traCol1"
+   ],
+   [
+    "traCol1",
+    "traCol1l"
+   ],
+   [
+    "traCol1l",
+    "traCol1r"
+   ],
+   [
+    "traCol2",
+    "traCol2l"
+   ],
+   [
+    "traCol2l",
+    "traCol2r"
+   ],
+   [
+    "traCol2r",
+    "traCol2"
+   ],
+   [
+    "traCol2",
+    "traCol1l"
+   ],
+   [
+    "traCol1",
+    "traCol2l"
+   ],
+   [
+    "traCol1r",
+    "traCol2"
+   ],
+   [
+    "traCol2r",
+    "traCol1"
+   ],
+   [
+    "traCol2r",
+    "traCol1l"
+   ],
+   [
+    "traCol1r",
+    "traCol2l"
+   ],
+   [
+    "tra1",
+    "traCol2r"
+   ],
+   [
+    "tra1",
+    "traCol2l"
+   ],
+   [
+    "tra1",
+    "traCol2"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "triangles": [
+   [
+    "id1:",
+    "id2:",
+    "id3:"
+   ],
+   {
+    "dragCoef": 1
+   },
+   {
+    "triangleType": "NORMALTYPE"
+   },
+   {
+    "externalCollisionBias": "out"
+   },
+   [
+    "traCol2",
+    "traCol1",
+    "traCol1r"
+   ],
+   [
+    "traCol1r",
+    "traCol2r",
+    "traCol2"
+   ],
+   [
+    "traCol1",
+    "traCol2",
+    "traCol2l"
+   ],
+   [
+    "traCol2l",
+    "traCol1l",
+    "traCol1"
+   ],
+   [
+    "traCol2r",
+    "traCol1r",
+    "traCol1l"
+   ],
+   [
+    "traCol2l",
+    "traCol2r",
+    "traCol1l"
+   ],
+   [
+    "traCol1",
+    "tra1",
+    "traCol1r"
+   ],
+   [
+    "tra1",
+    "traCol1l",
+    "traCol1r"
+   ],
+   [
+    "tra1",
+    "traCol1",
+    "traCol1l"
+   ],
+   [
+    "traCol2",
+    "traCol2r",
+    "e1r"
+   ],
+   [
+    "traCol2",
+    "e1l",
+    "traCol2l"
+   ],
+   [
+    "e3l",
+    "e1l",
+    "traCol2"
+   ],
+   [
+    "traCol2",
+    "e1r",
+    "e3r"
+   ],
+   [
+    "e3r",
+    "e3l",
+    "traCol2"
+   ],
+   {
+    "externalCollisionBias": ""
+   }
+  ],
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "ecvt/slipControl",
+    {
+     "name": "slipControl"
+    }
+   ],
+   [
+    "ecvt/netSync",
+    {
+     "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
+    }
+   ]
+  ],
+  "variables": [
+   [
+    "name",
+    "type",
+    "unit",
+    "category",
+    "default",
+    "min",
+    "max",
+    "title",
+    "description"
+   ],
+   [
+    "$evTopSpeed",
+    "range",
+    "km/h",
+    "Transmission",
+    306,
+    40,
+    450,
+    "Top Speed",
+    "Top speed the single-speed gear is chosen for. Higher gives a longer gear with less pull off the line, lower a shorter gear with more",
+    {
+     "stepDis": 5
+    }
+   ]
+  ]
+ }
+}

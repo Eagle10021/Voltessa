@@ -1,0 +1,632 @@
+{
+ "percheron_transmission_hybrid_ecvt": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Diesel-Electric Drive (generator and traction motors)",
+   "value": 15950.0
+  },
+  "slotType": "percheron_transmission",
+  "components": {
+   "shifterType": "automatic",
+   "retarderInput": "gearbox"
+  },
+  "slots2": [
+   [
+    "name",
+    "allowTypes",
+    "denyTypes",
+    "default",
+    "description"
+   ],
+   [
+    "percheron_transmission_retarder",
+    [
+     "percheron_transmission_retarder"
+    ],
+    [],
+    "",
+    "Retarder"
+   ],
+   [
+    "percheron_transmission_hybrid_battery",
+    [
+     "percheron_transmission_hybrid_battery"
+    ],
+    [],
+    "percheron_transmission_hybrid_battery_regular",
+    "Hybrid Battery"
+   ]
+  ],
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "propAnimation/singleAxisLever",
+    {
+     "name": "singleAxisLever"
+    }
+   ],
+   [
+    "ecvt/walkingSound",
+    {
+     "name": "walkingSound"
+    }
+   ],
+   [
+    "ecvt/driveMode",
+    {
+     "name": "ecvtDriveMode"
+    }
+   ],
+   [
+    "ecvt/slipControl",
+    {
+     "name": "slipControl"
+    }
+   ],
+   [
+    "ecvt/netSync",
+    {
+     "name": "ecvtNetSync"
+    }
+   ],
+   [
+    "ecvt/launch",
+    {
+     "name": "ecvtLaunch"
+    }
+   ]
+  ],
+  "singleAxisLever": {
+   "gearCoordinates": [
+    [
+     "gearIndex",
+     "value"
+    ],
+    [
+     1,
+     1.0
+    ],
+    [
+     2,
+     0.66
+    ],
+    [
+     3,
+     0.33
+    ],
+    [
+     4,
+     0.0
+    ]
+   ],
+   "shiftSoundNode:": [
+    "sh_cnsl1l"
+   ],
+   "shiftSoundEventSingleAxisLever": "event:>Vehicle>Interior>Gearshift>automatic_02",
+   "shiftSoundVolumeSingleAxisLever": 0.5
+  },
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "ecvtGearbox",
+    "gearbox",
+    "mainEngine",
+    1
+   ],
+   [
+    "shaft",
+    "transOutput",
+    "gearbox",
+    1,
+    {
+     "disable": "$=$components.enableRetarderControl==true"
+    }
+   ]
+  ],
+  "gearbox": {
+   "uiName": "Diesel-Electric Drive",
+   "vehicleWeight": 11346,
+   "energyStorage": [
+    "hybridBattery"
+   ],
+   "friction": 4.69,
+   "dynamicFriction": 0.0047,
+   "parkLockTorque": 50000,
+   "gearboxNode:": [
+    "tra1"
+   ],
+   "series": true,
+   "wheelTorque": 62000,
+   "motorPower": 600,
+   "gridPower": 350
+  },
+  "vehicleController": {
+   "shiftLogicName": "ecvtGearbox",
+   "automaticModes": "PRNDS",
+   "aggressionSmoothingDown": 0.5,
+   "topSpeedLimitReverse": -1
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "percheron_transmission",
+    [
+     "percheron_transmission"
+    ]
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "nodeWeight": 88
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "group": "percheron_transmission"
+   },
+   [
+    "tra1",
+    0.006,
+    -0.355,
+    0.724,
+    {
+     "tag": "gearboxOut"
+    }
+   ],
+   [
+    "tra2r",
+    -0.27,
+    -1.621,
+    0.542
+   ],
+   [
+    "tra2l",
+    0.27,
+    -1.621,
+    0.542
+   ],
+   [
+    "tra3r",
+    -0.27,
+    -1.597,
+    1.092
+   ],
+   [
+    "tra3l",
+    0.27,
+    -1.597,
+    1.092
+   ],
+   {
+    "group": ""
+   },
+   {
+    "nodeWeight": "",
+    "frictionCoef": "",
+    "selfCollision": "",
+    "nodeMaterial": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1,
+    "beamShortBound": 1
+   },
+   {
+    "beamSpring": 32000800,
+    "beamDamp": 1600
+   },
+   {
+    "beamDeform": 1500000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "tra1",
+    "tra2r"
+   ],
+   [
+    "tra1",
+    "tra2l"
+   ],
+   [
+    "tra1",
+    "tra3r"
+   ],
+   [
+    "tra1",
+    "tra3l"
+   ],
+   [
+    "tra2r",
+    "tra2l"
+   ],
+   [
+    "tra3r",
+    "tra3l"
+   ],
+   [
+    "tra2r",
+    "tra3r"
+   ],
+   [
+    "tra2l",
+    "tra3l"
+   ],
+   [
+    "tra2r",
+    "tra3l"
+   ],
+   [
+    "tra2l",
+    "tra3r"
+   ],
+   [
+    "tra1",
+    "en2r"
+   ],
+   [
+    "tra1",
+    "en2l"
+   ],
+   [
+    "tra3l",
+    "en1l"
+   ],
+   [
+    "tra3r",
+    "en1r"
+   ],
+   [
+    "tra2r",
+    "en2r"
+   ],
+   [
+    "tra2r",
+    "en2l"
+   ],
+   [
+    "tra2r",
+    "en4r"
+   ],
+   [
+    "tra2r",
+    "en4l"
+   ],
+   [
+    "tra2l",
+    "en2r"
+   ],
+   [
+    "tra2l",
+    "en2l"
+   ],
+   [
+    "tra2l",
+    "en4r"
+   ],
+   [
+    "tra2l",
+    "en4l"
+   ],
+   [
+    "tra3r",
+    "en2r"
+   ],
+   [
+    "tra3r",
+    "en2l"
+   ],
+   [
+    "tra3r",
+    "en4r"
+   ],
+   [
+    "tra3r",
+    "en4l"
+   ],
+   [
+    "tra3l",
+    "en2r"
+   ],
+   [
+    "tra3l",
+    "en2l"
+   ],
+   [
+    "tra3l",
+    "en4r"
+   ],
+   [
+    "tra3l",
+    "en4l"
+   ],
+   {
+    "beamType": "|SUPPORT",
+    "beamLongBound": 5
+   },
+   {
+    "beamSpring": 8000800,
+    "beamDamp": 800
+   },
+   {
+    "beamDeform": 80000,
+    "beamStrength": 850000
+   },
+   {
+    "beamPrecompression": 0.8
+   },
+   [
+    "tra3r",
+    "f4l"
+   ],
+   [
+    "tra3r",
+    "f14l"
+   ],
+   [
+    "tra3l",
+    "f14r"
+   ],
+   [
+    "tra3l",
+    "f4r"
+   ],
+   [
+    "tra2r",
+    "f14l"
+   ],
+   [
+    "tra2l",
+    "f14r"
+   ],
+   [
+    "tra1",
+    "f5r"
+   ],
+   [
+    "f5l",
+    "tra1"
+   ],
+   {
+    "optional": true
+   },
+   {
+    "beamPrecompression": 0.6
+   },
+   {
+    "beamSpring": 1501000,
+    "beamDamp": 400
+   },
+   {
+    "beamDeform": 40000,
+    "beamStrength": 850000
+   },
+   [
+    "tra3r",
+    "b11r"
+   ],
+   [
+    "b7r",
+    "tra3r"
+   ],
+   [
+    "tra3r",
+    "b11l"
+   ],
+   [
+    "tra3r",
+    "b7l"
+   ],
+   [
+    "tra3l",
+    "b11l"
+   ],
+   [
+    "tra3l",
+    "b7l"
+   ],
+   [
+    "tra3l",
+    "b11r"
+   ],
+   [
+    "tra1",
+    "b9l"
+   ],
+   [
+    "tra1",
+    "b9r"
+   ],
+   [
+    "tra1",
+    "b8l"
+   ],
+   [
+    "tra1",
+    "b8r"
+   ],
+   [
+    "tra1",
+    "brg1"
+   ],
+   [
+    "tra2l",
+    "cab53l"
+   ],
+   [
+    "tra2l",
+    "cab33l"
+   ],
+   [
+    "tra2l",
+    "cab53r"
+   ],
+   [
+    "tra2l",
+    "cab33r"
+   ],
+   [
+    "tra2r",
+    "cab33r"
+   ],
+   [
+    "tra2r",
+    "cab53r"
+   ],
+   [
+    "tra2r",
+    "cab33l"
+   ],
+   [
+    "tra2r",
+    "cab53l"
+   ],
+   [
+    "tra3r",
+    "cab52l"
+   ],
+   [
+    "tra3l",
+    "cab52r"
+   ],
+   [
+    "tra1",
+    "cab73r"
+   ],
+   [
+    "tra1",
+    "cab73l"
+   ],
+   [
+    "tra1",
+    "cab63r"
+   ],
+   [
+    "tra1",
+    "cab63l"
+   ],
+   [
+    "tra1",
+    "cab83r"
+   ],
+   [
+    "tra1",
+    "cab83l"
+   ],
+   {
+    "optional": false
+   },
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1,
+    "beamShortBound": 1
+   },
+   {
+    "optional": false,
+    "deformationTriggerRatio": "",
+    "deformGroup": "",
+    "breakGroup": "",
+    "breakGroupType": "",
+    "deformLimitExpansion": ""
+   }
+  ],
+  "triangles": [
+   [
+    "id1:",
+    "id2:",
+    "id3:"
+   ],
+   {
+    "group": "percheron_engine"
+   },
+   {
+    "groundModel": "metal"
+   },
+   {
+    "dragCoef": 3
+   },
+   [
+    "tra2l",
+    "tra2r",
+    "tra1"
+   ],
+   [
+    "tra2l",
+    "tra1",
+    "tra3l"
+   ],
+   [
+    "tra3l",
+    "tra1",
+    "tra3r"
+   ],
+   [
+    "tra3r",
+    "tra1",
+    "tra2r"
+   ],
+   [
+    "tra3r",
+    "tra2r",
+    "tra2l"
+   ],
+   [
+    "tra3r",
+    "tra2l",
+    "tra3l"
+   ],
+   {
+    "group": ""
+   },
+   {
+    "group": "",
+    "dragCoef": "",
+    "groundModel": "",
+    "triangleType": ""
+   }
+  ],
+  "mainEngine": {
+   "electricsThrottleName": "ecvtEngineThrottle"
+  },
+  "walkingSound": {
+   "warningMaxSpeed": 7,
+   "warningVolume": 0.3,
+   "reverseVolume": "$reverseVolume",
+   "reverseChime": "$reverseChime"
+  }
+ }
+}

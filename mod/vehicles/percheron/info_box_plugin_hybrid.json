@@ -1,0 +1,34 @@
+{
+ "BoundingBox": [
+  [
+   -1.497,
+   -3.462,
+   -0.711
+  ],
+  [
+   1.497,
+   6.545,
+   3.251
+  ]
+ ],
+ "Body Style": "Box Truck",
+ "Config Type": "Factory",
+ "Drivetrain": "6x4",
+ "Weight": 11966,
+ "Years": {
+  "max": 2004,
+  "min": 2000
+ },
+ "Fuel Type": "Diesel",
+ "Induction Type": "Turbo",
+ "Power": 816,
+ "PowerPeakRPM": 1850,
+ "Torque": 2460,
+ "TorquePeakRPM": 1000,
+ "Configuration": "Box Truck Plug-in Diesel-Electric",
+ "Description": "The diesel only runs a generator, 600 kW of traction motors do the pulling, from a standstill and without gear changes. 280 kWh battery, drives electrically until the charge is low.",
+ "Propulsion": "Hybrid",
+ "Transmission": "Diesel-Electric",
+ "Value": 472000,
+ "Population": 3000
+}

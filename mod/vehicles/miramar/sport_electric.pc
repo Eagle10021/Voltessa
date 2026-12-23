@@ -29,7 +29,7 @@
   "miramar_doorpanel_RL": "",
   "miramar_doorpanel_RR": "",
   "miramar_driveshaft_R": "miramar_driveshaft_R",
-  "miramar_engine": "miramar_engine_electric_motor_205kw",
+  "miramar_engine": "miramar_engine_electric_motor_256kw",
   "miramar_enginemounts": "miramar_enginemounts_heavy",
   "miramar_fascia": "miramar_fascia",
   "miramar_fender_L": "miramar_fender_L",

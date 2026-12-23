@@ -35,7 +35,7 @@
   "legran_doorwelding_FR": "",
   "legran_doorwelding_RL": "",
   "legran_doorwelding_RR": "",
-  "legran_engine": "legran_engine_electric_motor_290kw",
+  "legran_engine": "legran_engine_electric_motor_363kw",
   "legran_enginemounts": "legran_enginemounts_heavy",
   "legran_fascia": "legran_fascia_b",
   "legran_fender_L": "legran_fender_L",

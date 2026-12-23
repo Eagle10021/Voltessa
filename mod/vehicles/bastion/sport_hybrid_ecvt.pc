@@ -118,7 +118,7 @@
   "tire_R_20x11": "tire_R_305_35_20_race",
   "wheel_F_5": "wheel_07a_20x11_F",
   "wheel_R_5": "wheel_07a_20x11_R",
-  "bastion_transmission_hybrid_battery": "bastion_transmission_hybrid_battery_regular"
+  "bastion_transmission_hybrid_battery": "bastion_transmission_hybrid_battery_regular_sport"
  },
  "vars": {
   "$headlightPitchComp": 0.4,

@@ -68,8 +68,78 @@
     0,
     0,
     1,
-    "Pure Electric Mode",
-    "1: the engine stays off even when the pedal is floored, until the battery is low",
+    "Start in EV Mode",
+    "1: electric only from the spawn, the engine stays off until the battery is low. Alt+E or the radial menu changes the mode while driving",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$packConditioner",
+    "range",
+    "",
+    "Battery",
+    1,
+    0,
+    1,
+    "Battery Conditioner",
+    "1: cools and heats the battery pack to keep it in its best range, using some of its power",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$packCoolAbove",
+    "range",
+    "C",
+    "Battery",
+    30,
+    20,
+    45,
+    "Conditioner: Cool Above",
+    "Pack temperature from which the conditioner cools it",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$packHeatBelow",
+    "range",
+    "C",
+    "Battery",
+    10,
+    -10,
+    25,
+    "Conditioner: Heat Below",
+    "Pack temperature below which the conditioner warms it",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$reverseVolume",
+    "range",
+    "%",
+    "Sound",
+    60,
+    0,
+    100,
+    "Reverse Sound",
+    "Volume of the warning sound outside the car in reverse",
+    {
+     "stepDis": 5
+    }
+   ],
+   [
+    "$reverseChime",
+    "range",
+    "",
+    "Sound",
+    1,
+    0,
+    1,
+    "Reverse Chime",
+    "1: a soft repeating beep in the cabin while reverse is selected",
     {
      "stepDis": 1
     }
@@ -88,7 +158,10 @@
   "hybridBattery": {
    "energyType": "electricEnergy",
    "batteryCapacity": 22.5,
-   "startingCapacity": "$=$hybridCharge * 0.225"
+   "startingCapacity": "$=$hybridCharge * 0.225",
+   "conditioner": "$packConditioner",
+   "coolAbove": "$packCoolAbove",
+   "heatBelow": "$packHeatBelow"
   },
   "gearbox": {
    "plugIn": true,
@@ -173,6 +246,9 @@
    ],
    {
     "group": ""
+   },
+   {
+    "collision": true
    }
   ],
   "beams": [
@@ -326,6 +402,18 @@
     "f22r"
    ],
    [
+    "hxp1",
+    "f15l"
+   ],
+   [
+    "hxp1",
+    "f16r"
+   ],
+   [
+    "hxp1",
+    "f6r"
+   ],
+   [
     "hxp2",
     "f15r"
    ],
@@ -338,6 +426,18 @@
     "f22r"
    ],
    [
+    "hxp2",
+    "f15l"
+   ],
+   [
+    "hxp2",
+    "f16r"
+   ],
+   [
+    "hxp2",
+    "f6r"
+   ],
+   [
     "hxp3",
     "f16r"
    ],
@@ -350,6 +450,14 @@
     "f16"
    ],
    [
+    "hxp3",
+    "f16l"
+   ],
+   [
+    "hxp3",
+    "f5r"
+   ],
+   [
     "hxp4",
     "f16r"
    ],
@@ -360,6 +468,14 @@
    [
     "hxp4",
     "f16"
+   ],
+   [
+    "hxp4",
+    "f16l"
+   ],
+   [
+    "hxp4",
+    "f5r"
    ],
    [
     "hxp5",
@@ -374,6 +490,18 @@
     "f22l"
    ],
    [
+    "hxp5",
+    "f15r"
+   ],
+   [
+    "hxp5",
+    "f16l"
+   ],
+   [
+    "hxp5",
+    "f6l"
+   ],
+   [
     "hxp6",
     "f15l"
    ],
@@ -386,6 +514,18 @@
     "f22l"
    ],
    [
+    "hxp6",
+    "f15r"
+   ],
+   [
+    "hxp6",
+    "f16l"
+   ],
+   [
+    "hxp6",
+    "f6l"
+   ],
+   [
     "hxp7",
     "f16l"
    ],
@@ -398,6 +538,14 @@
     "f16"
    ],
    [
+    "hxp7",
+    "f16r"
+   ],
+   [
+    "hxp7",
+    "f5l"
+   ],
+   [
     "hxp8",
     "f16l"
    ],
@@ -408,6 +556,14 @@
    [
     "hxp8",
     "f16"
+   ],
+   [
+    "hxp8",
+    "f16r"
+   ],
+   [
+    "hxp8",
+    "f5l"
    ],
    {
     "beamPrecompression": 1

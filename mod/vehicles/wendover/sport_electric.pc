@@ -56,7 +56,7 @@
   "wendover_doorpanel_L": "",
   "wendover_doorpanel_R": "",
   "wendover_driveshaft": "wendover_driveshaft",
-  "wendover_engine": "wendover_engine_electric_motor_297kw",
+  "wendover_engine": "wendover_engine_electric_motor_371kw",
   "wendover_enginemounts": "wendover_enginemounts_heavy",
   "wendover_fascia_F": "wendover_fascia_F_b",
   "wendover_fascia_R": "wendover_fascia_R_b",

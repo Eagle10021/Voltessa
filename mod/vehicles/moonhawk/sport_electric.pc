@@ -22,7 +22,7 @@
   "moonhawk_doorpanel_L": "",
   "moonhawk_doorpanel_R": "",
   "moonhawk_driveshaft": "moonhawk_driveshaft",
-  "moonhawk_engine": "moonhawk_engine_electric_motor_364kw",
+  "moonhawk_engine": "moonhawk_engine_electric_motor_455kw",
   "moonhawk_enginemounts": "moonhawk_enginemounts_heavy",
   "moonhawk_fender_L": "moonhawk_fender_L",
   "moonhawk_fender_R": "moonhawk_fender_R",

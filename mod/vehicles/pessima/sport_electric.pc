@@ -33,7 +33,7 @@
   "pessima_doorpanel_RL": "",
   "pessima_doorpanel_RR": "",
   "pessima_driveshaft": "pessima_driveshaft",
-  "pessima_engine": "pessima_engine_electric_motor_295kw",
+  "pessima_engine": "pessima_engine_electric_motor_368kw",
   "pessima_enginemounts": "pessima_enginemounts_heavy",
   "pessima_eyelid_L": "",
   "pessima_eyelid_R": "",

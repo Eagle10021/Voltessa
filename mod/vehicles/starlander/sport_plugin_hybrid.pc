@@ -159,7 +159,7 @@
   "starlander_wheeldata_F": "starlander_wheeldata_F",
   "starlander_wheeldata_R": "starlander_wheeldata_R",
   "starlander_windshield": "starlander_windshield",
-  "starlander_transmission_hybrid_battery": "starlander_transmission_hybrid_battery_plugin"
+  "starlander_transmission_hybrid_battery": "starlander_transmission_hybrid_battery_plugin_sport"
  },
  "vars": {
   "$headlightPitchComp": 0,

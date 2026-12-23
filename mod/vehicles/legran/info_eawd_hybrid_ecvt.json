@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.655,
+   -2.07,
+   -0.202
+  ],
+  [
+   1.315,
+   2.735,
+   1.15
+  ]
+ ],
+ "Body Style": "Sedan",
+ "Config Type": "Factory",
+ "Drivetrain": "AWD",
+ "Weight": 1691,
+ "Years": {
+  "max": 1993,
+  "min": 1989
+ },
+ "defaultPaintName1": "Silver",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "SC",
+ "Power": 298,
+ "PowerPeakRPM": "4550 - 5200",
+ "Torque": 480,
+ "TorquePeakRPM": "3400 - 4250",
+ "Configuration": "E-AWD H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself. A motor of its own drives the rear wheels, with no driveshaft from the front.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 80000,
+ "Population": 3000
+}

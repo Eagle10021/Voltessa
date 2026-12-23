@@ -63,7 +63,8 @@
   "vehicleController": {
    "shiftLogicName": "ecvtGearbox",
    "automaticModes": "PRNDS",
-   "aggressionSmoothingDown": 0.5
+   "aggressionSmoothingDown": 0.5,
+   "topSpeedLimitReverse": -1
   },
   "props": [
    [
@@ -153,9 +154,15 @@
     }
    ],
    [
-    "sound/AVAS",
+    "ecvt/walkingSound",
     {
-     "name": "AVAS"
+     "name": "walkingSound"
+    }
+   ],
+   [
+    "ecvt/driveMode",
+    {
+     "name": "ecvtDriveMode"
     }
    ],
    [
@@ -975,11 +982,11 @@
   "mainEngine": {
    "electricsThrottleName": "ecvtEngineThrottle"
   },
-  "AVAS": {
-   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
-   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
+  "walkingSound": {
    "warningMaxSpeed": 7,
-   "warningVolume": 0.3
+   "warningVolume": 0.3,
+   "reverseVolume": "$reverseVolume",
+   "reverseChime": "$reverseChime"
   },
   "glowMap": {
    "hx_flow": {

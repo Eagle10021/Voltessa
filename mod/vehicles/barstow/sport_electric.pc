@@ -19,7 +19,7 @@
   "barstow_door_L": "barstow_door_L",
   "barstow_door_R": "barstow_door_R",
   "barstow_driveshaft": "barstow_driveshaft",
-  "barstow_engine": "barstow_engine_electric_motor_286kw",
+  "barstow_engine": "barstow_engine_electric_motor_358kw",
   "barstow_enginemounts": "barstow_enginemounts_heavy",
   "barstow_fender_L": "barstow_fender_L",
   "barstow_fender_R": "barstow_fender_R",

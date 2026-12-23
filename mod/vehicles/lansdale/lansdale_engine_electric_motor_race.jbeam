@@ -1,0 +1,701 @@
+{
+ "lansdale_engine_electric_motor_race": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Race Electric Motor (578 kW)",
+   "value": 26100.0
+  },
+  "slotType": "lansdale_engine",
+  "slots2": [
+   [
+    "name",
+    "allowTypes",
+    "denyTypes",
+    "default",
+    "description"
+   ],
+   [
+    "lansdale_radiator_v6",
+    [
+     "lansdale_radiator_v6"
+    ],
+    [],
+    "lansdale_radiator_v6",
+    "Radiator"
+   ],
+   [
+    "lansdale_enginemounts",
+    [
+     "lansdale_enginemounts"
+    ],
+    [],
+    "lansdale_enginemounts",
+    "Engine Mounts",
+    {
+     "coreSlot": true
+    }
+   ],
+   [
+    "lansdale_transmission",
+    [
+     "lansdale_transmission"
+    ],
+    [],
+    "lansdale_transmission_4A",
+    "Transmission"
+   ]
+  ],
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "electricMotor",
+    "mainEngine",
+    "dummy",
+    0
+   ]
+  ],
+  "mainEngine": {
+   "torque": [
+    [
+     "rpm",
+     "torque"
+    ],
+    [
+     0,
+     964.8
+    ],
+    [
+     500,
+     964.8
+    ],
+    [
+     1000,
+     964.8
+    ],
+    [
+     1500,
+     964.8
+    ],
+    [
+     2000,
+     964.8
+    ],
+    [
+     2500,
+     964.8
+    ],
+    [
+     3000,
+     964.8
+    ],
+    [
+     3500,
+     964.8
+    ],
+    [
+     4000,
+     964.8
+    ],
+    [
+     4500,
+     964.8
+    ],
+    [
+     5000,
+     964.8
+    ],
+    [
+     5500,
+     964.8
+    ],
+    [
+     6000,
+     919.8
+    ],
+    [
+     6500,
+     849.2
+    ],
+    [
+     7000,
+     788.4
+    ],
+    [
+     7500,
+     735.9
+    ],
+    [
+     8000,
+     689.8
+    ],
+    [
+     8500,
+     649.3
+    ],
+    [
+     9000,
+     613.2
+    ],
+    [
+     9500,
+     581.0
+    ],
+    [
+     10000,
+     551.8
+    ],
+    [
+     10500,
+     525.6
+    ],
+    [
+     11000,
+     501.8
+    ],
+    [
+     11500,
+     479.8
+    ],
+    [
+     12000,
+     459.9
+    ],
+    [
+     12500,
+     441.5
+    ],
+    [
+     13000,
+     339.6
+    ],
+    [
+     13500,
+     327.0
+    ],
+    [
+     14000,
+     315.3
+    ]
+   ],
+   "maxRPM": 14000,
+   "inertia": 0.08,
+   "friction": 2,
+   "dynamicFriction": 0.0003,
+   "electricalEfficiency": 1,
+   "maxRegenPower": 520,
+   "maxRegenTorque": 868.3,
+   "energyStorage": "mainBattery",
+   "uiName": "Electric Motor",
+   "soundConfig": "soundConfigMotor",
+   "torqueReactionNodes:": [
+    "e1l",
+    "e2l",
+    "e4r"
+   ],
+   "waterDamage": {
+    "[engineGroup]:": [
+     "engine_intake"
+    ]
+   },
+   "engineBlock": {
+    "[engineGroup]:": [
+     "engine_block"
+    ]
+   },
+   "breakTriggerBeam": "engine"
+  },
+  "vehicleController": {
+   "shiftLogicName": "electricMotor",
+   "motorNames": [
+    "mainEngine"
+   ],
+   "automaticModes": "PRND",
+   "topSpeedLimitReverse": -1,
+   "onePedalRegenCoef": 0.519,
+   "defaultRegenStrength": 1
+  },
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "group": "lansdale_engine"
+   },
+   {
+    "engineGroup": "engine_block"
+   },
+   {
+    "nodeWeight": 38
+   },
+   [
+    "e1r",
+    0.22,
+    -1.775,
+    0.185,
+    {
+     "chemEnergy": 1000,
+     "burnRate": 0.39,
+     "flashPoint": 800,
+     "specHeat": 0.2,
+     "selfIgnitionCoef": false,
+     "smokePoint": 650,
+     "baseTemp": "thermals",
+     "conductionRadius": 0.12
+    }
+   ],
+   [
+    "e1l",
+    0.22,
+    -1.535,
+    0.185
+   ],
+   [
+    "e2r",
+    -0.31,
+    -1.775,
+    0.185,
+    {
+     "chemEnergy": 1000,
+     "burnRate": 0.39,
+     "flashPoint": 800,
+     "specHeat": 0.2,
+     "selfIgnitionCoef": false,
+     "smokePoint": 650,
+     "baseTemp": "thermals",
+     "conductionRadius": 0.12
+    }
+   ],
+   [
+    "e2l",
+    -0.31,
+    -1.535,
+    0.185
+   ],
+   {
+    "engineGroup": [
+     "engine_block",
+     "engine_intake"
+    ]
+   },
+   [
+    "e3r",
+    0.22,
+    -1.915,
+    0.61,
+    {
+     "isExhaust": "mainEngine",
+     "chemEnergy": 1000,
+     "burnRate": 0.39,
+     "flashPoint": 800,
+     "specHeat": 0.2,
+     "selfIgnitionCoef": false,
+     "smokePoint": 650,
+     "baseTemp": "thermals",
+     "conductionRadius": 0.12
+    }
+   ],
+   [
+    "e3l",
+    0.22,
+    -1.395,
+    0.61
+   ],
+   [
+    "e4r",
+    -0.31,
+    -1.915,
+    0.61,
+    {
+     "chemEnergy": 1000,
+     "burnRate": 0.39,
+     "flashPoint": 800,
+     "specHeat": 0.2,
+     "selfIgnitionCoef": false,
+     "smokePoint": 650,
+     "baseTemp": "thermals",
+     "conductionRadius": 0.12
+    }
+   ],
+   [
+    "e4l",
+    -0.31,
+    -1.395,
+    0.61
+   ],
+   {
+    "engineGroup": ""
+   },
+   {
+    "group": ""
+   },
+   [
+    "em1r",
+    -0.46,
+    -1.695,
+    0.46,
+    {
+     "nodeWeight": 3
+    }
+   ]
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 8400600,
+    "beamDamp": 150
+   },
+   {
+    "beamDeform": 540000,
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "deformGroup": "mainEngine",
+    "deformationTriggerRatio": 0.001
+   },
+   [
+    "e1r",
+    "e1l"
+   ],
+   [
+    "e2r",
+    "e2l"
+   ],
+   [
+    "e3r",
+    "e3l"
+   ],
+   [
+    "e4r",
+    "e4l"
+   ],
+   [
+    "e1r",
+    "e2r"
+   ],
+   [
+    "e1l",
+    "e2l"
+   ],
+   [
+    "e3r",
+    "e4r"
+   ],
+   [
+    "e3l",
+    "e4l"
+   ],
+   [
+    "e1r",
+    "e3r"
+   ],
+   [
+    "e1l",
+    "e3l"
+   ],
+   [
+    "e2r",
+    "e4r",
+    {
+     "isExhaust": "mainEngine"
+    }
+   ],
+   [
+    "e2l",
+    "e4l"
+   ],
+   [
+    "e2r",
+    "e3r"
+   ],
+   [
+    "e2l",
+    "e3l"
+   ],
+   [
+    "e2r",
+    "e3l"
+   ],
+   [
+    "e2l",
+    "e3r"
+   ],
+   [
+    "e1r",
+    "e4r"
+   ],
+   [
+    "e1l",
+    "e4l"
+   ],
+   [
+    "e1r",
+    "e4l"
+   ],
+   [
+    "e1l",
+    "e4r"
+   ],
+   [
+    "e1r",
+    "e2l"
+   ],
+   [
+    "e1l",
+    "e2r"
+   ],
+   [
+    "e3r",
+    "e4l"
+   ],
+   [
+    "e3l",
+    "e4r"
+   ],
+   {
+    "beamSpring": 4400000,
+    "beamDamp": 150
+   },
+   {
+    "beamDeform": 90000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "em1r",
+    "e3l"
+   ],
+   [
+    "em1r",
+    "e3r"
+   ],
+   [
+    "em1r",
+    "e4l"
+   ],
+   [
+    "em1r",
+    "e4r"
+   ],
+   [
+    "em1r",
+    "e1r"
+   ],
+   [
+    "em1r",
+    "e1l"
+   ],
+   [
+    "em1r",
+    "e2l"
+   ],
+   [
+    "em1r",
+    "e2r"
+   ],
+   {
+    "deformGroup": "",
+    "deformationTriggerRatio": ""
+   },
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "triangles": [
+   [
+    "id1:",
+    "id2:",
+    "id3:"
+   ],
+   {
+    "groundModel": "metal"
+   },
+   {
+    "triangleType": "NONCOLLIDABLE"
+   },
+   {
+    "dragCoef": 0
+   },
+   [
+    "e2l",
+    "e2r",
+    "e1r"
+   ],
+   [
+    "e1r",
+    "e1l",
+    "e2l"
+   ],
+   {
+    "triangleType": "NORMALTYPE"
+   }
+  ],
+  "components": {
+   "engineType": {
+    "ICE": false,
+    "EV": true
+   }
+  },
+  "soundConfigMotor": {
+   "sampleName": "ElectricMotor",
+   "mainGain": -3
+  },
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "ecvt/walkingSound",
+    {
+     "name": "walkingSound"
+    }
+   ]
+  ],
+  "walkingSound": {
+   "warningMaxSpeed": 8,
+   "warningVolume": 0.4,
+   "reverseVolume": "$reverseVolume",
+   "reverseChime": "$reverseChime"
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "hx_drive_lansdale_engine",
+    [
+     "lansdale_engine"
+    ]
+   ]
+  ],
+  "glowMap": {
+   "hx_flow": {
+    "simpleFunction": "hxFlow",
+    "off": "hx_flow",
+    "on": "hx_flow_on",
+    "on_intense": "hx_flow_regen"
+   },
+   "hx_core": {
+    "simpleFunction": "hxCore",
+    "off": "hx_core",
+    "on": "hx_core_on",
+    "on_intense": "hx_core_hot"
+   },
+   "hx_bar1": {
+    "simpleFunction": "hxBar1",
+    "off": "hx_bar1",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar2": {
+    "simpleFunction": "hxBar2",
+    "off": "hx_bar2",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar3": {
+    "simpleFunction": "hxBar3",
+    "off": "hx_bar3",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar4": {
+    "simpleFunction": "hxBar4",
+    "off": "hx_bar4",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar5": {
+    "simpleFunction": "hxBar5",
+    "off": "hx_bar5",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   }
+  },
+  "props": [
+   [
+    "func",
+    "mesh",
+    "idRef:",
+    "idX:",
+    "idY:",
+    "baseRotation",
+    "rotation",
+    "translation",
+    "min",
+    "max",
+    "offset",
+    "multiplier"
+   ],
+   [
+    "hxSpin",
+    "hx_rotor_lansdale_engine",
+    "e2r",
+    "e1r",
+    "e2l",
+    {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    {
+     "x": 1,
+     "y": 0,
+     "z": 0
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    -360,
+    360,
+    0,
+    1,
+    {
+     "baseTranslationGlobal": {
+      "x": -0.125,
+      "y": -1.655,
+      "z": 0.3813
+     },
+     "baseRotationGlobal": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     }
+    }
+   ]
+  ]
+ }
+}

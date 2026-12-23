@@ -82,8 +82,10 @@ local function setup(device)
   --the game gives the peak in horsepower
   local peak = (motor.maxPower or 130) * 745.7
   device.motor = electric.newMotor(peak, motor.maxTorque or 300, (motor.maxRPM or 14000) * rpmToAV, ambient)
-  --a parked EV conditions its pack before a drive, but only so far
+  --the pack starts conditioned or at the outside temperature, by the game's preheated start option
   device.pack = electric.newBattery(battery.energyCapacity / 3600000, peak * 1.15, "ev", min(max(ambient, 10), 35))
+  electric.conditioner(device.pack, v.data[device.batteryName])
+  electric.startConditioned(device.pack, ambient)
   device.baseRegenTorque = motor.maxWantedRegenTorque
   dragPack.setup(device, battery)
   return true
@@ -202,6 +204,8 @@ local function updateData(device, dt)
         accessories = device.accessories * 0.001,
         motorTemp = device.motor.temperature,
         batteryTemp = pack.temperature,
+        conditioning = pack.conditioning,
+        conditionPower = pack.thermalPower * 0.001,
         ambient = ambient,
         limited = device.limited
       }
@@ -220,7 +224,7 @@ local function new(jbeamData)
   device.gearIndex = 1
   device.setLock = nop
 
-  device.topSpeed = jbeamData.topSpeed or 50
+  device.topSpeed = max(tonumber(jbeamData.topSpeed) or 50, 5)
   device.batteryName = jbeamData.batteryName or "mainBattery"
   device.distance, device.recovered, device.used = 0, 0, 0
   device.lights, device.peakPower = {}, 40

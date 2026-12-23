@@ -23,7 +23,7 @@
   "bluebuck_doorpanel_FR_2door": "",
   "bluebuck_doorpanel_R_2door_hardtop": "",
   "bluebuck_driveshaft": "bluebuck_driveshaft",
-  "bluebuck_engine": "bluebuck_engine_electric_motor_368kw",
+  "bluebuck_engine": "bluebuck_engine_electric_motor_460kw",
   "bluebuck_enginemounts": "bluebuck_enginemounts_heavy",
   "bluebuck_fascia_F": "bluebuck_fascia_F",
   "bluebuck_fascia_R": "bluebuck_fascia_R",

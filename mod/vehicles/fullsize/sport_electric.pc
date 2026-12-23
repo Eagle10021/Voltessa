@@ -61,7 +61,7 @@
   "fullsize_shock_R": "fullsize_shock_R_race",
   "fullsize_headlight_L": "fullsize_headlight_L",
   "fullsize_mirror_R": "fullsize_mirror_R",
-  "fullsize_engine": "fullsize_engine_electric_motor_381kw",
+  "fullsize_engine": "fullsize_engine_electric_motor_476kw",
   "fullsize_wheeldata_F": "fullsize_wheeldata_F",
   "fullsize_bumper_R": "fullsize_bumper_R",
   "fullsize_door_FL": "fullsize_door_FL",

@@ -1,0 +1,11 @@
+{
+ "bastion_skin_hellbringer": {
+  "information": {
+   "authors": "Voltessa",
+   "name": "HellBringer",
+   "value": 2500
+  },
+  "slotType": "paint_design",
+  "globalSkin": "hellbringer"
+ }
+}

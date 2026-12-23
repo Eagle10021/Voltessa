@@ -1,0 +1,1081 @@
+{
+ "pickup_engine_electric_motor_hellbringer": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "HellBringer Drag Motor (1650 kW)",
+   "value": 69000.0
+  },
+  "slotType": "pickup_engine",
+  "slots": [
+   [
+    "type",
+    "default",
+    "description"
+   ],
+   [
+    "pickup_enginemounts",
+    "pickup_enginemounts",
+    "Engine Mounts",
+    {
+     "coreSlot": true
+    }
+   ],
+   [
+    "pickup_transmission",
+    "pickup_transmission_4A",
+    "Transmission"
+   ]
+  ],
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "electricMotor",
+    "mainEngine",
+    "dummy",
+    0
+   ]
+  ],
+  "mainEngine": {
+   "torque": [
+    [
+     "rpm",
+     "torque"
+    ],
+    [
+     0,
+     4464.6
+    ],
+    [
+     500,
+     4464.6
+    ],
+    [
+     1000,
+     4464.6
+    ],
+    [
+     1500,
+     4464.6
+    ],
+    [
+     2000,
+     4464.6
+    ],
+    [
+     2500,
+     4464.6
+    ],
+    [
+     3000,
+     4464.6
+    ],
+    [
+     3500,
+     4464.6
+    ],
+    [
+     4000,
+     3939.1
+    ],
+    [
+     4500,
+     3501.4
+    ],
+    [
+     5000,
+     3151.3
+    ],
+    [
+     5500,
+     2864.8
+    ],
+    [
+     6000,
+     2626.1
+    ],
+    [
+     6500,
+     2424.1
+    ],
+    [
+     7000,
+     2250.9
+    ],
+    [
+     7500,
+     2100.8
+    ],
+    [
+     8000,
+     1969.5
+    ],
+    [
+     8500,
+     1853.7
+    ],
+    [
+     9000,
+     1750.7
+    ],
+    [
+     9500,
+     1658.6
+    ],
+    [
+     10000,
+     1575.6
+    ],
+    [
+     10500,
+     1500.6
+    ],
+    [
+     11000,
+     1432.4
+    ],
+    [
+     11500,
+     1370.1
+    ],
+    [
+     12000,
+     1313.0
+    ],
+    [
+     12500,
+     1260.5
+    ],
+    [
+     13000,
+     969.6
+    ],
+    [
+     13500,
+     933.7
+    ],
+    [
+     14000,
+     900.4
+    ]
+   ],
+   "maxRPM": 14000,
+   "inertia": 0.08,
+   "friction": 2,
+   "dynamicFriction": 0.0003,
+   "electricalEfficiency": 1,
+   "maxRegenPower": 1485,
+   "maxRegenTorque": 4018.1,
+   "energyStorage": "mainBattery",
+   "uiName": "Electric Motor",
+   "soundConfig": "soundConfigMotor",
+   "torqueReactionNodes:": [
+    "e1l",
+    "e2l",
+    "e4r"
+   ],
+   "waterDamage": {
+    "[engineGroup]:": [
+     "engine_intake"
+    ]
+   },
+   "engineBlock": {
+    "[engineGroup]:": [
+     "engine_block"
+    ]
+   },
+   "breakTriggerBeam": "engine"
+  },
+  "vehicleController": {
+   "shiftLogicName": "electricMotor",
+   "motorNames": [
+    "mainEngine"
+   ],
+   "automaticModes": "PRND",
+   "topSpeedLimitReverse": -1,
+   "onePedalRegenCoef": 0.519,
+   "defaultRegenStrength": 1
+  },
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": true
+   },
+   {
+    "collision": true
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "nodeWeight": 21.49
+   },
+   {
+    "group": "pickup_engine"
+   },
+   {
+    "engineGroup": "engine_block"
+   },
+   {
+    "selfCollision": true
+   },
+   {
+    "collision": true
+   },
+   [
+    "e1r",
+    -0.1,
+    -1.1846,
+    0.5383,
+    {
+     "chemEnergy": 1000,
+     "burnRate": 0.39,
+     "flashPoint": 800,
+     "specHeat": 0.1,
+     "selfIgnitionCoef": false,
+     "smokePoint": 650,
+     "baseTemp": "thermals",
+     "conductionRadius": 0.2
+    }
+   ],
+   [
+    "e1l",
+    0.1,
+    -1.1846,
+    0.5383,
+    {
+     "chemEnergy": 1000,
+     "burnRate": 0.39,
+     "flashPoint": 800,
+     "specHeat": 0.1,
+     "selfIgnitionCoef": false,
+     "smokePoint": 650,
+     "baseTemp": "thermals",
+     "conductionRadius": 0.2
+    }
+   ],
+   [
+    "e2r",
+    -0.1,
+    -1.6743,
+    0.5563,
+    {
+     "isExhaust": "mainEngine"
+    }
+   ],
+   [
+    "e2l",
+    0.1,
+    -1.6743,
+    0.5563,
+    {
+     "isExhaust": "mainEngine"
+    }
+   ],
+   {
+    "engineGroup": [
+     "engine_block",
+     "engine_intake"
+    ]
+   },
+   {
+    "group": [
+     "pickup_engine",
+     "pickup_engine_intake"
+    ]
+   },
+   [
+    "e3r",
+    -0.29,
+    -1.1729,
+    0.8881
+   ],
+   [
+    "e3l",
+    0.29,
+    -1.1729,
+    0.8881
+   ],
+   [
+    "e4r",
+    -0.29,
+    -1.6625,
+    0.9061
+   ],
+   [
+    "e4l",
+    0.29,
+    -1.6625,
+    0.9061
+   ],
+   {
+    "selfCollision": true
+   },
+   {
+    "collision": true
+   },
+   {
+    "nodeWeight": 12.24
+   },
+   [
+    "eacc",
+    0.0,
+    -1.7684,
+    0.7492
+   ],
+   [
+    "exhm2r",
+    -0.306,
+    -1.435,
+    0.6967
+   ],
+   [
+    "exhm2r",
+    -0.306,
+    -1.435,
+    0.6967
+   ],
+   [
+    "exhm2l",
+    0.306,
+    -1.435,
+    0.6967
+   ],
+   [
+    "exhm2l",
+    0.306,
+    -1.435,
+    0.6967
+   ],
+   {
+    "chemEnergy": false,
+    "burnRate": false,
+    "flashPoint": false,
+    "specHeat": false,
+    "smokePoint": false,
+    "selfIgnitionCoef": false,
+    "baseTemp": false,
+    "conductionRadius": false
+   },
+   {
+    "engineGroup": ""
+   },
+   {
+    "group": ""
+   },
+   [
+    "em1r",
+    -0.27,
+    -1.5,
+    0.7,
+    {
+     "nodeWeight": 3,
+     "selfCollision": false
+    }
+   ],
+   [
+    "em1l",
+    0.27,
+    -1.5,
+    0.7,
+    {
+     "nodeWeight": 3,
+     "selfCollision": false
+    }
+   ]
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 8100100,
+    "beamDamp": 470
+   },
+   {
+    "beamDeform": 315000,
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "deformGroup": "mainEngine",
+    "deformationTriggerRatio": 0.001
+   },
+   [
+    "e1r",
+    "e1l"
+   ],
+   [
+    "e1r",
+    "e2r"
+   ],
+   [
+    "e1r",
+    "e2l"
+   ],
+   [
+    "e1r",
+    "e3r"
+   ],
+   [
+    "e1r",
+    "e3l"
+   ],
+   [
+    "e1r",
+    "e4r"
+   ],
+   [
+    "e1r",
+    "e4l"
+   ],
+   [
+    "e1l",
+    "e2r"
+   ],
+   [
+    "e1l",
+    "e2l"
+   ],
+   [
+    "e1l",
+    "e3r"
+   ],
+   [
+    "e1l",
+    "e3l"
+   ],
+   [
+    "e1l",
+    "e4r"
+   ],
+   [
+    "e1l",
+    "e4l"
+   ],
+   [
+    "e2r",
+    "e2l"
+   ],
+   [
+    "e2r",
+    "e3r"
+   ],
+   [
+    "e2r",
+    "e3l"
+   ],
+   [
+    "e2r",
+    "e4r"
+   ],
+   [
+    "e2r",
+    "e4l"
+   ],
+   [
+    "e2l",
+    "e3r"
+   ],
+   [
+    "e2l",
+    "e3l"
+   ],
+   [
+    "e2l",
+    "e4r"
+   ],
+   [
+    "e2l",
+    "e4l"
+   ],
+   [
+    "e3r",
+    "e3l"
+   ],
+   [
+    "e3r",
+    "e4r"
+   ],
+   [
+    "e3r",
+    "e4l"
+   ],
+   [
+    "e3l",
+    "e4r"
+   ],
+   [
+    "e3l",
+    "e4l"
+   ],
+   [
+    "e4r",
+    "e4l"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|BOUNDED",
+    "beamLongBound": 0.1,
+    "beamShortBound": 0.2
+   },
+   {
+    "beamSpring": 3200100,
+    "beamDamp": 470
+   },
+   {
+    "deformLimit": 0.1
+   },
+   {
+    "beamDeform": 5000,
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "deformGroup": "mainEngine",
+    "deformationTriggerRatio": 0.001
+   },
+   [
+    "exhm2r",
+    "e2r"
+   ],
+   [
+    "exhm2r",
+    "e4r"
+   ],
+   [
+    "exhm2r",
+    "e1r"
+   ],
+   [
+    "exhm2r",
+    "e3r"
+   ],
+   [
+    "exhm2r",
+    "e2l"
+   ],
+   [
+    "exhm2r",
+    "e4l"
+   ],
+   [
+    "exhm2r",
+    "e1l"
+   ],
+   [
+    "exhm2r",
+    "e3l"
+   ],
+   [
+    "exhm2l",
+    "e2l"
+   ],
+   [
+    "exhm2l",
+    "e4l"
+   ],
+   [
+    "exhm2l",
+    "e1l"
+   ],
+   [
+    "exhm2l",
+    "e3l"
+   ],
+   [
+    "exhm2l",
+    "e2r"
+   ],
+   [
+    "exhm2l",
+    "e4r"
+   ],
+   [
+    "exhm2l",
+    "e1r"
+   ],
+   [
+    "exhm2l",
+    "e3r"
+   ],
+   {
+    "deformGroup": "mainEngine",
+    "deformationTriggerRatio": 0.001
+   },
+   [
+    "eacc",
+    "e2r"
+   ],
+   [
+    "eacc",
+    "e4r"
+   ],
+   [
+    "eacc",
+    "e2l"
+   ],
+   [
+    "eacc",
+    "e4l"
+   ],
+   [
+    "eacc",
+    "e1l"
+   ],
+   [
+    "eacc",
+    "e3l"
+   ],
+   [
+    "eacc",
+    "e1r"
+   ],
+   [
+    "eacc",
+    "e3r"
+   ],
+   {
+    "deformLimit": ""
+   },
+   {
+    "beamSpring": 2956300,
+    "beamDamp": 130.43
+   },
+   {
+    "beamDeform": 63000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "em1r",
+    "e3l"
+   ],
+   [
+    "em1r",
+    "e3r"
+   ],
+   [
+    "em1r",
+    "e4l"
+   ],
+   [
+    "em1r",
+    "e4r"
+   ],
+   [
+    "em1r",
+    "e1r"
+   ],
+   [
+    "em1r",
+    "e1l"
+   ],
+   [
+    "em1r",
+    "e2l"
+   ],
+   [
+    "em1r",
+    "e2r"
+   ],
+   [
+    "em1l",
+    "e3l"
+   ],
+   [
+    "em1l",
+    "e3r"
+   ],
+   [
+    "em1l",
+    "e4l"
+   ],
+   [
+    "em1l",
+    "e4r"
+   ],
+   [
+    "em1l",
+    "e1r"
+   ],
+   [
+    "em1l",
+    "e1l"
+   ],
+   [
+    "em1l",
+    "e2l"
+   ],
+   [
+    "em1l",
+    "e2r"
+   ],
+   {
+    "deformGroup": ""
+   },
+   {
+    "beamPrecompression": 0.8,
+    "beamType": "|SUPPORT",
+    "beamLongBound": 0.8
+   },
+   {
+    "beamSpring": 9400,
+    "beamDamp": 0
+   },
+   {
+    "beamDeform": 350,
+    "beamStrength": 700
+   },
+   {
+    "deformGroup": "engbay_break",
+    "deformationTriggerRatio": 0.01
+   },
+   {
+    "optional": true
+   },
+   [
+    "e2r",
+    "rad2"
+   ],
+   [
+    "e2l",
+    "rad2"
+   ],
+   [
+    "e4r",
+    "rad2"
+   ],
+   [
+    "e4l",
+    "rad2"
+   ],
+   {
+    "optional": false
+   },
+   {
+    "deformGroup": "",
+    "deformationTriggerRatio": ""
+   },
+   {
+    "beamPrecompression": 0.95,
+    "beamSpring": 3200100,
+    "beamDamp": 470
+   },
+   {
+    "beamDeform": 45350,
+    "beamStrength": 30100
+   },
+   {
+    "disableMeshBreaking": true,
+    "disableTriangleBreaking": true
+   },
+   [
+    "eacc",
+    "e1l",
+    {
+     "name": "engine"
+    }
+   ],
+   [
+    "eacc",
+    "e3l",
+    {
+     "name": "engine"
+    }
+   ],
+   [
+    "eacc",
+    "e1r",
+    {
+     "name": "engine"
+    }
+   ],
+   [
+    "eacc",
+    "e3r",
+    {
+     "name": "engine"
+    }
+   ],
+   [
+    "exhm2l",
+    "exhm2r",
+    {
+     "name": "engine"
+    }
+   ],
+   {
+    "disableMeshBreaking": "",
+    "disableTriangleBreaking": ""
+   },
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "triangles": [
+   [
+    "id1:",
+    "id2:",
+    "id3:"
+   ],
+   {
+    "dragCoef": 1
+   },
+   {
+    "triangleType": "NORMALTYPE"
+   },
+   {
+    "externalCollisionBias": "out"
+   },
+   [
+    "e4r",
+    "e2r",
+    "eacc"
+   ],
+   [
+    "eacc",
+    "e2r",
+    "e2l"
+   ],
+   [
+    "eacc",
+    "e2l",
+    "e4l"
+   ],
+   {
+    "disable": "$=$components.intake ~= nil and $components.intake.disableAccessoryDriveTri"
+   },
+   [
+    "eacc",
+    "e4l",
+    "e4r"
+   ],
+   {
+    "disable": ""
+   },
+   {
+    "disable": "$=$components.transmission ~= nil and $components.transmission.disableBellHousingTris"
+   },
+   {
+    "disable": ""
+   },
+   [
+    "e3l",
+    "exhm2l",
+    "e1l"
+   ],
+   [
+    "e3l",
+    "e4l",
+    "exhm2l"
+   ],
+   [
+    "exhm2l",
+    "e2l",
+    "e1l"
+   ],
+   [
+    "e4r",
+    "e3r",
+    "exhm2r"
+   ],
+   [
+    "e3r",
+    "e1r",
+    "exhm2r"
+   ],
+   [
+    "exhm2r",
+    "e1r",
+    "e2r"
+   ],
+   [
+    "e4r",
+    "exhm2r",
+    "e2r"
+   ],
+   [
+    "e4l",
+    "e2l",
+    "exhm2l"
+   ],
+   {
+    "disable": "$=$components.transmission ~= nil and $components.transmission.disableBellHousingTris"
+   },
+   [
+    "e3l",
+    "e1l",
+    "e1r"
+   ],
+   [
+    "e1r",
+    "e3r",
+    "e3l"
+   ],
+   {
+    "disable": ""
+   },
+   {
+    "externalCollisionBias": ""
+   }
+  ],
+  "components": {
+   "engineType": {
+    "ICE": false,
+    "EV": true
+   }
+  },
+  "soundConfigMotor": {
+   "sampleName": "ElectricMotor",
+   "mainGain": -3
+  },
+  "controller": [
+   [
+    "fileName"
+   ],
+   [
+    "ecvt/walkingSound",
+    {
+     "name": "walkingSound"
+    }
+   ]
+  ],
+  "walkingSound": {
+   "warningMaxSpeed": 8,
+   "warningVolume": 0.4,
+   "reverseVolume": "$reverseVolume",
+   "reverseChime": "$reverseChime"
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "hx_drive_pickup_engine",
+    [
+     "pickup_engine"
+    ]
+   ]
+  ],
+  "glowMap": {
+   "hx_flow": {
+    "simpleFunction": "hxFlow",
+    "off": "hx_flow",
+    "on": "hx_flow_on",
+    "on_intense": "hx_flow_regen"
+   },
+   "hx_core": {
+    "simpleFunction": "hxCore",
+    "off": "hx_core",
+    "on": "hx_core_on",
+    "on_intense": "hx_core_hot"
+   },
+   "hx_bar1": {
+    "simpleFunction": "hxBar1",
+    "off": "hx_bar1",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar2": {
+    "simpleFunction": "hxBar2",
+    "off": "hx_bar2",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar3": {
+    "simpleFunction": "hxBar3",
+    "off": "hx_bar3",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar4": {
+    "simpleFunction": "hxBar4",
+    "off": "hx_bar4",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar5": {
+    "simpleFunction": "hxBar5",
+    "off": "hx_bar5",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   }
+  },
+  "props": [
+   [
+    "func",
+    "mesh",
+    "idRef:",
+    "idX:",
+    "idY:",
+    "baseRotation",
+    "rotation",
+    "translation",
+    "min",
+    "max",
+    "offset",
+    "multiplier"
+   ],
+   [
+    "hxSpin",
+    "hx_rotor_pickup_engine",
+    "e2r",
+    "e2l",
+    "e1r",
+    {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    {
+     "x": 0,
+     "y": 1,
+     "z": 0
+    },
+    {
+     "x": 0,
+     "y": 0,
+     "z": 0
+    },
+    -360,
+    360,
+    0,
+    1,
+    {
+     "baseTranslationGlobal": {
+      "x": 0.0,
+      "y": -1.5436,
+      "z": 0.7034
+     },
+     "baseRotationGlobal": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+     }
+    }
+   ]
+  ]
+ }
+}

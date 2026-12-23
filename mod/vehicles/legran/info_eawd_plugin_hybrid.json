@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.655,
+   -2.07,
+   -0.202
+  ],
+  [
+   1.315,
+   2.735,
+   1.15
+  ]
+ ],
+ "Body Style": "Sedan",
+ "Config Type": "Factory",
+ "Drivetrain": "AWD",
+ "Weight": 1691,
+ "Years": {
+  "max": 1993,
+  "min": 1989
+ },
+ "defaultPaintName1": "Silver",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "SC",
+ "Power": 384,
+ "PowerPeakRPM": "4550 - 5200",
+ "Torque": 621,
+ "TorquePeakRPM": "3400 - 4250",
+ "Configuration": "E-AWD PH-EV (Plug-in Hybrid)",
+ "Description": "Power-split hybrid with a larger battery: drives electrically until the charge is low or the pedal is floored. A motor of its own drives the rear wheels, with no driveshaft from the front.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 82500,
+ "Population": 3000
+}

@@ -52,7 +52,7 @@
   "starlander_doorpanel_RR": "starlander_doorpanel_luxury_RR",
   "starlander_driveshaft_F": "starlander_driveshaft_F",
   "starlander_driveshaft_R": "starlander_driveshaft_R",
-  "starlander_engine": "starlander_engine_electric_motor_631kw",
+  "starlander_engine": "starlander_engine_electric_motor_789kw",
   "starlander_engine_guard": "starlander_engine_guard",
   "starlander_enginemounts": "starlander_enginemounts",
   "starlander_exhaust": "",

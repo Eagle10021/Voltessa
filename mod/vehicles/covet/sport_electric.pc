@@ -27,7 +27,7 @@
   "covet_doorglass_R": "covet_doorglass_R_light",
   "covet_doorpanel_L": "",
   "covet_doorpanel_R": "",
-  "covet_engine": "covet_engine_electric_motor_265kw",
+  "covet_engine": "covet_engine_electric_motor_331kw",
   "covet_enginemounts": "covet_enginemounts",
   "covet_fascia_F": "covet_fascia_F",
   "covet_fascia_R": "covet_fascia_R",

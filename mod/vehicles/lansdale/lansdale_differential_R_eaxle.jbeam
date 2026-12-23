@@ -1,0 +1,273 @@
+{
+ "lansdale_differential_R_eaxle": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Electric Rear Axle (for hybrids, no driveshaft)",
+   "value": 3200
+  },
+  "slotType": "lansdale_differential_R",
+  "slots2": [
+   [
+    "name",
+    "allowTypes",
+    "denyTypes",
+    "default",
+    "description"
+   ],
+   [
+    "lansdale_halfshaft_R",
+    [
+     "lansdale_halfshaft_R"
+    ],
+    [],
+    "lansdale_halfshaft_R",
+    "Rear Halfshafts"
+   ]
+  ],
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "ecvtRearMotor",
+    "rearMotor",
+    "dummy",
+    0,
+    {
+     "uiName": "Rear Electric Motor"
+    }
+   ],
+   [
+    "torsionReactor",
+    "torsionReactorR",
+    "rearMotor",
+    1
+   ],
+   [
+    "differential",
+    "differential_R",
+    "torsionReactorR",
+    1,
+    {
+     "deformGroups": [
+      "differential_R"
+     ],
+     "diffType": "open",
+     "uiName": "Rear Differential",
+     "defaultVirtualInertia": 0.25
+    }
+   ]
+  ],
+  "differential_R": {
+   "friction": 3.48,
+   "dynamicFriction": 0.0016,
+   "torqueLossCoef": 0.03,
+   "gearRatio": 10.5
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "lansdale_diff_R",
+    [
+     "lansdale_subframe_R",
+     "lansdale_diff_R"
+    ]
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": false
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "group": "lansdale_diff_R"
+   },
+   {
+    "nodeWeight": 15.0
+   },
+   [
+    "rdiffr",
+    -0.15,
+    1.565,
+    0.28,
+    {
+     "nodeWeight": 21.67
+    }
+   ],
+   [
+    "rdiff",
+    0.0,
+    1.39,
+    0.19,
+    {
+     "nodeWeight": 21.67
+    }
+   ],
+   [
+    "rdiffl",
+    0.15,
+    1.565,
+    0.28,
+    {
+     "nodeWeight": 21.67
+    }
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 1101000,
+    "beamDamp": 60
+   },
+   {
+    "beamDeform": 35000,
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "optional": true
+   },
+   {
+    "deformGroup": "differential_R",
+    "deformationTriggerRatio": 0.001
+   },
+   [
+    "rdiffr",
+    "rdiffl"
+   ],
+   [
+    "rdiff",
+    "rdiffr"
+   ],
+   [
+    "rdiff",
+    "rdiffl"
+   ],
+   [
+    "rdiffl",
+    "rx1l"
+   ],
+   [
+    "rdiffl",
+    "rx3l"
+   ],
+   [
+    "rdiffl",
+    "rx2l"
+   ],
+   [
+    "rdiffl",
+    "rx4l"
+   ],
+   [
+    "rdiffl",
+    "rx1r"
+   ],
+   [
+    "rdiffl",
+    "rx2r"
+   ],
+   [
+    "rdiffl",
+    "rx4r"
+   ],
+   [
+    "rdiffl",
+    "rx3r"
+   ],
+   [
+    "rdiffr",
+    "rx1l"
+   ],
+   [
+    "rdiffr",
+    "rx3l"
+   ],
+   [
+    "rdiffr",
+    "rx2l"
+   ],
+   [
+    "rdiffr",
+    "rx4l"
+   ],
+   [
+    "rdiffr",
+    "rx1r"
+   ],
+   [
+    "rdiffr",
+    "rx2r"
+   ],
+   [
+    "rdiffr",
+    "rx4r"
+   ],
+   [
+    "rdiffr",
+    "rx3r"
+   ],
+   [
+    "rdiff",
+    "rx1r"
+   ],
+   [
+    "rdiff",
+    "rx1l"
+   ],
+   [
+    "rdiff",
+    "rx3r"
+   ],
+   [
+    "rdiff",
+    "rx3l"
+   ],
+   {
+    "deformGroup": "",
+    "deformationTriggerRatio": ""
+   },
+   {
+    "optional": false
+   }
+  ],
+  "torsionReactorR": {
+   "torqueReactionNodes:": [
+    "rx5l",
+    "rx5r",
+    "rx4r"
+   ]
+  }
+ }
+}

@@ -92,7 +92,7 @@
   "tire_R_14x8": "tire_R_205_55_14_race",
   "wheel_F_4": "wheel_12a_14x8_F",
   "wheel_R_4": "wheel_12a_14x8_R",
-  "miramar_transmission_hybrid_battery": "miramar_transmission_hybrid_battery_regular"
+  "miramar_transmission_hybrid_battery": "miramar_transmission_hybrid_battery_regular_sport"
  },
  "vars": {
   "$headlightPitchComp": 0.7,

@@ -19,12 +19,12 @@
   "min": 1984
  },
  "Configuration": "Sport EV (Electric)",
- "Description": "Full electric conversion: 526 kW motor, single-speed gear and a 45 kWh battery.",
+ "Description": "Full electric conversion: 657 kW motor, single-speed gear and a 45 kWh battery.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 715,
- "Torque": 558,
+ "Power": 894,
+ "Torque": 698,
  "Value": 499000,
  "Population": 2000
 }

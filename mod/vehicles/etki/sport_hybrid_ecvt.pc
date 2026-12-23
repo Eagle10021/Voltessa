@@ -112,7 +112,7 @@
   "licenseplate_design_2_1": "none",
   "etki_steer": "etki_steer_01a",
   "etki_power_steering": "none",
-  "etki_transmission_hybrid_battery": "etki_transmission_hybrid_battery_regular"
+  "etki_transmission_hybrid_battery": "etki_transmission_hybrid_battery_regular_sport"
  },
  "format": 2
 }

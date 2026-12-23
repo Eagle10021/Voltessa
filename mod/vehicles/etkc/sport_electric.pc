@@ -12,7 +12,7 @@
   "etk_DSE_drivemodes_sport_plus": "etk_DSE_drivemodes_sport_plus",
   "brakepad_F_carbon": "brakepad_F_carbon",
   "brakepad_R_carbon": "brakepad_R_carbon",
-  "etk_engine": "etk_engine_electric_motor_375kw",
+  "etk_engine": "etk_engine_electric_motor_469kw",
   "etk_enginemounts": "etk_enginemounts_heavy",
   "etk_transfer_case": "etk_transfer_case_AWD",
   "etk_transmission": "etk_transmission_electric_reducer_250kmh",

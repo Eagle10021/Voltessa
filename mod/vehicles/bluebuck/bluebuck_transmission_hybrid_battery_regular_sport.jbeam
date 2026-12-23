@@ -1,0 +1,580 @@
+{
+ "bluebuck_transmission_hybrid_battery_regular_sport": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Regular Hybrid Battery, Sport Tune (1.9 kWh, 27 kg)",
+   "value": 3300.0
+  },
+  "slotType": "bluebuck_transmission_hybrid_battery",
+  "variables": [
+   [
+    "name",
+    "type",
+    "unit",
+    "category",
+    "default",
+    "min",
+    "max",
+    "title",
+    "description"
+   ],
+   [
+    "$hybridCharge",
+    "range",
+    "%",
+    "Hybrid",
+    60,
+    0,
+    100,
+    "Starting Charge",
+    "Battery charge when the vehicle spawns",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$hybridEngineStart",
+    "range",
+    "%",
+    "Hybrid",
+    60,
+    40,
+    80,
+    "Charge Target",
+    "The engine and the motors share the work so the battery stays around this charge",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$hybridEngineSpeed",
+    "range",
+    "%",
+    "Hybrid",
+    100,
+    60,
+    160,
+    "Engine Speed Limit",
+    "Engine speed in normal driving compared to what suits this engine and weight best, flooring the pedal ignores it",
+    {
+     "stepDis": 5
+    }
+   ],
+   [
+    "$packConditioner",
+    "range",
+    "",
+    "Battery",
+    1,
+    0,
+    1,
+    "Battery Conditioner",
+    "1: cools and heats the battery pack to keep it in its best range, using some of its power",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$packCoolAbove",
+    "range",
+    "C",
+    "Battery",
+    30,
+    20,
+    45,
+    "Conditioner: Cool Above",
+    "Pack temperature from which the conditioner cools it",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$packHeatBelow",
+    "range",
+    "C",
+    "Battery",
+    10,
+    -10,
+    25,
+    "Conditioner: Heat Below",
+    "Pack temperature below which the conditioner warms it",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$reverseVolume",
+    "range",
+    "%",
+    "Sound",
+    60,
+    0,
+    100,
+    "Reverse Sound",
+    "Volume of the warning sound outside the car in reverse",
+    {
+     "stepDis": 5
+    }
+   ],
+   [
+    "$reverseChime",
+    "range",
+    "",
+    "Sound",
+    1,
+    0,
+    1,
+    "Reverse Chime",
+    "1: a soft repeating beep in the cabin while reverse is selected",
+    {
+     "stepDis": 1
+    }
+   ]
+  ],
+  "energyStorage": [
+   [
+    "type",
+    "name"
+   ],
+   [
+    "electricBattery",
+    "hybridBattery"
+   ]
+  ],
+  "hybridBattery": {
+   "energyType": "electricEnergy",
+   "batteryCapacity": 1.9,
+   "startingCapacity": "$=$hybridCharge * 0.019",
+   "conditioner": "$packConditioner",
+   "coolAbove": "$packCoolAbove",
+   "heatBelow": "$packHeatBelow"
+  },
+  "gearbox": {
+   "plugIn": false,
+   "engineStartCharge": "$hybridEngineStart",
+   "chargeTarget": "$hybridEngineStart",
+   "chargeBand": 20,
+   "quietEngineSpeed": "$hybridEngineSpeed",
+   "motorTune": 1.25
+  },
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "group": "hx_pack"
+   },
+   {
+    "nodeWeight": 3.32
+   },
+   [
+    "hxp1",
+    -0.304,
+    2.207,
+    0.377
+   ],
+   [
+    "hxp2",
+    -0.304,
+    2.207,
+    0.533
+   ],
+   [
+    "hxp3",
+    -0.304,
+    2.689,
+    0.377
+   ],
+   [
+    "hxp4",
+    -0.304,
+    2.689,
+    0.533
+   ],
+   [
+    "hxp5",
+    0.294,
+    2.207,
+    0.377
+   ],
+   [
+    "hxp6",
+    0.294,
+    2.207,
+    0.533
+   ],
+   [
+    "hxp7",
+    0.294,
+    2.689,
+    0.377
+   ],
+   [
+    "hxp8",
+    0.294,
+    2.689,
+    0.533
+   ],
+   {
+    "group": ""
+   },
+   {
+    "collision": true
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamType": "|NORMAL",
+    "beamPrecompression": 1,
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 598000.0,
+    "beamDamp": 29.9,
+    "beamDeform": "FLT_MAX",
+    "beamStrength": "FLT_MAX"
+   },
+   {
+    "deformGroup": ""
+   },
+   [
+    "hxp1",
+    "hxp2"
+   ],
+   [
+    "hxp1",
+    "hxp3"
+   ],
+   [
+    "hxp1",
+    "hxp4"
+   ],
+   [
+    "hxp1",
+    "hxp5"
+   ],
+   [
+    "hxp1",
+    "hxp6"
+   ],
+   [
+    "hxp1",
+    "hxp7"
+   ],
+   [
+    "hxp1",
+    "hxp8"
+   ],
+   [
+    "hxp2",
+    "hxp3"
+   ],
+   [
+    "hxp2",
+    "hxp4"
+   ],
+   [
+    "hxp2",
+    "hxp5"
+   ],
+   [
+    "hxp2",
+    "hxp6"
+   ],
+   [
+    "hxp2",
+    "hxp7"
+   ],
+   [
+    "hxp2",
+    "hxp8"
+   ],
+   [
+    "hxp3",
+    "hxp4"
+   ],
+   [
+    "hxp3",
+    "hxp5"
+   ],
+   [
+    "hxp3",
+    "hxp6"
+   ],
+   [
+    "hxp3",
+    "hxp7"
+   ],
+   [
+    "hxp3",
+    "hxp8"
+   ],
+   [
+    "hxp4",
+    "hxp5"
+   ],
+   [
+    "hxp4",
+    "hxp6"
+   ],
+   [
+    "hxp4",
+    "hxp7"
+   ],
+   [
+    "hxp4",
+    "hxp8"
+   ],
+   [
+    "hxp5",
+    "hxp6"
+   ],
+   [
+    "hxp5",
+    "hxp7"
+   ],
+   [
+    "hxp5",
+    "hxp8"
+   ],
+   [
+    "hxp6",
+    "hxp7"
+   ],
+   [
+    "hxp6",
+    "hxp8"
+   ],
+   [
+    "hxp7",
+    "hxp8"
+   ],
+   {
+    "beamSpring": 598000.0,
+    "beamDamp": 29.9,
+    "beamDeform": 90000,
+    "beamStrength": 350000
+   },
+   [
+    "hxp1",
+    "f9r"
+   ],
+   [
+    "hxp1",
+    "f19r"
+   ],
+   [
+    "hxp1",
+    "f8r"
+   ],
+   [
+    "hxp1",
+    "f9l"
+   ],
+   [
+    "hxp2",
+    "f19r"
+   ],
+   [
+    "hxp2",
+    "f9r"
+   ],
+   [
+    "hxp2",
+    "f18r"
+   ],
+   [
+    "hxp2",
+    "f19l"
+   ],
+   [
+    "hxp3",
+    "f10r"
+   ],
+   [
+    "hxp3",
+    "f20r"
+   ],
+   [
+    "hxp3",
+    "f10"
+   ],
+   [
+    "hxp3",
+    "f10l"
+   ],
+   [
+    "hxp4",
+    "f20r"
+   ],
+   [
+    "hxp4",
+    "f10r"
+   ],
+   [
+    "hxp4",
+    "f20"
+   ],
+   [
+    "hxp4",
+    "f20l"
+   ],
+   [
+    "hxp5",
+    "f9l"
+   ],
+   [
+    "hxp5",
+    "f19l"
+   ],
+   [
+    "hxp5",
+    "f8l"
+   ],
+   [
+    "hxp5",
+    "f9r"
+   ],
+   [
+    "hxp6",
+    "f19l"
+   ],
+   [
+    "hxp6",
+    "f9l"
+   ],
+   [
+    "hxp6",
+    "f18l"
+   ],
+   [
+    "hxp6",
+    "f19r"
+   ],
+   [
+    "hxp7",
+    "f10l"
+   ],
+   [
+    "hxp7",
+    "f10"
+   ],
+   [
+    "hxp7",
+    "f20l"
+   ],
+   [
+    "hxp7",
+    "f10r"
+   ],
+   [
+    "hxp8",
+    "f20l"
+   ],
+   [
+    "hxp8",
+    "f10l"
+   ],
+   [
+    "hxp8",
+    "f20"
+   ],
+   [
+    "hxp8",
+    "f20r"
+   ],
+   {
+    "beamPrecompression": 1
+   }
+  ],
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "hx_pack_bluebuck_regular",
+    [
+     "hx_pack"
+    ]
+   ]
+  ],
+  "glowMap": {
+   "hx_flow": {
+    "simpleFunction": "hxFlow",
+    "off": "hx_flow",
+    "on": "hx_flow_on",
+    "on_intense": "hx_flow_regen"
+   },
+   "hx_core": {
+    "simpleFunction": "hxCore",
+    "off": "hx_core",
+    "on": "hx_core_on",
+    "on_intense": "hx_core_hot"
+   },
+   "hx_bar1": {
+    "simpleFunction": "hxBar1",
+    "off": "hx_bar1",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar2": {
+    "simpleFunction": "hxBar2",
+    "off": "hx_bar2",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar3": {
+    "simpleFunction": "hxBar3",
+    "off": "hx_bar3",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar4": {
+    "simpleFunction": "hxBar4",
+    "off": "hx_bar4",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   },
+   "hx_bar5": {
+    "simpleFunction": "hxBar5",
+    "off": "hx_bar5",
+    "on": "hx_bar_on",
+    "on_intense": "hx_bar_low"
+   }
+  },
+  "slots": [
+   [
+    "type",
+    "default",
+    "description"
+   ],
+   [
+    "voltessa_ride",
+    "",
+    "Ride Height Helper Springs"
+   ]
+  ]
+ }
+}

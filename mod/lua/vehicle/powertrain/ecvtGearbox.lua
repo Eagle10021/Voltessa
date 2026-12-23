@@ -77,14 +77,16 @@ local function updateTorque(device, dt)
   local mg2Torque = 0
   if mode == "drive" or mode == "reverse" then
     local strongest = device.mg2MaxTorque * device.mg2Derate * (1 + (device.launchBoost or 0))
+    --a motor on the rear axle has taken its part of the battery already
+    local rearElectric = device.rear and device.rear.electricPower or 0
     mg2Torque = min(max(ringTorque - ringShare, -strongest), strongest)
     local speed = max(abs(ring), 5)
     if mg2Torque * ring >= 0 then
-      local available = max(device.dischargeLimit + mg1Electric, 0)
+      local available = max(device.dischargeLimit + mg1Electric - max(rearElectric, 0), 0)
       local limit = device.mg2 and electric.torqueForPower(device.mg2, ring, available) or available * device.motorEfficiency / speed
       mg2Torque = min(max(mg2Torque, -limit), limit)
     else
-      local limit = max(device.chargeLimit - mg1Electric, 0) / device.motorEfficiency / speed
+      local limit = max(device.chargeLimit - mg1Electric + min(rearElectric, 0), 0) / device.motorEfficiency / speed
       mg2Torque = min(max(mg2Torque, -limit), limit)
     end
   end
@@ -98,7 +100,16 @@ local function updateTorque(device, dt)
   else
     mg2Electric = mg2Power > 0 and mg2Power / device.motorEfficiency or mg2Power * device.motorEfficiency
   end
-  local batteryPower = mg2Electric - mg1Electric
+  if device.rear then
+    device.rear.driveFactor = factor
+    device.rear.regenFactor = electrics.values.ecvtRegenFactor or 1
+  end
+  local batteryPower = mg2Electric - mg1Electric + (device.rear and device.rear.electricPower or 0)
+  if device.gridMax > 0 then
+    --what the battery can not take on a long descent is burned in the brake resistors, as on a locomotive
+    device.gridPower = max(-batteryPower - device.packLimit, 0)
+    batteryPower = batteryPower + device.gridPower
+  end
   device.spentEnergy = device.spentEnergy + batteryPower * dt
   device.batteryPower = batteryPower
   device.mg1Electric = mg1Electric
@@ -140,6 +151,7 @@ local function sizeComponents(device)
     end
   end
   radius = count > 0 and radius / count or 0.32
+  device.wheelRadius = radius
   --ring torque for one m/s^2
   local unit = tonnes * 1000 * radius / max(abs(device.finalRatio), 0.5)
 
@@ -165,16 +177,20 @@ local function sizeComponents(device)
   local launch = min((4.4 + 9.5 * enginePower / 1000 / (tonnes * 1000)) * heavy, 6)
   --plug-in hybrids carry a stronger MG2 for driving without the engine
   launch = device.plugIn and launch * 1.2 or launch
+  --a sport or race hybrid battery part (motorTune) brings a stronger MG2 and a battery that gives more
+  local tune = min(max(data.motorTune or 1, 0.5), 3)
+  launch = launch * tune
   device.maxCarrierTorque = data.mg1MaxTorque and data.mg1MaxTorque / device.sunCoef or engineTorque * 1.35
   device.crankTorque = data.crankTorque or max(engineTorque * 0.5, 60)
-  device.mg2MaxTorque = data.mg2MaxTorque or unit * launch
+  device.mg2MaxTorque = data.mg2MaxTorque or data.wheelTorque and data.wheelTorque / max(abs(device.finalRatio), 0.5) or unit * launch
   device.maxRingTorque = data.maxRingTorque or device.mg2MaxTorque + engineTorque * device.ringCoef * 0.6
   device.maxReverseTorque = data.maxReverseTorque or device.mg2MaxTorque * 0.8
   --about 0.35 g on cars (0.2 g on heavy vehicles) once the brake pedal asks for that much, the pads add the rest
-  device.maxRegenTorque = data.maxRegenTorque or unit * (tonnes > 4 and 2 or 3.5)
+  device.maxRegenTorque = data.maxRegenTorque or data.wheelTorque and device.mg2MaxTorque * 0.5 or unit * (tonnes > 4 and 2 or 3.5)
+  device.gridMax = (data.gridPower or 0) * 1000
   device.coastTorque = data.coastTorque or unit * 0.22
   device.creepTorque = data.creepTorque or unit * 0.38
-  device.slewScale = max(unit * launch / 420, 0.2)
+  device.slewScale = max((data.wheelTorque and device.mg2MaxTorque * 0.5 or unit * launch) / 420, 0.2)
 
   local size = tonnes ^ 0.8
   --strong enough to drive normally without any help from the engine
@@ -184,8 +200,8 @@ local function sizeComponents(device)
     boost = min(boost, enginePower * (device.plugIn and 1 or 0.45))
   end
   --engine and battery together stay within the range of real hybrid buses and trucks
-  device.systemPowerMax = tonnes > 4 and enginePower * (device.plugIn and 1.5 or 1.3) or math.huge
-  device.batteryPowerMax = data.batteryPower and data.batteryPower * 1000 or boost
+  device.systemPowerMax = data.motorPower and data.motorPower * 1000 or tonnes > 4 and enginePower * (device.plugIn and 1.5 or 1.3) or math.huge
+  device.batteryPowerMax = data.batteryPower and data.batteryPower * 1000 or boost * tune
   device.batteryChargeMax = (data.batteryChargePower or (device.plugIn and 60 or 30) * size) * 1000
   --wheel power a regular hybrid covers without its engine at the target charge, 17 kW for a 1.4 t car
   device.electricPower = data.electricPower and data.electricPower * 1000 or min(13 * size * 1000, device.batteryPowerMax * 0.6)
@@ -196,7 +212,7 @@ local function sizeComponents(device)
   local ringTop = (data.mg2MaxRPM or 14000) * rpmToAV / device.mg2Reduction
   local sunTorque = device.maxCarrierTorque * device.sunCoef
   local ambient = electric.ambient()
-  device.mg2 = electric.newMotor(device.mg2MaxTorque * ringTop * 0.33, device.mg2MaxTorque, ringTop, ambient)
+  device.mg2 = electric.newMotor(data.motorPower and data.motorPower * 1000 or device.mg2MaxTorque * ringTop * 0.33, device.mg2MaxTorque, ringTop, ambient)
   device.mg1 = electric.newMotor(sunTorque * device.mg1MaxAV * 0.33, sunTorque, device.mg1MaxAV, ambient)
   device.size = electric.size(tonnes)
   device.pack = nil
@@ -281,6 +297,45 @@ local function stateOfCharge(device)
 end
 
 --decides when the engine runs, how much power it makes and how fast it turns
+--Shares the pedal and the electric braking with a motor on the rear axle, if there is one. Pulling away the back does
+--up to 40 %, at speed next to nothing, and more again as soon as the front wheels slip.
+local function splitAxles(device, drive, drag, direction, effective, speed, active, dt)
+  device.rearDrive = 0
+  local rear = device.rear
+  if not rear then
+    return drive, drag
+  end
+  if not rear.motor then
+    rear:size(device.tonnes or 1.4, device.wheelRadius or 0.32, device.jbeamData.rearMotorTune or device.jbeamData.motorTune)
+  end
+  --torque at the ring gear that one Nm of the rear motor stands for
+  local step = abs(rear.cumulativeGearRatio) / max(abs(device.finalRatio), 0.1)
+  local fade = min(max((speed - 8) / 14, 0), 1)
+  local wanted = 0.4 - 0.35 * fade
+  local front, back = abs(device.outputAV1) / max(abs(device.finalRatio), 0.1), abs(rear.outputAV1) / max(abs(rear.cumulativeGearRatio), 0.1)
+  local slip = (front - back) / (2 + 0.08 * back)
+  wanted = min(max(wanted + 0.5 * min(max(slip - 0.25, 0), 1) - 0.4 * min(max(-slip - 0.25, 0), 1), 0), 0.7)
+  device.rearShare = device.rearShare + min(max(wanted - device.rearShare, -2 * dt), 4 * dt)
+
+  rear.powered = active
+  if not active then
+    rear.driveTorque, rear.dragTorque = 0, 0
+    return drive, drag
+  end
+  rear.dischargeLimit = device.dischargeLimit * 0.6
+  rear.chargeLimit = device.chargeLimit * 0.4
+  local av = max(abs(rear.outputAV1), 5)
+  local able = rear.maxTorque * rear.motor.derate
+  local driving = min(drive * device.rearShare / step, able, min(rear.maxPower, rear.dischargeLimit * 0.9) / av)
+  rear.driveTorque = driving * direction
+  --the front gives up what the back takes over, but adds everything it has when the pedal is floored
+  device.rearDrive = driving * step
+  local kept = drive - device.rearDrive * (1 - effective)
+  local braking = min(abs(drag) * 0.3 / step, able, min(rear.maxPower, rear.chargeLimit) / av)
+  rear.dragTorque = drag < 0 and -braking or braking
+  return kept, drag - rear.dragTorque * step
+end
+
 local function updateGFX(device, dt)
   local engine = device.parent
   local values = electrics.values
@@ -301,6 +356,8 @@ local function updateGFX(device, dt)
     local ambient = electric.ambient()
     --plug-ins have a liquid-cooled, heated pack like an EV; regular hybrids an air-cooled one
     device.pack = electric.newBattery(kWh, device.batteryPowerMax, device.plugIn and "ev" or "hybrid", device.plugIn and min(max(ambient, 10), 35) or ambient)
+    electric.conditioner(device.pack, v.data[device.battery.name or "hybridBattery"] or v.data.hybridBattery)
+    electric.startConditioned(device.pack, ambient)
     device.ambient = ambient
   end
   if device.pack and device.mg2 then
@@ -320,6 +377,12 @@ local function updateGFX(device, dt)
     device.losses = cells + (device.mg1Heat + device.mg2Heat) / max(dt, 1e-6)
     electric.stepMotor(device.mg1, device.mg1Heat, dt, device.ambient, device.ready)
     electric.stepMotor(device.mg2, device.mg2Heat, dt, device.ambient, device.ready)
+    local rear = device.rear
+    if rear and rear.motor then
+      device.losses = device.losses + rear.heat / max(dt, 1e-6)
+      electric.stepMotor(rear.motor, rear.heat, dt, device.ambient, device.ready)
+      rear.heat = 0
+    end
     device.mg1Heat, device.mg2Heat = 0, 0
     electric.stepBattery(pack, cells * dt, dt, device.ambient, device.ready)
     device.mg1Derate, device.mg2Derate = device.mg1.derate, device.mg2.derate
@@ -342,6 +405,8 @@ local function updateGFX(device, dt)
   --the extra heat comes through the pack's resistance
   local pulse = 1 + min(max(values.brake_input or values.brake or 0, 0), 1)
   device.chargeLimit = device.batteryChargeMax * pulse * min(max((1 - soc) / 0.04, 0), 1) * (pack and pack.chargeDerate or 1)
+  device.packLimit = device.chargeLimit
+  device.chargeLimit = device.chargeLimit + device.gridMax
   --launch mode releases extra battery power and motor torque for a few seconds
   local boost = device.launchBoost or 0
   device.dischargeLimit = device.dischargeLimit * (1 + 1.3 * boost)
@@ -350,7 +415,8 @@ local function updateGFX(device, dt)
   local ignition = (values.ignitionLevel or 0) > 1
   local pedal = ignition and min(max(values.throttle or 0, 0), 1) or 0
   local sport = device.sportMode
-  local effective = pedal ^ (sport and 0.7 or 0.9)
+  --a truck that can pull 60 t has far more torque than it needs empty, so its pedal starts gently
+  local effective = pedal ^ (device.series and (sport and 1 or 1.3) or sport and 0.7 or 0.9)
   local ring = device.outputAV1
   local ringSpeed = abs(ring)
   local speed = abs(values.wheelspeed or 0)
@@ -366,15 +432,32 @@ local function updateGFX(device, dt)
   if device.plugIn then
     device.depleted = soc < device.chargeFloor + (device.depleted and 0.08 or 0)
   end
-  local sustaining = device.depleted or not device.plugIn
+  --the driver's choice (controller/ecvt/driveMode.lua): hold and charge drive as a regular hybrid at another charge
+  local driveMode = device.plugIn and device.driveMode or "auto"
+  local holding, filling = driveMode == "hold", driveMode == "charge"
+  local chargeGoal = device.chargeTarget
+  if holding then
+    device.heldCharge = device.heldCharge or min(max(soc, chargeGoal), 0.9)
+    chargeGoal = device.heldCharge
+  elseif filling then
+    chargeGoal = max(chargeGoal, 0.8)
+  end
+  local sustaining = device.depleted or not device.plugIn or holding or filling
+  --a compressor on the engine needs it running until the air tank is full again
+  local air = false
+  for _, compressor in ipairs(device.compressors) do
+    air = air or (compressor.pressureTank ~= nil and compressor.engaged)
+  end
+  --electric only: the engine is out of the game until the battery is low; a multiplayer copy follows its owner instead
+  local electricOnly = driveMode == "ev" and not device.depleted and not air and device.netEngineOn == nil
   --how far the charge is off its target, -1 is the point where the engine has to run
-  local balance = min(max((soc - device.chargeTarget) / device.chargeBand, -1), 1)
+  local balance = min(max((soc - chargeGoal) / device.chargeBand, -1), 1)
   --a fuller battery lets the motor do more alone, an emptier one calls the engine earlier
   local electricShare = balance > 0 and 0.62 + 0.3 * balance or 0.62 * (1 + 0.8 * balance)
   local electricPower = max(device.electricPower * (1 + 0.8 * balance), electricShare * device.dischargeLimit * device.motorEfficiency)
 
   --driver demand at the ring gear
-  local engineUsable = ignition and not engine.isDisabled and not engine.isBroken and device.enginePeakPower > 0
+  local engineUsable = ignition and not engine.isDisabled and not engine.isBroken and device.enginePeakPower > 0 and not electricOnly
   local engineMax = engineUsable and device.enginePeakPower or 0
   local drive, drag = 0, 0
   if moving and ignition then
@@ -391,7 +474,7 @@ local function updateGFX(device, dt)
         if device.plugIn then
           power = min(power, device.batteryPowerMax)
         end
-        local normal = min(device.mg2MaxTorque, power / max(ringSpeed, 5), full)
+        local normal = min(device.mg2MaxTorque * (device.series and 0.6 or 1), power / max(ringSpeed, 5), full)
         local knee = device.kickPedal - 0.05
         local share = min(effective / knee, 1)
         if sustaining then
@@ -408,7 +491,12 @@ local function updateGFX(device, dt)
     local lift = 1 - min(pedal / 0.08, 1)
     local travel = ring * direction
     --lift-off slows the car gently through MG2, and the last bit of speed turns into creep
-    drag = -direction * lift * device.coastTorque * (sport and 2 or 1) * min(max((travel - 8) / 25, 0), 1)
+    local coast = device.coastTorque * (sport and 2 or 1)
+    if device.brakeMode then
+      --B: three times the usual, as far as the battery can take it; a diesel-electric truck holds its trailer with it
+      coast = max(coast, min(device.coastTorque * (device.series and 9 or 3), device.maxRegenTorque, device.chargeLimit / max(ringSpeed, 5)))
+    end
+    drag = -direction * lift * coast * min(max((travel - 8) / 25, 0), 1)
     if device.creepEnabled and travel < 25 then
       drag = drag + direction * lift * device.creepTorque * min(max((25 - travel) / 15, 0), 1)
     end
@@ -418,6 +506,7 @@ local function updateGFX(device, dt)
   if device.launchHold then
     drive = min(drive, device.maxRingTorque * 0.12)
   end
+  drive, drag = splitAxles(device, drive, drag, direction, effective, speed, moving and ignition, dt)
   device.driveTorque = drive * direction
   device.driveDemand = drive > 0 and max(pedal, 0.02) or 0
   device.dragTorque = drag
@@ -431,7 +520,7 @@ local function updateGFX(device, dt)
   --the AI uses full throttle for everyday driving, so it only counts while it chases or flees
   local driverMode = ai and ai.mode or "disabled"
   local meansIt = driverMode == "disabled" or driverMode == "chase" or driverMode == "flee"
-  if moving and meansIt and not (device.pureElectric and not device.depleted) and pedal >= device.kickPedal then
+  if moving and meansIt and not electricOnly and pedal >= device.kickPedal then
     device.kickTimer = device.kickTimer + dt
   else
     device.kickTimer = 0
@@ -445,7 +534,7 @@ local function updateGFX(device, dt)
     device.kick = true
   end
 
-  local offset = (soc - device.chargeTarget) / device.chargeBand
+  local offset = (soc - chargeGoal) / device.chargeBand
   --a regular hybrid starts charging a little below its target, a plug-in has a narrow band and uses all of it
   device.lowCharge = sustaining and offset < (device.plugIn and (device.lowCharge and -0.5 or -1) or device.lowCharge and 0 or -0.4)
   --once the engine runs it brings the charge back to the target, at a stop only a real gap keeps it on
@@ -453,7 +542,7 @@ local function updateGFX(device, dt)
 
   --engine power request, stability and traction control cut it together with the motor
   local cut = min(values.throttleFactor or 1, engine.throttleFactor or 1)
-  local drivePower = drive * cut * ringSpeed / 0.93
+  local drivePower = (drive + device.rearDrive) * cut * ringSpeed / 0.93
   --the engine makes what the wheels need and corrects the charge on the side
   local chargeWish = sustaining and -balance * (balance < 0 and 16000 or 10000) * device.chargeScale or 0
   if device.charging then
@@ -468,12 +557,6 @@ local function updateGFX(device, dt)
   end
   if not moving then
     request = chargeWish + pedal * 20000 * device.chargeScale
-  end
-
-  --a compressor on the engine needs it running until the air tank is full again
-  local air = false
-  for _, compressor in ipairs(device.compressors) do
-    air = air or (compressor.pressureTank ~= nil and compressor.engaged)
   end
 
   device.engineTimer = device.engineTimer + dt
@@ -515,7 +598,7 @@ local function updateGFX(device, dt)
       power = max(power, 5000 * device.chargeScale)
     end
     --the battery can only take so much of what the wheels do not use
-    power = min(max(power, 0), engineMax, max(drivePower, 0) + device.chargeLimit)
+    power = min(max(power, 0), engineMax, max(drivePower, 0) + device.packLimit)
 
     --engine speed climbs with road speed instead of jumping to the redline
     local ceiling = device.enginePeakRPM * (device.speedLink + (1 - device.speedLink) * min(speed / device.linkSpeed, 1))
@@ -528,7 +611,7 @@ local function updateGFX(device, dt)
     end
     if not sport and not device.kick then
       --everyday driving stays below the limit; long climbs that drain the battery lift it step by step
-      local empty = sustaining and min(max((-1 - offset) / 0.75, 0), 1) or 0
+      local empty = sustaining and min(max((-1 - (filling and (soc - device.chargeTarget) / device.chargeBand or offset)) / 0.75, 0), 1) or 0
       ceiling = min(ceiling, device.quietRPM + (device.enginePeakRPM - device.quietRPM) * empty)
       power = min(power, max(device.quietPower, engineMax * empty))
     end
@@ -586,7 +669,7 @@ local function updateGFX(device, dt)
   values.ecvtElectric = device.isElectric and 1 or 0
   values.ecvtBatteryPower = device.batteryPower * 0.001
   values.ecvtEnginePower = (engine.combustionTorque or 0) * engine.outputAV1 * 0.001
-  values.ecvtMotorPower = device.mg2Torque * ring * 0.001
+  values.ecvtMotorPower = device.mg2Torque * ring * 0.001 + (device.rear and device.rear.torque * device.rear.outputAV1 * 0.001 or 0)
 
   lights.update(device.lights, dt, ignition, device.batteryPower * 0.001, device.batteryPowerMax * 0.001, soc, device.mg1AV * avToRPM)
 
@@ -598,6 +681,9 @@ local function updateGFX(device, dt)
       {
         mode = device.mode,
         sport = sport,
+        driveMode = device.plugIn and device.driveMode or nil,
+        brakeMode = device.brakeMode,
+        batteryLow = device.plugIn and device.depleted or false,
         ready = ignition,
         engineOn = device.engineOn,
         engineFiring = device.engineOn and engine.outputAV1 > device.fireAV,
@@ -605,11 +691,16 @@ local function updateGFX(device, dt)
         engineMaxRPM = engine.maxRPM,
         mg1RPM = device.mg1AV * avToRPM,
         ringRPM = ring * avToRPM,
-        sunRingRatio = device.sunCoef / device.ringCoef,
+        sunRingRatio = device.ringCoef > 0 and device.sunCoef / device.ringCoef or 0,
+        series = device.series,
+        gridPower = device.gridPower * 0.001,
         --kW, engine mechanical, motors electrical (positive uses power), battery positive while discharging
         enginePower = max((engine.combustionTorque or 0) * engine.outputAV1 * 0.001, 0),
         mg1Power = -device.mg1Electric * 0.001,
         mg2Power = device.mg2Electric * 0.001,
+        rearPower = device.rear and device.rear.electricPower * 0.001 or nil,
+        rearWheelPower = device.rear and device.rear.outputTorque1 * device.rear.outputAV1 * 0.001 or nil,
+        rearTemp = device.rear and device.rear.motor and device.rear.motor.temperature or nil,
         batteryPower = (device.batteryDraw or device.batteryPower) * 0.001,
         wheelPower = device.outputTorque1 * ring * 0.001,
         losses = (device.losses or 0) * 0.001,
@@ -617,6 +708,8 @@ local function updateGFX(device, dt)
         mg1Temp = device.mg1 and device.mg1.temperature,
         mg2Temp = device.mg2 and device.mg2.temperature,
         batteryTemp = device.pack and device.pack.temperature,
+        conditioning = device.pack and device.pack.conditioning,
+        conditionPower = device.pack and device.pack.thermalPower * 0.001,
         ambient = device.ambient,
         limited = device.limited,
         batteryPowerMax = device.batteryPowerMax * 0.001,
@@ -701,6 +794,8 @@ local function calculateInertia(device)
   device.cumulativeGearRatio = cumulativeGearRatio
   device.maxCumulativeGearRatio = maxCumulativeGearRatio
   device.finalRatio = cumulativeGearRatio
+  local rear = powertrain.getDevice("rearMotor")
+  device.rear = rear and rear.type == "ecvtRearMotor" and rear or nil
   device.compressors = {}
   for _, other in pairs(device.parent.children or {}) do
     if other.deviceCategories.pneumaticPowerSource then
@@ -795,6 +890,9 @@ local function resetState(device)
   device.spentEnergy = 0
   device.dischargeLimit = 0
   device.chargeLimit = 0
+  device.packLimit = 0
+  device.gridPower = 0
+  device.gridMax = device.gridMax or 0
   device.soc = 0
 
   --the car spawns ready to drive with the engine off
@@ -806,6 +904,9 @@ local function resetState(device)
   device.engineTimer = 0
   device.streamTimer = 0
   device.lowCharge = false
+  device.heldCharge = nil
+  device.rearShare = 0.4
+  device.rearDrive = 0
   device.charging = false
   device.restTimer = 0
   device.targetAV = (device.engineMinRPM or 1000) * rpmToAV
@@ -869,7 +970,9 @@ local function new(jbeamData)
     energyStorage = jbeamData.energyStorage,
     engineThrottleName = jbeamData.engineThrottleName or "ecvtEngineThrottle",
     --gear set
-    ringCoef = 1 / (1 + rho),
+    --diesel-electric: the engine turns a generator only, nothing of it reaches the wheels through gears
+    series = jbeamData.series == true,
+    ringCoef = jbeamData.series == true and 0 or 1 / (1 + rho),
     sunCoef = rho / (1 + rho),
     --motors
     mg1MaxAV = (jbeamData.mg1MaxRPM or 17000) * rpmToAV,
@@ -882,7 +985,9 @@ local function new(jbeamData)
     --middle and half width of the charge range that is held while the engine shares the work
     chargeTarget = min(max((jbeamData.chargeTarget or 60) / 100, 0.1), 0.85),
     chargeBand = (jbeamData.chargeBand or 20) / 100,
-    pureElectric = (jbeamData.pureElectric or 0) > 0.5,
+    --auto, ev, hold or charge; the tuning menu picks between the first two for the spawn
+    driveMode = (jbeamData.pureElectric or 0) > 0.5 and "ev" or "auto",
+    brakeMode = false,
     quietFactor = (jbeamData.quietEngineSpeed or 100) / 100,
     kickPedal = jbeamData.kickdownPedal or 0.92,
     --engine management

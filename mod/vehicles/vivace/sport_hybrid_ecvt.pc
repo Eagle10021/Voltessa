@@ -129,7 +129,7 @@
   "vivace_wheeldata_R": "vivace_wheeldata_R",
   "wheel_F_5": "wheel_11b_18x8_F",
   "wheel_R_5": "wheel_11b_18x8_R",
-  "vivace_transmission_hybrid_battery": "vivace_transmission_hybrid_battery_regular"
+  "vivace_transmission_hybrid_battery": "vivace_transmission_hybrid_battery_regular_sport"
  },
  "vars": {
   "$arb_spring_F": 35000,

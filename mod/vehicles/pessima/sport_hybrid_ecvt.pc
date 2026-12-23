@@ -114,7 +114,7 @@
   "tire_R_16x8": "tire_R_225_45_16_race",
   "wheel_F_5": "wheel_11a_16x8_F",
   "wheel_R_5": "wheel_11a_16x8_R",
-  "pessima_transmission_hybrid_battery": "pessima_transmission_hybrid_battery_regular"
+  "pessima_transmission_hybrid_battery": "pessima_transmission_hybrid_battery_regular_sport"
  },
  "vars": {
   "$headlightPitchComp": 0.7,

@@ -161,7 +161,7 @@
   "tire_R_19x9": "tire_R_245_35_19_race",
   "wheel_F_5": "wheel_07a_19x9_F",
   "wheel_R_5": "wheel_07a_19x9_R",
-  "sunburst2_transaxle_hybrid_battery": "sunburst2_transaxle_hybrid_battery_regular"
+  "sunburst2_transaxle_hybrid_battery": "sunburst2_transaxle_hybrid_battery_regular_sport"
  },
  "vars": {
   "$headlightPitchComp": 0.3,

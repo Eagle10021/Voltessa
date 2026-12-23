@@ -76,7 +76,7 @@
   "etki_ABS": "none",
   "etki_headlight_L": "etki_headlight_L_alt",
   "etki_radiator": "etki_radiator_race",
-  "etki_engine": "etki_engine_electric_motor_304kw",
+  "etki_engine": "etki_engine_electric_motor_379kw",
   "etki_spoiler_window": "none",
   "etki_doorpanel_RR": "none",
   "etki_lip_F": "etki_chinspoiler_kit",

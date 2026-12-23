@@ -15,11 +15,11 @@
  "Drivetrain": "AWD",
  "Weight": 1764,
  "Configuration": "Sport EV (Electric)",
- "Description": "Full electric conversion: 295 kW motor, single-speed gear and a 55 kWh battery.",
+ "Description": "Full electric conversion: 368 kW motor, single-speed gear and a 55 kWh battery.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 401,
+ "Power": 501,
  "Torque": 533,
  "Value": 134000,
  "Population": 2000

@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -1.497,
+   -3.495,
+   -0.881
+  ],
+  [
+   1.497,
+   6.545,
+   2.696
+  ]
+ ],
+ "Body Style": "Flatbed Truck",
+ "Config Type": "Factory",
+ "Drivetrain": "8x8",
+ "Weight": 11671,
+ "Years": {
+  "max": 2004,
+  "min": 2000
+ },
+ "defaultPaintName1": "White",
+ "Fuel Type": "Diesel",
+ "Induction Type": "Turbo",
+ "Power": 816,
+ "PowerPeakRPM": 1800,
+ "Torque": 2035,
+ "TorquePeakRPM": 1050,
+ "Configuration": "8x8 Plug-in Diesel-Electric",
+ "Description": "The diesel only runs a generator, 600 kW of traction motors do the pulling, from a standstill and without gear changes. 280 kWh battery, drives electrically until the charge is low.",
+ "Propulsion": "Hybrid",
+ "Transmission": "Diesel-Electric",
+ "Value": 522000,
+ "Population": 3000
+}

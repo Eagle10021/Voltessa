@@ -1,0 +1,32 @@
+{
+ "BoundingBox": [
+  [
+   -0.647,
+   -1.778,
+   -0.212
+  ],
+  [
+   1.293,
+   2.578,
+   1.208
+  ]
+ ],
+ "Body Style": "Sedan",
+ "Config Type": "Factory",
+ "Drivetrain": "AWD",
+ "Weight": 1366,
+ "defaultPaintName1": "Earth",
+ "defaultPaintName2": "Quicksilver",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 209,
+ "PowerPeakRPM": "5750 - 6800",
+ "Torque": 286,
+ "TorquePeakRPM": "3250 - 4900",
+ "Configuration": "E-AWD H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself. A motor of its own drives the rear wheels, with no driveshaft from the front.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 37500,
+ "Population": 3000
+}

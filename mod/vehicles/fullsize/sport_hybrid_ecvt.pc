@@ -82,7 +82,7 @@
   "fullsize_seat_FR": "",
   "fullsize_seat_FL": "fullsize_race_seat_FL",
   "fullsize_seats_R": "",
-  "fullsize_transmission_hybrid_battery": "fullsize_transmission_hybrid_battery_regular"
+  "fullsize_transmission_hybrid_battery": "fullsize_transmission_hybrid_battery_regular_sport"
  },
  "format": 2
 }

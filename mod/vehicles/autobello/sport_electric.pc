@@ -19,7 +19,7 @@
   "autobello_doordetent_R": "autobello_doordetent_R",
   "autobello_doorglass_L": "autobello_doorglass_L",
   "autobello_doorglass_R": "autobello_doorglass_R",
-  "autobello_engine": "autobello_engine_electric_motor_124kw",
+  "autobello_engine": "autobello_engine_electric_motor_155kw",
   "autobello_fender_FL": "autobello_fender_FL_c",
   "autobello_fender_FR": "autobello_fender_FR_c",
   "autobello_fender_RL": "autobello_fender_RL_c",

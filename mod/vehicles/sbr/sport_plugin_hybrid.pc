@@ -111,7 +111,7 @@
   "tire_R_18x11": "tire_R_295_30_18_race",
   "wheel_F_5": "wheel_dreid_c70_18x11_F",
   "wheel_R_5": "wheel_dreid_c70_18x11_R",
-  "sbr_transaxle_hybrid_battery": "sbr_transaxle_hybrid_battery_plugin"
+  "sbr_transaxle_hybrid_battery": "sbr_transaxle_hybrid_battery_plugin_sport"
  },
  "vars": {
   "$headlightPitchComp": 0.6,

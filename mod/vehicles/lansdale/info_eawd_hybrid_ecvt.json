@@ -1,0 +1,35 @@
+{
+ "BoundingBox": [
+  [
+   -0.7272,
+   -1.919,
+   -0.2373
+  ],
+  [
+   1.529,
+   3.194,
+   1.514
+  ]
+ ],
+ "Config Type": "Factory",
+ "Drivetrain": "AWD",
+ "Weight": 2061,
+ "Years": {
+  "max": 2007,
+  "min": 2003
+ },
+ "defaultPaintName1": "Deep Merlot",
+ "defaultPaintName2": "Gold Metallic",
+ "Fuel Type": "Gasoline",
+ "Induction Type": "NA",
+ "Power": 273,
+ "PowerPeakRPM": "4800 - 5400",
+ "Torque": 422,
+ "TorquePeakRPM": "3300 - 4500",
+ "Configuration": "E-AWD H-EV (Hybrid)",
+ "Description": "Regular power-split hybrid with a planetary e-CVT: engine and motors share the work, the small battery charges itself. A motor of its own drives the rear wheels, with no driveshaft from the front.",
+ "Propulsion": "Hybrid",
+ "Transmission": "e-CVT",
+ "Value": 70000,
+ "Population": 3000
+}

@@ -68,8 +68,78 @@
     0,
     0,
     1,
-    "Pure Electric Mode",
-    "1: the engine stays off even when the pedal is floored, until the battery is low",
+    "Start in EV Mode",
+    "1: electric only from the spawn, the engine stays off until the battery is low. Alt+E or the radial menu changes the mode while driving",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$packConditioner",
+    "range",
+    "",
+    "Battery",
+    1,
+    0,
+    1,
+    "Battery Conditioner",
+    "1: cools and heats the battery pack to keep it in its best range, using some of its power",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$packCoolAbove",
+    "range",
+    "C",
+    "Battery",
+    30,
+    20,
+    45,
+    "Conditioner: Cool Above",
+    "Pack temperature from which the conditioner cools it",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$packHeatBelow",
+    "range",
+    "C",
+    "Battery",
+    10,
+    -10,
+    25,
+    "Conditioner: Heat Below",
+    "Pack temperature below which the conditioner warms it",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$reverseVolume",
+    "range",
+    "%",
+    "Sound",
+    60,
+    0,
+    100,
+    "Reverse Sound",
+    "Volume of the warning sound outside the car in reverse",
+    {
+     "stepDis": 5
+    }
+   ],
+   [
+    "$reverseChime",
+    "range",
+    "",
+    "Sound",
+    1,
+    0,
+    1,
+    "Reverse Chime",
+    "1: a soft repeating beep in the cabin while reverse is selected",
     {
      "stepDis": 1
     }
@@ -88,7 +158,10 @@
   "hybridBattery": {
    "energyType": "electricEnergy",
    "batteryCapacity": 56.9,
-   "startingCapacity": "$=$hybridCharge * 0.569"
+   "startingCapacity": "$=$hybridCharge * 0.569",
+   "conditioner": "$packConditioner",
+   "coolAbove": "$packCoolAbove",
+   "heatBelow": "$packHeatBelow"
   },
   "gearbox": {
    "plugIn": true,
@@ -109,7 +182,7 @@
     "selfCollision": false
    },
    {
-    "collision": true
+    "collision": false
    },
    {
     "nodeMaterial": "|NM_METAL"
@@ -125,54 +198,57 @@
    },
    [
     "hxp1",
-    -0.414,
-    -0.724,
-    0.137
+    -0.276,
+    0.436,
+    0.728
    ],
    [
     "hxp2",
-    -0.414,
-    -0.724,
-    0.357
+    -0.276,
+    0.436,
+    0.912
    ],
    [
     "hxp3",
-    -0.414,
-    1.342,
-    0.137
+    -0.276,
+    1.264,
+    0.728
    ],
    [
     "hxp4",
-    -0.414,
-    1.342,
-    0.357
+    -0.276,
+    1.264,
+    0.912
    ],
    [
     "hxp5",
-    0.414,
-    -0.724,
-    0.137
+    0.276,
+    0.436,
+    0.728
    ],
    [
     "hxp6",
-    0.414,
-    -0.724,
-    0.357
+    0.276,
+    0.436,
+    0.912
    ],
    [
     "hxp7",
-    0.414,
-    1.342,
-    0.137
+    0.276,
+    1.264,
+    0.728
    ],
    [
     "hxp8",
-    0.414,
-    1.342,
-    0.357
+    0.276,
+    1.264,
+    0.912
    ],
    {
     "group": ""
+   },
+   {
+    "collision": true
    }
   ],
   "beams": [
@@ -315,99 +391,131 @@
    },
    [
     "hxp1",
-    "b10r"
+    "mf1r"
    ],
    [
     "hxp1",
-    "b0r"
+    "mf11r"
    ],
    [
     "hxp1",
-    "ff14r"
+    "mf12r"
+   ],
+   [
+    "hxp1",
+    "mf11l"
    ],
    [
     "hxp2",
-    "b10r"
+    "mf1r"
    ],
    [
     "hxp2",
-    "ff14r"
+    "mf11r"
    ],
    [
     "hxp2",
-    "b0r"
+    "mf12r"
+   ],
+   [
+    "hxp2",
+    "mf11l"
    ],
    [
     "hxp3",
-    "tcas4r"
+    "mf2r"
    ],
    [
     "hxp3",
-    "tcas6"
+    "mf12r"
    ],
    [
     "hxp3",
-    "tcas2r"
+    "mf11r"
+   ],
+   [
+    "hxp3",
+    "mf12l"
    ],
    [
     "hxp4",
-    "tcas4r"
+    "mf2r"
    ],
    [
     "hxp4",
-    "tcas2r"
+    "mf12r"
    ],
    [
     "hxp4",
-    "tcas6"
+    "mf11r"
+   ],
+   [
+    "hxp4",
+    "mf12l"
    ],
    [
     "hxp5",
-    "ff14l"
+    "mf1l"
    ],
    [
     "hxp5",
-    "b0l"
+    "mf11l"
    ],
    [
     "hxp5",
-    "ff13l"
+    "mf12l"
+   ],
+   [
+    "hxp5",
+    "mf11r"
    ],
    [
     "hxp6",
-    "ff14l"
+    "mf1l"
    ],
    [
     "hxp6",
-    "b0l"
+    "mf11l"
    ],
    [
     "hxp6",
-    "ff13l"
+    "mf12l"
+   ],
+   [
+    "hxp6",
+    "mf11r"
    ],
    [
     "hxp7",
-    "tcas4l"
+    "mf2l"
    ],
    [
     "hxp7",
-    "tcas6"
+    "mf12l"
    ],
    [
     "hxp7",
-    "tcas4r"
+    "mf11l"
+   ],
+   [
+    "hxp7",
+    "mf12r"
    ],
    [
     "hxp8",
-    "tcas4l"
+    "mf2l"
    ],
    [
     "hxp8",
-    "tcas6"
+    "mf12l"
    ],
    [
     "hxp8",
-    "tcas4r"
+    "mf11l"
+   ],
+   [
+    "hxp8",
+    "mf12r"
    ],
    {
     "beamPrecompression": 1

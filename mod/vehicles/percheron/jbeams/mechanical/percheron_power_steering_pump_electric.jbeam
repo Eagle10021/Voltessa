@@ -1,0 +1,41 @@
+{
+ "percheron_power_steering_pump_electric": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Electric Power Steering Pump",
+   "value": 900
+  },
+  "slotType": "percheron_power_steering_pump",
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "electricPump",
+    "steeringPump",
+    "dummy",
+    0
+   ]
+  ],
+  "steeringPump": {
+   "hydraulicPTOPressureBaseSyncName": "steeringPTOPressure",
+   "hydraulicPTOFlowBaseSyncName": "steeringPTOFlow",
+   "hydraulicPTOMaxFlowRateBaseSyncName": "steeringPTOMaxFlowRate",
+   "pumpType": "fixedDisplacement",
+   "pumpMaxDisplacement": 2e-05,
+   "pumpWorkingPressure": 14000000,
+   "reliefOpeningPressure": 14000000,
+   "reliefPressureRange": 500000,
+   "reliefValveArea": 0.0002,
+   "gearRatio": 1.5,
+   "isConnected": true,
+   "accumulatorMaxVolume": 0.0001,
+   "pumpLoopEvent": "event:>Vehicle>Hydraulics>Pump_Big_02",
+   "pumpLoopNode": "en2l",
+   "pumpSoundVolume": 0.08
+  }
+ }
+}

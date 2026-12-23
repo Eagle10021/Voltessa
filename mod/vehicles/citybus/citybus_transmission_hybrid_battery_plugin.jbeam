@@ -68,8 +68,78 @@
     0,
     0,
     1,
-    "Pure Electric Mode",
-    "1: the engine stays off even when the pedal is floored, until the battery is low",
+    "Start in EV Mode",
+    "1: electric only from the spawn, the engine stays off until the battery is low. Alt+E or the radial menu changes the mode while driving",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$packConditioner",
+    "range",
+    "",
+    "Battery",
+    1,
+    0,
+    1,
+    "Battery Conditioner",
+    "1: cools and heats the battery pack to keep it in its best range, using some of its power",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$packCoolAbove",
+    "range",
+    "C",
+    "Battery",
+    30,
+    20,
+    45,
+    "Conditioner: Cool Above",
+    "Pack temperature from which the conditioner cools it",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$packHeatBelow",
+    "range",
+    "C",
+    "Battery",
+    10,
+    -10,
+    25,
+    "Conditioner: Heat Below",
+    "Pack temperature below which the conditioner warms it",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$reverseVolume",
+    "range",
+    "%",
+    "Sound",
+    60,
+    0,
+    100,
+    "Reverse Sound",
+    "Volume of the warning sound outside the car in reverse",
+    {
+     "stepDis": 5
+    }
+   ],
+   [
+    "$reverseChime",
+    "range",
+    "",
+    "Sound",
+    1,
+    0,
+    1,
+    "Reverse Chime",
+    "1: a soft repeating beep in the cabin while reverse is selected",
     {
      "stepDis": 1
     }
@@ -88,7 +158,10 @@
   "hybridBattery": {
    "energyType": "electricEnergy",
    "batteryCapacity": 88.0,
-   "startingCapacity": "$=$hybridCharge * 0.88"
+   "startingCapacity": "$=$hybridCharge * 0.88",
+   "conditioner": "$packConditioner",
+   "coolAbove": "$packCoolAbove",
+   "heatBelow": "$packHeatBelow"
   },
   "gearbox": {
    "plugIn": true,
@@ -173,6 +246,9 @@
    ],
    {
     "group": ""
+   },
+   {
+    "collision": true
    }
   ],
   "beams": [

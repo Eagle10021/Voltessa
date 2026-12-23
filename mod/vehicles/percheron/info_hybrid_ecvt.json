@@ -1,0 +1,34 @@
+{
+ "BoundingBox": [
+  [
+   -1.497,
+   -3.462,
+   -0.706
+  ],
+  [
+   1.497,
+   3.4,
+   3.331
+  ]
+ ],
+ "Body Style": "Fifth Wheel Truck",
+ "Config Type": "Factory",
+ "Drivetrain": "6x4",
+ "Weight": 9296,
+ "Years": {
+  "max": 2004,
+  "min": 2000
+ },
+ "Fuel Type": "Diesel",
+ "Induction Type": "Turbo",
+ "Power": 816,
+ "PowerPeakRPM": 1850,
+ "Torque": 2460,
+ "TorquePeakRPM": 1000,
+ "Configuration": "Diesel-Electric",
+ "Description": "The diesel only runs a generator, 600 kW of traction motors do the pulling, from a standstill and without gear changes. 70 kWh battery, brake resistors for long descents.",
+ "Propulsion": "Hybrid",
+ "Transmission": "Diesel-Electric",
+ "Value": 437000,
+ "Population": 3000
+}

@@ -111,15 +111,44 @@ function M.newBattery(kWh, power, kind, temperature)
     thermalPower = 0
   }
   if b.kind == "hybrid" then
-    --the fan pulls cabin air through the pack
-    b.coolingPower = max(400, kWh * 300)
-    b.heatingPower = 0
+    --the fan pulls cabin air through the pack, a small heater mat warms it in the cold
+    b.coolingPower = max(600, kWh * 450)
+    b.heatingPower = max(500, kWh * 350)
   else
     --chiller on the refrigerant circuit and a coolant heater
-    b.coolingPower = max(kWh * 100, 2500)
-    b.heatingPower = max(kWh * 50, 1500)
+    b.coolingPower = max(kWh * 160, 4000)
+    b.heatingPower = max(kWh * 100, 2500)
   end
+  --battery conditioner: on, cools above and heats below these temperatures (C); changed by M.conditioner
+  b.conditionerOn = true
+  b.coolAbove = 30
+  b.heatBelow = 10
+  b.conditioning = nil
   return b
+end
+
+--Settings of the battery conditioner from the battery's jbeam section (Tuning sliders): conditioner 0 or 1,
+--coolAbove and heatBelow in C.
+function M.conditioner(b, data)
+  if not b or type(data) ~= "table" then return end
+  if data.conditioner ~= nil then b.conditionerOn = tonumber(data.conditioner) ~= 0 and data.conditioner ~= false end
+  b.coolAbove = min(max(tonumber(data.coolAbove) or b.coolAbove, 15), 50)
+  b.heatBelow = min(max(tonumber(data.heatBelow) or b.heatBelow, -20), b.coolAbove - 5)
+end
+
+--Temperature of the pack at spawn. With the game's "start with preheated engines" option the conditioner has
+--already brought it into its range (as if plugged in before the drive), otherwise it is at the outside temperature
+--like a car that has stood parked.
+function M.startConditioned(b, ambient)
+  if not b then return end
+  local preheated = settings and settings.getValue and settings.getValue("startThermalsPreHeated")
+  if preheated and b.conditionerOn then
+    local low, high = b.heatBelow + 8, b.coolAbove - 8
+    if low > high then low, high = (low + high) / 2, (low + high) / 2 end
+    b.temperature = min(max(ambient, low), high)
+  else
+    b.temperature = ambient
+  end
 end
 
 --resistance compared with 25 C: doubles about every 12 K colder
@@ -150,16 +179,19 @@ function M.stepBattery(b, heat, dt, ambient, ready)
   local t = b.temperature
   local used = 0
   local q = -b.conductance * (t - ambient)
-  if ready then
-    if t > 30 then
-      --cooling ramps up from 30 C and is at full power by 36 C
-      local cool = b.coolingPower * min((t - 30) / 6, 1)
+  b.conditioning = nil
+  if ready and b.conditionerOn then
+    if t > b.coolAbove then
+      --cooling ramps up from its set point and is at full power 3 K above it
+      local cool = b.coolingPower * min((t - b.coolAbove) / 3, 1)
       q = q - cool
       used = b.kind == "hybrid" and 40 + cool * 0.05 or cool / 2.5
-    elseif t < 10 and b.heatingPower > 0 then
-      local warm = b.heatingPower * min((10 - t) / 10, 1)
+      b.conditioning = "cooling"
+    elseif t < b.heatBelow and b.heatingPower > 0 then
+      local warm = b.heatingPower * min((b.heatBelow - t) / 4, 1)
       q = q + warm
       used = warm
+      b.conditioning = "heating"
     end
   end
   b.temperature = t + (heat + q * dt) / b.capacity

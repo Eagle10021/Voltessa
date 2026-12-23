@@ -25,7 +25,7 @@
   "bx_doorpanel_L": "",
   "bx_doorpanel_R": "",
   "bx_driveshaft_R": "bx_driveshaft_R",
-  "bx_engine": "bx_engine_electric_motor_324kw",
+  "bx_engine": "bx_engine_electric_motor_405kw",
   "bx_enginemounts": "bx_enginemounts_ultra",
   "bx_fender_L_fixed": "bx_fender_L_fixed_wide",
   "bx_fender_R_fixed": "bx_fender_R_fixed_wide",

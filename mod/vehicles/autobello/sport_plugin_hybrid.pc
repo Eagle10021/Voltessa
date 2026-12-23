@@ -87,7 +87,7 @@
   "vintage_seat_headrest": "",
   "wheel_F_4": "autobello_wheel_02_14x7_F",
   "wheel_R_4": "autobello_wheel_02_14x9_R",
-  "autobello_transaxle_hybrid_battery": "autobello_transaxle_hybrid_battery_plugin"
+  "autobello_transaxle_hybrid_battery": "autobello_transaxle_hybrid_battery_plugin_sport"
  },
  "vars": {
   "$headlightPitchComp": -0.1,

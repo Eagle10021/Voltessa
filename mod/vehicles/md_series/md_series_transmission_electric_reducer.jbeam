@@ -28,7 +28,7 @@
   ],
   "gearbox": {
    "uiName": "Reduction Gear",
-   "topSpeed": 29.2,
+   "topSpeed": "$=$evTopSpeed / 3.6",
    "friction": 4.69,
    "dynamicFriction": 0.0047,
    "torqueLossCoef": 0.015
@@ -474,12 +474,6 @@
     "fileName"
    ],
    [
-    "sound/AVAS",
-    {
-     "name": "AVAS"
-    }
-   ],
-   [
     "ecvt/slipControl",
     {
      "name": "slipControl"
@@ -498,11 +492,32 @@
     }
    ]
   ],
-  "AVAS": {
-   "forwardSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
-   "reverseSoundEvent": "event:>Engine>Pedestrian Warning>Version_02",
-   "warningMaxSpeed": 7,
-   "warningVolume": 0.3
-  }
+  "variables": [
+   [
+    "name",
+    "type",
+    "unit",
+    "category",
+    "default",
+    "min",
+    "max",
+    "title",
+    "description"
+   ],
+   [
+    "$evTopSpeed",
+    "range",
+    "km/h",
+    "Transmission",
+    105,
+    40,
+    450,
+    "Top Speed",
+    "Top speed the single-speed gear is chosen for. Higher gives a longer gear with less pull off the line, lower a shorter gear with more",
+    {
+     "stepDis": 5
+    }
+   ]
+  ]
  }
 }

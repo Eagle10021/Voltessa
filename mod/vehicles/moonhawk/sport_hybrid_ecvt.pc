@@ -91,7 +91,7 @@
   "tire_R_18x10_alt": "tire_R_275_40_18_alt_race",
   "wheel_F_5": "wheel_02b_18x10_F_alt",
   "wheel_R_5": "wheel_02b_18x10_R_alt",
-  "moonhawk_transmission_hybrid_battery": "moonhawk_transmission_hybrid_battery_regular"
+  "moonhawk_transmission_hybrid_battery": "moonhawk_transmission_hybrid_battery_regular_sport"
  },
  "vars": {
   "$headlightPitchComp": 0.4,

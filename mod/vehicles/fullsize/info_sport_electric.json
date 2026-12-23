@@ -19,11 +19,11 @@
  "defaultPaintName2": "Sea Blue",
  "defaultPaintName3": "Carbon Gray",
  "Configuration": "Sport EV (Electric)",
- "Description": "Full electric conversion: 381 kW motor, single-speed gear and a 65 kWh battery.",
+ "Description": "Full electric conversion: 476 kW motor, single-speed gear and a 65 kWh battery.",
  "Propulsion": "Electric",
  "Fuel Type": "Battery",
  "Transmission": "Single speed",
- "Power": 518,
+ "Power": 648,
  "Torque": 696,
  "Value": 174000,
  "Population": 2000

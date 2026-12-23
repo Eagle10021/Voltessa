@@ -1,0 +1,161 @@
+{
+ "pigeon_i4_transmission_hybrid_battery_regular_sport": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Regular Hybrid Battery, Sport Tune (0.65 kWh)",
+   "value": 2800.0
+  },
+  "slotType": "pigeon_i4_transmission_hybrid_battery",
+  "variables": [
+   [
+    "name",
+    "type",
+    "unit",
+    "category",
+    "default",
+    "min",
+    "max",
+    "title",
+    "description"
+   ],
+   [
+    "$hybridCharge",
+    "range",
+    "%",
+    "Hybrid",
+    60,
+    0,
+    100,
+    "Starting Charge",
+    "Battery charge when the vehicle spawns",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$hybridEngineStart",
+    "range",
+    "%",
+    "Hybrid",
+    60,
+    40,
+    80,
+    "Charge Target",
+    "The engine and the motors share the work so the battery stays around this charge",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$hybridEngineSpeed",
+    "range",
+    "%",
+    "Hybrid",
+    100,
+    60,
+    160,
+    "Engine Speed Limit",
+    "Engine speed in normal driving compared to what suits this engine and weight best, flooring the pedal ignores it",
+    {
+     "stepDis": 5
+    }
+   ],
+   [
+    "$packConditioner",
+    "range",
+    "",
+    "Battery",
+    1,
+    0,
+    1,
+    "Battery Conditioner",
+    "1: cools and heats the battery pack to keep it in its best range, using some of its power",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$packCoolAbove",
+    "range",
+    "C",
+    "Battery",
+    30,
+    20,
+    45,
+    "Conditioner: Cool Above",
+    "Pack temperature from which the conditioner cools it",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$packHeatBelow",
+    "range",
+    "C",
+    "Battery",
+    10,
+    -10,
+    25,
+    "Conditioner: Heat Below",
+    "Pack temperature below which the conditioner warms it",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$reverseVolume",
+    "range",
+    "%",
+    "Sound",
+    60,
+    0,
+    100,
+    "Reverse Sound",
+    "Volume of the warning sound outside the car in reverse",
+    {
+     "stepDis": 5
+    }
+   ],
+   [
+    "$reverseChime",
+    "range",
+    "",
+    "Sound",
+    1,
+    0,
+    1,
+    "Reverse Chime",
+    "1: a soft repeating beep in the cabin while reverse is selected",
+    {
+     "stepDis": 1
+    }
+   ]
+  ],
+  "energyStorage": [
+   [
+    "type",
+    "name"
+   ],
+   [
+    "electricBattery",
+    "hybridBattery"
+   ]
+  ],
+  "hybridBattery": {
+   "energyType": "electricEnergy",
+   "batteryCapacity": 0.65,
+   "startingCapacity": "$=$hybridCharge * 0.0065",
+   "conditioner": "$packConditioner",
+   "coolAbove": "$packCoolAbove",
+   "heatBelow": "$packHeatBelow"
+  },
+  "gearbox": {
+   "plugIn": false,
+   "engineStartCharge": "$hybridEngineStart",
+   "chargeTarget": "$hybridEngineStart",
+   "chargeBand": 20,
+   "quietEngineSpeed": "$hybridEngineSpeed",
+   "motorTune": 1.25
+  }
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "sunburst2_differential_R_eaxle": {
+  "information": {
+   "authors": "BeamNG (modified)",
+   "name": "Electric Rear Axle (for hybrids, no driveshaft)",
+   "value": 3200
+  },
+  "slotType": "sunburst2_differential_R",
+  "slots2": [
+   [
+    "name",
+    "allowTypes",
+    "denyTypes",
+    "default",
+    "description"
+   ],
+   [
+    "sunburst2_differential_R_carrier",
+    [
+     "sunburst2_differential_R_carrier"
+    ],
+    [],
+    "sunburst2_differential_R_carrier",
+    "Rear Differential Carrier",
+    {
+     "coreSlot": true
+    }
+   ]
+  ],
+  "powertrain": [
+   [
+    "type",
+    "name",
+    "inputName",
+    "inputIndex"
+   ],
+   [
+    "ecvtRearMotor",
+    "rearMotor",
+    "dummy",
+    0,
+    {
+     "uiName": "Rear Electric Motor"
+    }
+   ],
+   [
+    "torsionReactor",
+    "torsionReactorR",
+    "rearMotor",
+    1
+   ],
+   [
+    "differential",
+    "differential_R",
+    "torsionReactorR",
+    1,
+    {
+     "diffType": "open",
+     "gearRatio": 1,
+     "uiName": "Rear Differential",
+     "defaultVirtualInertia": 0.25
+    }
+   ]
+  ],
+  "differential_R": {
+   "friction": 2.5,
+   "dynamicFriction": 0.0011,
+   "torqueLossCoef": 0.03,
+   "gearRatio": 10.5
+  },
+  "flexbodies": [
+   [
+    "mesh",
+    "[group]:",
+    "nonFlexMaterials"
+   ],
+   [
+    "sunburst2_diff",
+    [
+     "sunburst2_diff_R",
+     "sunburst2_diff_R_carrier"
+    ]
+   ]
+  ],
+  "nodes": [
+   [
+    "id",
+    "posX",
+    "posY",
+    "posZ"
+   ],
+   {
+    "frictionCoef": 0.5
+   },
+   {
+    "nodeMaterial": "|NM_METAL"
+   },
+   {
+    "selfCollision": false
+   },
+   {
+    "collision": true
+   },
+   {
+    "group": "sunburst2_diff_R"
+   },
+   {
+    "nodeWeight": 6
+   },
+   [
+    "rdiff1r",
+    -0.1,
+    1.29,
+    0.272,
+    {
+     "nodeWeight": 16.0
+    }
+   ],
+   [
+    "rdiff1l",
+    0.1,
+    1.29,
+    0.272,
+    {
+     "nodeWeight": 16.0
+    }
+   ],
+   {
+    "group": ""
+   }
+  ],
+  "beams": [
+   [
+    "id1:",
+    "id2:"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   },
+   {
+    "beamSpring": 7001000,
+    "beamDamp": 125
+   },
+   {
+    "beamDeform": 660000,
+    "beamStrength": "FLT_MAX"
+   },
+   [
+    "rdiff1l",
+    "rdiff1r"
+   ],
+   [
+    "rdiff1r",
+    "rdiff2"
+   ],
+   [
+    "rdiff2",
+    "rdiff1l"
+   ],
+   {
+    "beamPrecompression": 1,
+    "beamType": "|NORMAL",
+    "beamLongBound": 1.0,
+    "beamShortBound": 1.0
+   }
+  ],
+  "torsionReactorR": {
+   "torqueReactionNodes:": [
+    "rx3l",
+    "rx3r",
+    "rx4r"
+   ]
+  }
+ }
+}

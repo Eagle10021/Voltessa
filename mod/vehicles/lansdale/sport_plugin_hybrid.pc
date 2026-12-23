@@ -153,7 +153,7 @@
   "tire_R_18x10": "tire_R_275_40_18_race",
   "wheel_F_5": "wheel_02a_18x10_F",
   "wheel_R_5": "wheel_02a_18x10_R",
-  "lansdale_transmission_hybrid_battery": "lansdale_transmission_hybrid_battery_plugin",
+  "lansdale_transmission_hybrid_battery": "lansdale_transmission_hybrid_battery_plugin_sport",
   "voltessa_ride": "lansdale_voltessa_ride_sport_plugin_hybrid"
  },
  "vars": {

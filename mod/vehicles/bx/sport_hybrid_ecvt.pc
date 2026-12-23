@@ -118,7 +118,7 @@
   "tire_R_17x9": "tire_R_245_35_17_race",
   "wheel_F_5": "wheel_23b_17x9_F",
   "wheel_R_5": "wheel_23b_17x9_R",
-  "bx_transmission_hybrid_battery": "bx_transmission_hybrid_battery_regular"
+  "bx_transmission_hybrid_battery": "bx_transmission_hybrid_battery_regular_sport"
  },
  "vars": {
   "$headlightPitchComp": 0.5,

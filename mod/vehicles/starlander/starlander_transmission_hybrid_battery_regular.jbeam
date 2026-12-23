@@ -59,6 +59,76 @@
     {
      "stepDis": 5
     }
+   ],
+   [
+    "$packConditioner",
+    "range",
+    "",
+    "Battery",
+    1,
+    0,
+    1,
+    "Battery Conditioner",
+    "1: cools and heats the battery pack to keep it in its best range, using some of its power",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$packCoolAbove",
+    "range",
+    "C",
+    "Battery",
+    30,
+    20,
+    45,
+    "Conditioner: Cool Above",
+    "Pack temperature from which the conditioner cools it",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$packHeatBelow",
+    "range",
+    "C",
+    "Battery",
+    10,
+    -10,
+    25,
+    "Conditioner: Heat Below",
+    "Pack temperature below which the conditioner warms it",
+    {
+     "stepDis": 1
+    }
+   ],
+   [
+    "$reverseVolume",
+    "range",
+    "%",
+    "Sound",
+    60,
+    0,
+    100,
+    "Reverse Sound",
+    "Volume of the warning sound outside the car in reverse",
+    {
+     "stepDis": 5
+    }
+   ],
+   [
+    "$reverseChime",
+    "range",
+    "",
+    "Sound",
+    1,
+    0,
+    1,
+    "Reverse Chime",
+    "1: a soft repeating beep in the cabin while reverse is selected",
+    {
+     "stepDis": 1
+    }
    ]
   ],
   "energyStorage": [
@@ -74,7 +144,10 @@
   "hybridBattery": {
    "energyType": "electricEnergy",
    "batteryCapacity": 3.05,
-   "startingCapacity": "$=$hybridCharge * 0.0305"
+   "startingCapacity": "$=$hybridCharge * 0.0305",
+   "conditioner": "$packConditioner",
+   "coolAbove": "$packCoolAbove",
+   "heatBelow": "$packHeatBelow"
   },
   "gearbox": {
    "plugIn": false,
@@ -111,53 +184,56 @@
    [
     "hxp1",
     -0.552,
-    0.948,
+    "$=0.948 + ($components.limo_offset ~= nil and $components.limo_offset.y or 0)",
     0.941
    ],
    [
     "hxp2",
     -0.552,
-    0.948,
+    "$=0.948 + ($components.limo_offset ~= nil and $components.limo_offset.y or 0)",
     1.098
    ],
    [
     "hxp3",
     -0.552,
-    1.271,
+    "$=1.271 + ($components.limo_offset ~= nil and $components.limo_offset.y or 0)",
     0.941
    ],
    [
     "hxp4",
     -0.552,
-    1.271,
+    "$=1.271 + ($components.limo_offset ~= nil and $components.limo_offset.y or 0)",
     1.098
    ],
    [
     "hxp5",
     0.552,
-    0.948,
+    "$=0.948 + ($components.limo_offset ~= nil and $components.limo_offset.y or 0)",
     0.941
    ],
    [
     "hxp6",
     0.552,
-    0.948,
+    "$=0.948 + ($components.limo_offset ~= nil and $components.limo_offset.y or 0)",
     1.098
    ],
    [
     "hxp7",
     0.552,
-    1.271,
+    "$=1.271 + ($components.limo_offset ~= nil and $components.limo_offset.y or 0)",
     0.941
    ],
    [
     "hxp8",
     0.552,
-    1.271,
+    "$=1.271 + ($components.limo_offset ~= nil and $components.limo_offset.y or 0)",
     1.098
    ],
    {
     "group": ""
+   },
+   {
+    "collision": true
    }
   ],
   "beams": [
@@ -408,7 +484,15 @@
     "hx_pack_starlander_regular",
     [
      "hx_pack"
-    ]
+    ],
+    [],
+    {
+     "pos": {
+      "x": 0,
+      "y": "$=($components.limo_offset ~= nil and $components.limo_offset.y or 0)",
+      "z": 0
+     }
+    }
    ]
   ],
   "glowMap": {

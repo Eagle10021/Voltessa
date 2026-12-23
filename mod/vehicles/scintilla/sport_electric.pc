@@ -43,7 +43,7 @@
   "scintilla_doorglass_R_hardtop": "scintilla_doorglass_R_hardtop_lightweight",
   "scintilla_doorpanel_L": "scintilla_doorpanel_L_lightweight",
   "scintilla_doorpanel_R": "scintilla_doorpanel_R_lightweight",
-  "scintilla_engine": "scintilla_engine_electric_motor_601kw",
+  "scintilla_engine": "scintilla_engine_electric_motor_751kw",
   "scintilla_enginemounts": "scintilla_enginemounts_ultra",
   "scintilla_fascia_R": "scintilla_fascia_R_perf",
   "scintilla_fender_L": "scintilla_fender_L",
